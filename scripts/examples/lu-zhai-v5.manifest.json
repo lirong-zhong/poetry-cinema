@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "wang-wei-lu-zhai",
+  "title": "诗境 · 唐·王维《鹿柴》",
+  "output_prefix": "lu-zhai-v5",
+  "episode_dir": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai",
+  "output_dir": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-engine-dryrun-example",
+  "resolution": {
+    "width": 1280,
+    "height": 720
+  },
+  "fps": 24,
+  "audio_wav": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/audio/preview-mix-105s.wav",
+  "transitions": {
+    "xfade_duration": 0.4,
+    "xfade_transition": "fade",
+    "end_fade_black_sec": 2
+  },
+  "film_grade": {
+    "enabled": true,
+    "preset": "kodak-vision3-tang",
+    "saturation": 0.92,
+    "contrast": 1.03,
+    "grain_strength": 3,
+    "grain_flags": "t+u",
+    "vignette_angle": "PI/7"
+  },
+  "subtitles": {
+    "enabled": true,
+    "words_json": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/audio/words.json",
+    "timing_report_json": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/audio/timing-delta-report.json",
+    "cues_json": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/audio/cues.resolved.json",
+    "storyboard_json": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/screenplay/storyboard-5col.json",
+    "karaoke_options": {
+      "font_name": "Noto Serif CJK SC",
+      "max_chars_per_line": 18
+    }
+  },
+  "outputs": {
+    "keep_clean_plate": true,
+    "archive_crf": 17,
+    "mobile_crf": 21,
+    "mobile_max_mb": 50,
+    "contact_sheet": {
+      "enabled": true,
+      "cols": 4,
+      "rows": 4,
+      "tile_width": 480,
+      "tile_height": 270
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "label": "VO-01 终南辋川远山",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S01.jpg",
+      "duration": 5,
+      "motion": {
+        "preset": "push_in",
+        "zoom_end": 1.06
+      }
+    },
+    {
+      "id": "S02",
+      "label": "VO-02 王维幽静山谷",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S02.jpg",
+      "duration": 4.28,
+      "motion": {
+        "preset": "drift_ne"
+      }
+    },
+    {
+      "id": "S03",
+      "label": "VO-03 鹿柴木头篱笆",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S03.jpg",
+      "duration": 5.319,
+      "motion": {
+        "preset": "pan_right"
+      }
+    },
+    {
+      "id": "S04",
+      "label": "VO-04/05 竹径诗题",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S04.jpg",
+      "duration": 8.45,
+      "motion": {
+        "preset": "gentle_push"
+      }
+    },
+    {
+      "id": "S05",
+      "label": "VO-06-08 诵诗深林 (I2V)",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/clips/S05.mp4",
+      "duration": 8.854
+    },
+    {
+      "id": "S06",
+      "label": "VO-09 复照青苔上 (I2V)",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/clips/S06.mp4",
+      "duration": 3.365
+    },
+    {
+      "id": "S07",
+      "label": "VO-10/11 空山幽谷",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S07.jpg",
+      "duration": 7.335,
+      "motion": {
+        "preset": "pull_out"
+      }
+    },
+    {
+      "id": "S08",
+      "label": "VO-12 竹林清溪衬静",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S08.jpg",
+      "duration": 7.24,
+      "motion": {
+        "preset": "pan_left"
+      }
+    },
+    {
+      "id": "S09",
+      "label": "VO-13/14 返景松枝夕阳",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S09.jpg",
+      "duration": 8.296,
+      "motion": {
+        "preset": "push_in"
+      }
+    },
+    {
+      "id": "S10",
+      "label": "VO-15 山径鹿蹄印",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S10.jpg",
+      "duration": 3.548,
+      "motion": {
+        "preset": "gentle_push"
+      }
+    },
+    {
+      "id": "S11",
+      "label": "VO-16 松根湿润青苔",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S11.jpg",
+      "duration": 6.473,
+      "motion": {
+        "preset": "drift_nw"
+      }
+    },
+    {
+      "id": "S12",
+      "label": "VO-17/18a 唐风木亭书案",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S12.jpg",
+      "duration": 6.44,
+      "motion": {
+        "preset": "pan_right"
+      }
+    },
+    {
+      "id": "S13",
+      "label": "VO-18b/19 石上静观光影",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S13.jpg",
+      "duration": 5.701,
+      "motion": {
+        "preset": "gentle_push"
+      }
+    },
+    {
+      "id": "S14",
+      "label": "VO-20 辋川诗中有画",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S14.jpg",
+      "duration": 6.628,
+      "motion": {
+        "preset": "pull_out"
+      }
+    },
+    {
+      "id": "S15",
+      "label": "VO-21 暮色林径尾声",
+      "source": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates/S15.jpg",
+      "duration": 11.004,
+      "motion": {
+        "preset": "push_in",
+        "zoom_end": 1.07
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "styleId": "STYLE-01-tang-forest-celadon",
   "code": "STYLE-01",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "schemaVersion": "poetry-cinema.style-bible/v1",
   "name": "青绿幽林 · 电影写意写实",
   "englishName": "Tang Forest Celadon — Cinematic Poetic Realism",
@@ -21,7 +21,8 @@
   "designPhilosophy": {
     "summary": "以盛唐青绿山水矿石色韵为冷调基底，叠加电影级物理写实光影（3800K 低仰角夕阳返光、体积丁达尔光束、湿润苔藓微距质感），实现『写意不失物理可信、写实不流于数码艳俗』的东方禅境影像。",
     "visualContrastAxis": "冷青绿/石青幽暗林影 ↔ 3800K 暖琥珀金斜阳返光（以光衬幽、以静制动）",
-    "antiDriftPrinciple": "下游所有模块对本文件仅具只读调用权限；禁止擅自提高饱和度、更改色温锚点、替换字幕字体或篡改原诗字形。"
+    "antiDriftPrinciple": "下游所有模块对本文件仅具只读调用权限；禁止擅自提高饱和度、更改色温锚点、替换字幕字体或篡改原诗字形。",
+    "dec012PrimacyNote": "依 DEC-012 永久视觉规范，自 v5 及第 2 首诗（S01E02）起全面采用『概念图先行 · 35mm 实拍质感管线』：以 Kodak Vision3 实地自然光电影摄影语法（参考侯孝贤《刺客聂隐娘》与真实秦岭/终南山纪录片质感）作为最高视觉真值，彻底摒弃 CG 塑料感与过度丁达尔糖水光。既有 Three.js/WebGL 引擎字段仅作向后兼容保留。"
   },
   "colorPalette": {
     "colorSpace": {
@@ -259,7 +260,8 @@
         "engineUniform": "uGodRayIntensity"
       },
       "shaftMaxOpacity": 0.18,
-      "note": "体积光束必须呈柔和径向衰减（smoothstep 软边），严禁出现可见几何片硬边或过曝白条"
+      "note": "体积光束必须呈柔和径向衰减（smoothstep 软边），严禁出现可见几何片硬边或过曝白条",
+      "dec012OverrideNote": "DEC-012 修订：uGodRayIntensity 仅保留用于既有 WebGL 引擎向后兼容；在 Concept-First 35mm 实拍概念图与视频管线中，严禁刻意制造舞台化丁达尔光柱或糖水光晕，仅允许真实林冠缝隙透出的克制斜阳斑驳与自然山岚散射。"
     },
     "postProcessing": {
       "toneMapping": "ACESFilmic",
@@ -572,5 +574,229 @@
         "落款清晰规范，渐出节奏舒缓无突兀硬切"
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-23",
+  "activeDecisionRefs": [
+    "DEC-006",
+    "DEC-010",
+    "DEC-012"
+  ],
+  "conceptFirstPipelineDEC012": {
+    "decisionId": "DEC-012",
+    "title": "概念图先行 · 35mm 实拍质感管线规范",
+    "englishTitle": "Concept-First 35mm Live-Action Plate Pipeline Standard",
+    "effectiveFrom": "v5 及 S01E02（第 2 首诗）起永久生效",
+    "pipelineOwner": "诗美 · Poetry LookDev（独立主导 Concept-First 概念图出图、接触表美术终审与视觉真值锁定）",
+    "coreMandate": {
+      "paradigm": "每集先由诗美独立产出全集 100% 分镜的高清 35mm 实拍质感静态概念图（Concept Plates）及整集接触表（plates-contact-sheet.png），经诗美美术终审与总指挥/用户签核锁定唯一视觉真值后，方可交由下游进入视频生成、引擎渲染或后期合成。",
+      "antiCgDirective": "彻底摒弃 CG 塑料反光、游戏引擎植被、过度锐化 PBR 展示感、舞台化丁达尔糖水光柱与好莱坞橙青大片过度调色，全面回归胶片实拍的克制、粗粝与自然不完美。",
+      "aestheticBenchmarks": [
+        {
+          "id": "BM-01",
+          "reference": "35mm Kodak Vision3 电影胶片（250D 5207 日光/日暮外景 & 500T 5219 深林暮色）",
+          "keyTraits": [
+            "自然柔和的高光滚降（Highlight Roll-off）与细腻有机银盐颗粒",
+            "保留暗部青绿/石青层次而不死黑、不刻意拉高 HDR 局部对比",
+            "极克制的真实光学晕影（Natural Halation）与柔和景深过渡"
+          ]
+        },
+        {
+          "id": "BM-02",
+          "reference": "侯孝贤《刺客聂隐娘》（The Assassin, 2015，摄影指导：李屏宾）",
+          "keyTraits": [
+            "极度克制的实地自然光与漫射天光，绝不滥用人工补光或特效光柱",
+            "凝视感长镜头构图、真实山岚雾气与前景枝叶自然遮挡",
+            "质朴、未打磨的盛唐原生材质：风化原木、粗麻素袍、湿润青石与竹木直棂"
+          ]
+        },
+        {
+          "id": "BM-03",
+          "reference": "真实秦岭 / 终南山自然生态纪录片摄影语法",
+          "keyTraits": [
+            "尊重真实海拔植被与地质生态（油松、华山松、秦岭栎林、箭竹、花岗岩与地衣苔藓）",
+            "保留落叶枯枝、泥泞腐殖土、虫蛀树皮、不规则石缝等自然不完美细节",
+            "杜绝景区人工修整痕迹与对称摆拍感"
+          ]
+        }
+      ],
+      "volumetricLightRevisionPolicy": {
+        "legacyEngineNote": "STYLE-01 v1.0.0 中的 uGodRayIntensity (0.45–1.05) 仅用于兼容既有 Three.js Demo 引擎，不得作为概念图出图目标。",
+        "dec012Rule": "概念图与实拍质感视频一律降级体积光束：禁止出现清晰锐利的舞台丁达尔光柱（Tyndall beams / dramatic god rays）、魔法光晕或镜头炫光；仅允许日落前低仰角 3800K 斜阳穿过真实林冠缝隙形成的柔和光斑（dappled slanting sunlight）与微弱山岚漫射。"
+      }
+    },
+    "promptSpecification": {
+      "skeletonOrder": [
+        "[Camera & Film Stock]",
+        "[Location & Historical Geography]",
+        "[Subject & Natural Imperfections]",
+        "[Natural Light & Atmospheric Realism]",
+        "[Composition & Framing]",
+        "[Color & Exposure Discipline]"
+      ],
+      "modularBlocks": {
+        "cameraAndFilmStock": {
+          "description": "锁定 35mm 胶片实拍介质、经典电影定焦镜头与真实光学物理特征",
+          "recommendedLenses": [
+            "35mm vintage cinema prime (广角空山、林径纵深)",
+            "50mm vintage spherical prime (人眼平视、木亭、山径中景)",
+            "85mm vintage prime (林间静观、人物背影压缩感)",
+            "100mm vintage macro cinema lens (青苔、松根、鹿蹄印微距)"
+          ],
+          "opticalCues": [
+            "shot on 35mm Kodak Vision3 250D / 500T motion picture film",
+            "vintage spherical cinema prime lens, natural shallow depth of field",
+            "subtle organic film grain, gentle natural halation, no digital oversharpening"
+          ]
+        },
+        "locationAndHistoricalGeography": {
+          "description": "严格对齐诗研 full-dossier.md 的地理坐标、海拔生态与朝代物证",
+          "rules": [
+            "明确真实地域地貌（如 Qinling Mountains / Zhongnan Mountains, Shaanxi, Tang Dynasty China）",
+            "写明真实本土物种与建筑形制（如 Tang Dynasty rustic timber architecture with simple vertical wooden mullions 直棂窗，严禁泛写 'ancient Chinese temple' 导致明清穿帮）"
+          ]
+        },
+        "subjectAndNaturalImperfections": {
+          "description": "用哑光、风化与自然凌乱细节彻底击碎 CG 塑料感",
+          "cues": [
+            "matte unpolished organic surfaces, damp mineral granite, rough lichen-covered pine bark",
+            "scattered dry pine needles, fallen oak leaves, uneven muddy forest floor, weathered raw timber",
+            "asymmetric natural placement, zero artificial symmetry or staged perfection"
+          ]
+        },
+        "naturalLightAndAtmosphericRealism": {
+          "description": "克制的实地自然光与真实湿度雾气，严禁糖水光",
+          "cues": [
+            "restrained late-afternoon natural overcast-to-slanting sunlight (~3800K warm patch against cool celadon forest shade)",
+            "unforced dappled light through real canopy gaps, natural valley mist and humidity",
+            "no dramatic god rays, no theatrical sunbeams, no artificial bloom or lens flare"
+          ]
+        },
+        "compositionAndFraming": {
+          "description": "继承 STYLE-01 电影留白与侯孝贤式凝视构图",
+          "cues": [
+            "16:9 widescreen cinema frame, contemplative static or slow-observation framing",
+            "at least 35% clean negative space for minimalist serif subtitles, foreground foliage depth framing",
+            "off-center natural composition, no baked-in text, calligraphy, borders, or watermarks"
+          ]
+        },
+        "colorAndExposureDiscipline": {
+          "description": "锁死 STYLE-01 青绿冷暗部与 3800K 暖斜阳的克制色度空间",
+          "cues": [
+            "muted mineral celadon-indigo shadows (#162A36 / #2B463C) paired with restrained 3800K warm late-afternoon highlights (#E8A248)",
+            "low-to-moderate natural saturation (<= 0.62), authentic Kodak Vision3 tonal roll-off, no teal-and-orange blockbuster grading"
+          ]
+        }
+      },
+      "readyToUseTemplates": {
+        "positivePrefixEN": "On-location 35mm documentary cinema still, shot on Kodak Vision3 250D motion picture film with a vintage spherical cinema prime lens, aesthetic of Hou Hsiao-hsien's The Assassin (2015) and authentic Qinling Mountain nature documentary cinematography.",
+        "positiveSuffixEN": "Restrained natural late-afternoon light, unforced dappled sunlight through real canopy gaps, matte weathered organic textures with natural imperfections, muted celadon-indigo forest shadows and subtle 3800K warm highlights, gentle organic 35mm film grain, natural highlight roll-off, 16:9 widescreen framing with >=35% quiet negative space, completely photorealistic live-action film frame, no text or watermarks.",
+        "positivePrefixCN": "35mm 柯达 Vision3 250D 胶片实地实拍电影静帧，复古球面电影定焦镜头，参考侯孝贤《刺客聂隐娘》与真实秦岭/终南山自然生态纪录片摄影质感。",
+        "positiveSuffixCN": "极度克制的实地自然光与日暮斜阳斑驳，哑光风化原生材质与自然不完美细节，冷青绿/石青暗部（#162A36/#2B463C）映衬克制 3800K 暖斜阳（#E8A248），细腻有机 35mm 胶片颗粒与柔和胶片高光滚降，16:9 宽银幕留白 ≥ 35%，纯实拍胶片质感，无任何画面文字或水印。",
+        "negativePromptTemplateEN": "Unreal Engine, UE5, Octane Render, Blender render, 3D render, CGI, ray tracing, hyperdetailed 8K, PBR showcase, plastic sheen, glossy wet shader, game environment, concept art painting, digital illustration, matte painting, epic volumetric god rays, dramatic Tyndall beams, ethereal glowing light, magical forest, fairy tale, mystical aura, golden hour explosion, bloom glow, lens flare, cinematic neon, teal and orange blockbuster, anime, cel shaded, Ghibli, watercolor illustration, ink wash cartoon, AI art, trending on ArtStation, masterpiece ultra-saturated, symmetrical fantasy, modern tourist path, paved stone steps, painted wood, metal nails, screws, power lines, modern clothing, Ming or Qing lattice fretwork, text, watermark, subtitles",
+        "negativePromptTemplateCN": "CG 渲染、3D 建模感、虚幻引擎、UE5、游戏场景、塑料反光、过度油亮湿滑材质、数字插画、概念原画笔触、夸张丁达尔体积光柱、舞台光束、仙侠魔法光晕、过曝泛光、镜头炫光、好莱坞橙青大片调色、高饱和糖水色、二次元动漫、吉卜力、水彩水墨卡通、机械对称摆拍、现代景区石阶、柏油路、高压电线、刷漆木材、金属钉螺丝、现代服饰、明清冰裂纹或回纹窗格、画面文字、书法水印、字幕"
+      }
+    },
+    "antiCgForbiddenVocabulary": {
+      "enforcementRule": "以下四大类禁用词严禁出现在任何正向提示词（Positive Prompt）中，且须作为反向提示词（Negative Prompt）与诗美/诗审画面验收的强制排雷清单。",
+      "categories": {
+        "cgGameEngine3dPlastic": [
+          "Unreal Engine",
+          "UE5",
+          "Octane Render",
+          "Blender render",
+          "3D render",
+          "CGI",
+          "ray tracing",
+          "hyperdetailed 8K",
+          "PBR showcase",
+          "plastic sheen",
+          "glossy wet shader",
+          "game environment",
+          "concept art painting",
+          "digital illustration",
+          "matte painting"
+        ],
+        "syrupyGodRaysFantasyOverLighting": [
+          "epic volumetric god rays",
+          "dramatic Tyndall beams",
+          "ethereal glowing light",
+          "magical forest",
+          "fairy tale",
+          "mystical aura",
+          "golden hour explosion",
+          "bloom glow",
+          "lens flare",
+          "cinematic neon",
+          "teal and orange blockbuster"
+        ],
+        "animeStylizedAiCliche": [
+          "anime",
+          "cel shaded",
+          "Ghibli",
+          "watercolor illustration",
+          "ink wash cartoon",
+          "AI art",
+          "trending on ArtStation",
+          "masterpiece ultra-saturated",
+          "symmetrical fantasy"
+        ],
+        "anachronismsAndModernLeakage": [
+          "modern tourist path",
+          "paved stone steps",
+          "painted wood",
+          "metal nails/screws",
+          "power lines",
+          "modern clothing",
+          "Ming/Qing meandering lattice fretwork (曲尺回纹/冰裂纹窗格)",
+          "text/watermark/subtitles baked in"
+        ]
+      }
+    },
+    "conceptPlateQaStandard": {
+      "mandatorySixPointChecklist": [
+        {
+          "id": "QA-01",
+          "name": "实拍胶片感核验",
+          "criteria": "具备真实 35mm Kodak Vision3 有机颗粒、自然动态范围与柔和胶片高光滚降；树皮、岩石、苔藓、泥土、织物均呈真实哑光/微湿物理质感。",
+          "failCondition": "出现 CG 塑料反光、游戏植被切片感、过度锐化 PBR 光泽或数码油画笔触。"
+        },
+        {
+          "id": "QA-02",
+          "name": "自然光克制度",
+          "criteria": "遵循实地自然光与日暮 3800K 柔和斜阳斑驳，阴影保留青绿/石青层次，雾气散射自然无边界。",
+          "failCondition": "出现舞台化/糖水式强烈丁达尔光柱、魔法泛光、镜头炫光或高饱和橙青大片调色。"
+        },
+        {
+          "id": "QA-03",
+          "name": "历史/地理与生态真值",
+          "criteria": "100% 对齐诗研 full-dossier.md 的地域地貌、原生植物与朝代器物建筑形制（如盛唐木构须用直棂窗或素木敞柱、素麻宽袍、无现代景区痕迹）。",
+          "failCondition": "出现现代步道/石阶/电线/五金件、错误朝代形制（如明清回纹/冰裂纹窗格、清式建筑）、错误植物群落或违背原诗意境的多余人兽。"
+        },
+        {
+          "id": "QA-04",
+          "name": "物理与光学合理性",
+          "criteria": "透视、景深、重力、倒影与生物形态完全符合真实光学与自然规律；构图呈自然非对称分布。",
+          "failCondition": "出现 AI 畸变（扭曲断枝、浮空石、错位倒影、诡异肢体）、机械对称摆拍（如笔直居中排列的动物脚印）、乱码文字或水印。"
+        },
+        {
+          "id": "QA-05",
+          "name": "全集连戏一致性",
+          "criteria": "在整集接触表（plates-contact-sheet.png）上横纵比对，全部分镜的色温基准、青绿暗部深度、雾气浓度与胶片颗粒高度统一，无突兀跳色。",
+          "failCondition": "个别镜头突然偏暖/偏艳/偏灰白、清晰度或颗粒度与相邻镜头割裂，或接触表漏镜缺帧。"
+        },
+        {
+          "id": "QA-06",
+          "name": "构图留白与字幕安全区兼容",
+          "criteria": "画面留白 ≥ 35%，底部 11%–16% 字幕安全区干净可读，无任何画面内烘焙文字/印章/黑边。",
+          "failCondition": "主体被底端字幕遮挡、画面塞满无呼吸感，或模型自行烘焙乱码书法/字幕/边框。"
+        }
+      ],
+      "gateVerdictRules": {
+        "PASS": "达标放行 — 6 项核验全过，可直接锁定为该镜唯一视觉真值并进入下游视频/引擎/合成。",
+        "MINOR_POLISH": "可用但可微调 — 整体实拍质感达标且无硬伤，但存在轻微瑕疵（如光束略强、绳结略规则、色调微偏），可在后期调色/局部修图或有余量时微调重出。",
+        "REJECT_RETAKE": "退修重出（一票否决）— 命中任意一项红线（CG 塑料感、糖水光柱、朝代/现代穿帮、明显 AI 畸变或机械对称穿帮），必须退回诗美重出概念图并通过复审后方可放行。"
+      },
+      "contactSheetGateRule": "G2/G3 移交前强制产出包含全集 100% 分镜（零漏镜）的 plates-contact-sheet.png，由诗美独立完成逐镜原图抽检与接触表连戏终审，出具 PASS / MINOR_POLISH / REJECT_RETAKE 书面审计单后方可放行下游。"
+    }
+  }
 }

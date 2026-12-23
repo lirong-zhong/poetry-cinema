@@ -21,3 +21,7 @@ episodes/*/renders/*/clips/
 episodes/*/renders/*/assets/*.mp4
 episodes/*/renders/*/midpoints/
 episodes/*/renders/*/verify/
+episodes/*/renders/*/norm/
+episodes/*/renders/v3-92s/
+episodes/*/renders/v3-demo-karaoke/
+episodes/*/renders/v4-cinema-demo/

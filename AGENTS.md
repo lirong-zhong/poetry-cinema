@@ -11,6 +11,7 @@
 ## 2. 协作与专项技能（Protocols & Skills）
 - 6 位专家统一指针派发与 6 字段交接规范：`docs/bot-handoff-protocol.md`
 - 工程根因诊断技能（诗境引擎 & 诗审强制遵守）：`.agents/skills/poetry-rca/SKILL.md`
+- M05/M07 质量闸门清单（v5，含 DEC-010 与 DEC-012 强制把关）：`docs/M05-M07-quality-gates.md`
 
 ## 3. 自动化校验与 QA 脚本（`scripts/`）
 - 控制面与剧集审批闸门校验：`scripts/check_episode.py`
@@ -18,7 +19,7 @@
 - 逐词锚定帧级时间轴解析：`scripts/resolve_word_cues.py`
 - 上游依赖新鲜度指纹校验：`scripts/review_fingerprint.py`
 - 单文件 HTML 图文审片表生成：`scripts/build_review_sheet.py`
-- 成片像素级复检（码率/响度/闪帧/静帧）：`scripts/qc_render.py`
+- 成片像素级与 DEC-010/DEC-012 复检（码率/响度/闪帧/静帧/字幕对比度与截断/35mm质感与4-7s景致节奏）：`scripts/qc_render.py`
 - 镜头运动量与静镜稳定性实测：`scripts/motion_check.py`
 - 真实字体双画幅字幕宽度实测：`scripts/text_fit.py`
 

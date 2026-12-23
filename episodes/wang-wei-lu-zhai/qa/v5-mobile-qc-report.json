@@ -1,0 +1,160 @@
+{
+  "videoPath": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/output/lu-zhai-v5-mobile-preview.mp4",
+  "status": "PASS",
+  "file": {
+    "sizeBytes": 33354770,
+    "sizeMb": 31.8096,
+    "faststart": true
+  },
+  "video": {
+    "codec": "h264",
+    "profile": "High",
+    "pixFmt": "yuv420p",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "durationSec": 92.352,
+    "bitRateKbps": 2889.4
+  },
+  "audio": {
+    "present": true,
+    "codec": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "integratedLufs": -14.1,
+    "loudnessRangeLu": 3.6,
+    "truePeakDbfs": -0.5
+  },
+  "pixels": {
+    "framesAnalyzed": 2216,
+    "meanLumaMin": 1.97,
+    "meanLumaMax": 91.38,
+    "meanLumaAvg": 53.71,
+    "frameDiffMadAvg": 0.924,
+    "frameDiffMadMax": 12.522,
+    "blackFrameCount": 8,
+    "blackFramesSample": [
+      2208,
+      2209,
+      2210,
+      2211,
+      2212,
+      2213,
+      2214,
+      2215
+    ],
+    "flashFrameCount": 0,
+    "flashFrames": [],
+    "frozenStretchCount": 0,
+    "frozenStretches": []
+  },
+  "dec010": {
+    "renderedBand": {
+      "sampledFrames": 92,
+      "nonBlackFrames": 92,
+      "framesWithSubtitleGlyphs": 72,
+      "lowerThirdMedianLumaAvg": 21.29,
+      "subtitleContrastRatioAvg": 15.64,
+      "subtitleContrastRatioMin": 11.1,
+      "edgeClipFrameCount": 0,
+      "edgeClipSampledSec": [],
+      "status": "PASS",
+      "issues": []
+    },
+    "subtitleFile": {
+      "format": "ass",
+      "path": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/audio/subtitles-karaoke.ass",
+      "playResY": 720,
+      "styles": {
+        "Narration": {
+          "font": "Noto Serif CJK SC",
+          "fontsize": 46.0,
+          "outline": 2.8,
+          "shadow": 1.8,
+          "marginL": 72,
+          "marginR": 72,
+          "marginV": 52
+        },
+        "Poem": {
+          "font": "Noto Serif CJK SC",
+          "fontsize": 56.0,
+          "outline": 3.0,
+          "shadow": 2.0,
+          "marginL": 72,
+          "marginR": 72,
+          "marginV": 50
+        }
+      },
+      "dialogueCount": 27,
+      "firstStartSec": 0.48,
+      "lastEndSec": 90.0,
+      "maxLineChars": 20,
+      "nonMonotonicStarts": 0,
+      "overlapsGt20ms": 0,
+      "karaokeCoverageRatio": 1.0,
+      "status": "PASS",
+      "issues": []
+    }
+  },
+  "dec012": {
+    "filmicTexture": {
+      "sampledFrames": 92,
+      "microTextureLaplacianStdAvg": 17.34,
+      "microTextureLaplacianStdMin": 8.44,
+      "meanSaturation": 0.315,
+      "hyperSaturationPixelRatio": 0.0,
+      "specularBlowoutPixelRatio": 0.0,
+      "status": "PASS",
+      "issues": []
+    },
+    "cadence": {
+      "targetRangeSec": [
+        4.0,
+        7.0
+      ],
+      "tailGraceSec": 2.5,
+      "detectedTransitionCount": 14,
+      "detectedTransitionsSec": [
+        4.5,
+        8.5,
+        13.5,
+        21.5,
+        30.0,
+        33.0,
+        40.0,
+        47.0,
+        55.0,
+        58.0,
+        64.0,
+        70.0,
+        75.5,
+        81.5
+      ],
+      "detectedIntervalsSec": [
+        4.5,
+        4.0,
+        5.0,
+        8.0,
+        8.5,
+        3.0,
+        7.0,
+        7.0,
+        8.0,
+        3.0,
+        6.0,
+        6.0,
+        5.5,
+        6.0,
+        8.35
+      ],
+      "meanIntervalSec": 5.99,
+      "maxIntervalSec": 8.5,
+      "softExceed7to8_5sCount": 4,
+      "hardExceedGt8_5sCount": 0,
+      "storyboard": null,
+      "status": "PASS",
+      "issues": []
+    }
+  },
+  "issues": []
+}

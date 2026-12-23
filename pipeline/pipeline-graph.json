@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T07:28:00+01:00",
+  "schemaVersion": "5.0.0",
+  "generatedAt": "2026-12-23T10:07:35.400Z",
   "projectName": "诗境 · Poetry Cinema",
-  "architectureTitle": "视频与 AIGC 创作标准流水线 · 12 模块统一架构与协作图",
-  "subtitle": "5 层解耦 · 12 独立模块（M01–M12）· 14 步流转 · G0–G6 质量闸门",
+  "architectureTitle": "《诗境》12 模块标准流水线架构协作图（v5）",
+  "subtitle": "面向 chinese-poetry 全库（5.5万唐诗 + 26万宋诗 + 2.1万宋词）通用规模化生产 · DEC-010 画面字幕解耦 · DEC-012 35mm 实拍概念图双轨管线",
   "workspaceRoot": "/workspace/poetry-cinema-demo",
   "activeEpisode": {
     "id": "wang-wei-lu-zhai",
@@ -11,10 +11,32 @@
     "title": "鹿柴：一束光的旅程",
     "poet": "王维",
     "dynasty": "唐",
-    "targetDurationSec": 240,
+    "tier": "启蒙 / 小学短诗（90–120s）",
+    "pipelineVersion": "v5.0",
+    "targetDurationSec": 92.33,
+    "finalDurationSec": 92.33,
     "fps": 24,
-    "demoReferenceDurationSec": 26,
-    "demoReferenceFrames": 624
+    "shotCount": 15,
+    "status": "completed_approved",
+    "approvedBy": "kobe zhong",
+    "approvedAt": "2026-12-23",
+    "deliverables": {
+      "archive720p": {
+        "path": "episodes/wang-wei-lu-zhai/output/lu-zhai-v5-archive-720p.mp4",
+        "bytes": 60638204,
+        "sha256": "68950055965461820e9b7b313bcbe639fe497a469334a38ae75564c7cd395261",
+        "durationSec": 92.33,
+        "spec": "1280×720 @ 24fps, H.264 CRF 17, AAC 192k, +faststart"
+      },
+      "mobilePreview": {
+        "path": "episodes/wang-wei-lu-zhai/output/lu-zhai-v5-mobile-preview.mp4",
+        "bytes": 33354770,
+        "sha256": "d0b32f43e04b8e6d259e080af842a0c5f684222d2f53609ce5ee7a8be91932ae",
+        "durationSec": 92.33,
+        "spec": "1280×720 @ 24fps, H.264 CRF 21, AAC 160k, <50MB"
+      },
+      "qcContactSheet": "episodes/wang-wei-lu-zhai/renders/v5-full-92s/v5-full-contact-sheet.png"
+    }
   },
   "dispatchModes": {
     "activeMode": "human_gated",
@@ -179,7 +201,7 @@
       "name": "风格研究与风格库",
       "shortName": "风格库 Style Bible",
       "englishName": "Style Research & Cross-Episode Style Bible",
-      "description": "建立跨集复用的《诗境》风格圣经（STYLE-01 青绿幽林），锁死冷暖色温轴、雾效模型、镜头红线与字幕字体规范。",
+      "description": "跨集东方美学风格圣经库（面向 chinese-poetry 全库复用）：沉淀同朝代/同谱系可复用色板、35mm Kodak Vision3 500T 实拍自然光后期参数（DEC-012）及反 CG 禁词红线（禁用 volumetric god-rays / unreal engine / CG 糖水光）。",
       "ownerAgent": {
         "id": "d6b59ac7-7f7a-433e-83c1-eadf5d59cb20",
         "name": "诗美 · Poetry LookDev",
@@ -229,23 +251,23 @@
       "episodeAudit": {
         "status": "completed_approved",
         "formal4minReady": true,
-        "summary": "STYLE-01 青绿幽林风格圣经 JSON（21.8 KB）与 MD（7.0 KB）已锁定并随 G1 获老板批准。",
+        "v5MasterReady": true,
+        "summary": "STYLE-01 青绿唐风风格包已锁定并扩展至 v5 35mm 实拍自然光后期标准，可跨集复用于全唐诗山水谱系。",
         "blockers": [],
-        "demoOnlyNotes": "",
         "artifacts": [
           {
             "path": "style-bible/STYLE-01-tang-forest-celadon.json",
+            "kind": "shared_infra",
             "exists": true,
-            "bytes": 21830,
-            "sha256": "091ccb1b3c35878408b77ab194f08558cfd858f62a5493cf8276edb54a6a339b",
-            "kind": "formal_4min"
+            "bytes": 37330,
+            "sha256": "30decf7d1d967fcade886a969a20de1dd9bf93546f034b4a6af51528b4c0ff00"
           },
           {
             "path": "style-bible/STYLE-01-tang-forest-celadon.md",
+            "kind": "shared_infra",
             "exists": true,
-            "bytes": 7047,
-            "sha256": "67e7bc81274698c6422d4a90f1bb12923cccaaa76777329588893a3b037211d5",
-            "kind": "formal_4min"
+            "bytes": 15800,
+            "sha256": "eaa2a091cba370a66a81bb797c9ab0d7c9d0df5af69379ab425ae8476323d8c6"
           }
         ]
       }
@@ -256,7 +278,7 @@
       "name": "切口、考据定调与美学锚点",
       "shortName": "考据定调与美学锚点",
       "englishName": "Angle, Textual Research & Aesthetic Anchor",
-      "description": "确立单集诗学切口（《鹿柴：一束光的旅程》）、A–E 五级史实分级考据与不可逾越读音字形红线（鹿柴 Lù Zhài / 返景 fǎn yǐng）。",
+      "description": "全库入口（chinese-poetry 5.5万唐诗+26万宋诗+2.1万宋词）：完成原典校勘、A–E 史实分级与正音红线锁定（G0），并执行「诗词分级路由」——启蒙/小学短诗 90–120s、初高中名篇 150–210s、长篇诗词弹性时长。",
       "ownerAgent": {
         "id": "60df8aa0-8fc4-4235-bf28-763adf1a5f1e",
         "name": "诗研 · Poetry Scholar",
@@ -324,30 +346,30 @@
       "episodeAudit": {
         "status": "completed_approved",
         "formal4minReady": true,
-        "summary": "原诗 poem.json、考据 archive.json（6 条 A–E 分级）及 24.6 KB full-dossier.md 齐全，G0 已由老板批准。",
+        "v5MasterReady": true,
+        "summary": "G0 已获老板批准：《鹿柴》原典、读音红线（鹿柴 Lù Zhài / 返景 fǎn jǐng / 麏麚 jūn jiā）及启蒙/小学短诗 90–120s 路由全部锁定。",
         "blockers": [],
-        "demoOnlyNotes": "",
         "artifacts": [
           {
             "path": "episodes/wang-wei-lu-zhai/poem.json",
+            "kind": "formal_artifact",
             "exists": true,
             "bytes": 2065,
-            "sha256": "b25a4aa361c971b8e48b25c5d427a4bc0038ecdf833e1847243591fccef061f6",
-            "kind": "formal_4min"
+            "sha256": "522a78852b43037eeeaf45ed78a6e30b30860548f06097335272582fcee7f973"
           },
           {
             "path": "episodes/wang-wei-lu-zhai/research/archive.json",
+            "kind": "formal_artifact",
             "exists": true,
             "bytes": 2947,
-            "sha256": "8f46d687e2e126fad53f25dec89b5ff5da06ae452ce9bd5fc46b7ebf98dc2405",
-            "kind": "formal_4min"
+            "sha256": "8f46d687e2e126fad53f25dec89b5ff5da06ae452ce9bd5fc46b7ebf98dc2405"
           },
           {
             "path": "episodes/wang-wei-lu-zhai/research/full-dossier.md",
+            "kind": "formal_artifact",
             "exists": true,
-            "bytes": 24630,
-            "sha256": "d743b2f591ef10063d89f7569692858a22475671773e06435b92d70bb258905d",
-            "kind": "formal_4min"
+            "bytes": 24563,
+            "sha256": "5449ef252cf2ac7cfc3fdeb8503a9769408ad54d1115f7d2aa1b76e05ae3bed3"
           }
         ]
       }
@@ -358,7 +380,7 @@
       "name": "剧本、旁白文本与试读测时",
       "shortName": "剧本与试读测时",
       "englishName": "Script, Narration & Scratch Timing",
-      "description": "撰写 4 分钟完整创作剧本（6 幕 18 镜、15 段 VO + 3 段留白镜），并联手诗声进行 Scratch VO 试读测时以锁定真实语速与停顿呼吸。",
+      "description": "承接 M01 诗词分级路由产出适配学段的分层叙事剧本与旁白稿（启蒙短诗采用「简单引入→清晰朗读→诗意画面→余韵」90–120s 节奏），与 M06 协同试读测时过 G2。",
       "ownerAgent": {
         "id": "0afa95b3-18ea-4c4e-ba5e-752d63a28be9",
         "name": "诗导 · Poetry Director",
@@ -423,21 +445,18 @@
         ]
       },
       "episodeAudit": {
-        "status": "in_progress",
-        "formal4minReady": false,
-        "summary": "4 分钟正式剧本 script-4min.md（35.5 KB，326 行）已成稿；尚缺诗声 Scratch VO 试读测时数据与 G2 老板批准。",
-        "blockers": [
-          "缺少 Scratch VO 试读测时音频与实测时长表",
-          "G2 闸门待老板审阅批准"
-        ],
-        "demoOnlyNotes": "",
+        "status": "completed_approved",
+        "formal4minReady": true,
+        "v5MasterReady": true,
+        "summary": "G2 剧本与启蒙短诗精炼叙事结构已定稿，实测配音节奏收束至 92.33s 成片。",
+        "blockers": [],
         "artifacts": [
           {
             "path": "episodes/wang-wei-lu-zhai/screenplay/script-4min.md",
+            "kind": "formal_artifact",
             "exists": true,
-            "bytes": 35518,
-            "sha256": "c94a886433ec7713a34ede049834c18bde1870d595df263f3a8fb4cdcc8c597e",
-            "kind": "formal_4min"
+            "bytes": 32576,
+            "sha256": "692ee6255256821a000d32bc879ad31f0fb556546b4fa9a567444e83094c296c"
           }
         ]
       }
@@ -448,7 +467,7 @@
       "name": "精细 5 列分镜总表与协议 DSL",
       "shortName": "5 列分镜与协议 DSL",
       "englishName": "5-Column Storyboard & Protocol DSL (24fps)",
-      "description": "将剧本与逐词时间轴转化为 24fps 逐帧细切的 5 列分镜总表（协议 v2.0），显式标注高风险 P0 试拍镜、资产引用与字幕安全区。",
+      "description": "输出 24fps 精细 5 列分镜总表与可视化分镜页，严格贯彻 DEC-010（分镜层不硬烧字幕样式，仅定义纯净画面机位与时间轴）与 DEC-012（3.5–8.5s 防疲劳切镜 + 35mm 实拍自然光景别），承接 M06 words.json 锁帧过 G3。",
       "ownerAgent": {
         "id": "0afa95b3-18ea-4c4e-ba5e-752d63a28be9",
         "name": "诗导 · Poetry Director",
@@ -508,28 +527,25 @@
         ]
       },
       "episodeAudit": {
-        "status": "in_progress",
-        "formal4minReady": false,
-        "summary": "正式 4min 5 列分镜 storyboard-5col.json（102.6 KB，6 幕 18 镜，240s/5760 帧，标注 7 个高风险试拍镜）已产出，当前处于 audio_driven_pending_scratch_vo 状态，待 M06 逐词时间轴锁帧。",
-        "blockers": [
-          "storyboard-5col.json 处于待 Scratch VO 锁帧状态（audio_driven_pending_scratch_vo）",
-          "尚未生成 storyboard-viewer.html 与 G3 审批"
-        ],
-        "demoOnlyNotes": "目录根部存在早期 26 秒 Demo 分镜 episodes/wang-wei-lu-zhai/storyboard.json（v1.0，4 镜 624 帧），仅作引擎验证参照，不计入正式 4min 交付。",
+        "status": "completed_approved",
+        "formal4minReady": true,
+        "v5MasterReady": true,
+        "summary": "5 列分镜总表、可视化分镜浏览器及 v5 15 镜 92.33s 实拍切镜节奏已全部定稿并完成成片落地。",
+        "blockers": [],
         "artifacts": [
           {
             "path": "episodes/wang-wei-lu-zhai/screenplay/storyboard-5col.json",
+            "kind": "formal_artifact",
             "exists": true,
-            "bytes": 102565,
-            "sha256": "8aa7e0014bb0dc7d3271f5d2cd50b2297dc5113d34ec2657b9278976131c8c94",
-            "kind": "formal_4min"
+            "bytes": 109058,
+            "sha256": "4e65ac2c076e69b04f660b2b872e81cca939fc55fa22ab0928ff8b4cf8533533"
           },
           {
-            "path": "episodes/wang-wei-lu-zhai/storyboard.json",
+            "path": "episodes/wang-wei-lu-zhai/screenplay/storyboard-viewer.html",
+            "kind": "formal_artifact",
             "exists": true,
-            "bytes": 5793,
-            "sha256": "b4a9bfeb02b10039a4e6cfd5fe9ba8101b949791392fe72036b39f64eff71388",
-            "kind": "demo_26s"
+            "bytes": 674254,
+            "sha256": "5e8231dbc3d6544f949ee5f9949957c28f1afbe198f3914c77d51d1b8b3aab22"
           }
         ]
       }
@@ -540,7 +556,7 @@
       "name": "带声预演与 G4 放行",
       "shortName": "带声预演与 G4 放行",
       "englishName": "Voiced Animatic & G4 Gate Release",
-      "description": "将分镜静帧/灰模与 Scratch/终版配音合成带声预演（Animatic），先测全片总长与音画呼吸感，获 G4 放行后才允许大规模烧算力生产。",
+      "description": "带声预演测总长与 v5 实拍质感 A/B 试拍放行（G4）：核对配音气口与镜头时长偏差（timing-delta-report），并通过 35mm 实拍质感 A/B 样片把关后放行全片生产。",
       "ownerAgent": {
         "id": "04f0544a-769e-4277-8752-2fd3bbbac04c",
         "name": "诗审 · Poetry QA & Cut",
@@ -604,27 +620,32 @@
         ]
       },
       "episodeAudit": {
-        "status": "not_started",
-        "formal4minReady": false,
-        "summary": "episodes/wang-wei-lu-zhai/qa/ 当前为空，尚未生成 4 分钟带声预演与 G4 报告。",
-        "blockers": [
-          "依赖 M03 分镜锁帧与 M06 配音音轨就绪"
-        ],
-        "demoOnlyNotes": "早期 26s Demo 关键帧 keyframes/kf-01~05（5 张）与 624 帧 frames/ 仅用于旧版 4 镜原型验证。",
+        "status": "completed_approved",
+        "formal4minReady": true,
+        "v5MasterReady": true,
+        "summary": "G4 放行通过：完成节奏测时报告与 v4 vs v5 35mm 实拍质感 A/B 样片验证，确认淘汰积木 3D 并切换 DEC-012 双轨管线。",
+        "blockers": [],
         "artifacts": [
           {
-            "path": "episodes/wang-wei-lu-zhai/keyframes/kf-01-opening-2.5s.png",
+            "path": "episodes/wang-wei-lu-zhai/audio/timing-delta-report.json",
+            "kind": "formal_artifact",
             "exists": true,
-            "bytes": 1219880,
-            "sha256": "5f7713e370b827938605d87d67b6620ed47240935ef7ec6a03eb23e87ed842a0",
-            "kind": "demo_26s"
+            "bytes": 12642,
+            "sha256": "0b76b6dad14b98422ea8e35259f246ad7625a2729fe118214925597fe08401f0"
           },
           {
-            "path": "episodes/wang-wei-lu-zhai/keyframes/kf-03-godrays-16.0s.png",
+            "path": "episodes/wang-wei-lu-zhai/renders/v5-realism-ab/ab-v4-vs-v5-realism.png",
+            "kind": "v5_master",
             "exists": true,
-            "bytes": 1517986,
-            "sha256": "29e5f820ed0d51d184167f994adcc9e7a4940d1b5465d911776fa86ec6e7e79f",
-            "kind": "demo_26s"
+            "bytes": 3174760,
+            "sha256": "f4bd7c7888805055a990033d97327e764e53a99aef99556ab78960aa93862746"
+          },
+          {
+            "path": "episodes/wang-wei-lu-zhai/renders/v5-realism-ab/lu-zhai-v5-realism-demo.mp4",
+            "kind": "v5_master",
+            "exists": true,
+            "bytes": 7687542,
+            "sha256": "a5a68d8612ceb88b20c5bdb8403970cdfb2ea6cde683f34fed0037a3886c1e1b"
           }
         ]
       }
@@ -635,7 +656,7 @@
       "name": "多线并行生产、高风险试拍与单镜验收",
       "shortName": "高风险试拍与单镜验收",
       "englishName": "Parallel Production, High-Risk Test Shots & Per-Shot QA",
-      "description": "先攻克分镜标定的 7 个高风险 P0 镜头（如青苔微距、丁达尔光柱、唐制木栅），单镜像素级验收合格后再铺开全片 18 镜多线并行生产。",
+      "description": "遵循 DEC-012「概念图先行 · 35mm 实拍质感」双轨管线：以 M08 过关的 35mm 概念图为像素真值，直驱 I2V（图生视频）/ 2.5D 深度光学视差 + 0.40s xfade 叠化 + 35mm 胶片后期，严守 DEC-010 仅输出纯净无字底片并完成单镜入线验收（G5）。",
       "ownerAgent": {
         "id": "1cda86e2-10a1-4a9b-ad3d-e6f4d2cb0152",
         "name": "诗境引擎 · Poetry Engine",
@@ -692,51 +713,34 @@
       ],
       "decouplingBoundary": {
         "owns": [
-          "P0 高风险镜头先试拍机制",
-          "多线并行渲染调度执行",
-          "单镜清晰度/闪帧/运动量入线验收"
+          "基于 M08 35mm 概念图直驱 I2V / 2.5D 深度光学视差生成与 35mm 胶片统一调色",
+          "输出纯净无字底片（Clean Plate）及全片逐镜抽帧接触表（G5 验收）"
         ],
         "neverTouches": [
-          "擅自更改上游剧情台词",
-          "跳过单镜验收直接合成终版成片"
+          "严禁在渲染底片层硬烧字幕（遵循 DEC-010，字幕交由 M07 后期独立压制）",
+          "严禁回退至纯程序化积木 3D 或 CG 糖水光（遵循 DEC-012）"
         ]
       },
       "episodeAudit": {
-        "status": "demo_only",
-        "formal4minReady": false,
-        "summary": "scripts/ 下 8 个自动化校验与 QC 脚本已就绪，并已完成 26s Demo 像素复检（demo-qc-report.json）；正式 4min 的 7 个高风险 P0 试拍镜与 18 镜单镜验收尚未启动。",
-        "blockers": [
-          "等待 G4 带声预演放行与 M10 多引擎路由任务包，启动 7 个 P0 高风险试拍镜"
-        ],
-        "demoOnlyNotes": "frames/（624 帧 JPG）与 keyframes/（5 张 PNG）均属 26 秒 4 镜 Demo 产物，非 4 分钟 18 镜正式资产。",
+        "status": "completed_approved",
+        "formal4minReady": true,
+        "v5MasterReady": true,
+        "summary": "G5 已通过：S01–S15 共 15 镜 I2V/2.5D 深度视差纯净底片与 35mm 胶片后期合流完毕，15 镜质检接触表全绿。",
+        "blockers": [],
         "artifacts": [
           {
-            "path": "episodes/wang-wei-lu-zhai/qa/demo-qc-report.json",
+            "path": "episodes/wang-wei-lu-zhai/renders/v5-full-92s/build_v5_full.py",
+            "kind": "v5_master",
             "exists": true,
-            "bytes": 888,
-            "sha256": "40985a4bc3b0e68caa9a9e90b2c31dcc547d03533cd8b2844a8731f3058aa998",
-            "kind": "demo_26s"
+            "bytes": 8310,
+            "sha256": "fe2b90f045558b6ff792c1bb0fbf09c151a0ef4ba529d43eeb7df685ecdbc13f"
           },
           {
-            "path": "episodes/wang-wei-lu-zhai/keyframes/kf-02-forest-9.5s.png",
+            "path": "episodes/wang-wei-lu-zhai/renders/v5-full-92s/v5-full-contact-sheet.png",
+            "kind": "v5_master",
             "exists": true,
-            "bytes": 1540440,
-            "sha256": "35e82b278634a843fc33673dfb8505f50f9ac531c00ab25c77d0f4428b45e2a1",
-            "kind": "demo_26s"
-          },
-          {
-            "path": "episodes/wang-wei-lu-zhai/keyframes/kf-04-moss-21.5s.png",
-            "exists": true,
-            "bytes": 1594548,
-            "sha256": "eb117de46a79627bb84a22d8af5b3f78d9a4862e395d34dbf3d08c619fad5f5c",
-            "kind": "demo_26s"
-          },
-          {
-            "path": "episodes/wang-wei-lu-zhai/keyframes/kf-05-closing-24.5s.png",
-            "exists": true,
-            "bytes": 805625,
-            "sha256": "855d36b19111efdec78c9feb56828b073515276fdf8a0f4670f90140eb1c3caf",
-            "kind": "demo_26s"
+            "bytes": 3784006,
+            "sha256": "fef008842af0fa48b670d11e1b9befc6a9c52fb9009cc5e754a86a266d6a4686"
           }
         ]
       }
@@ -747,7 +751,7 @@
       "name": "成片剪辑、两遍终审与双交付",
       "shortName": "成片终审与双交付",
       "englishName": "Final Edit, Two-Pass Review & Dual Delivery",
-      "description": "汇总通过验收的 18 镜与终版混音母带进行成片精剪，执行像素级复检 + 两遍回看终审（看真实导出文件），输出高码率归档版 + ≤50MB 手机版双交付。",
+      "description": "成片合流、DEC-010 独立字幕压制与两遍终审双交付（G6）：将 M05 纯净无字底片 + M06 定稿混音母带 + 暗墨托底 + words.json 逐字变色卡拉 OK 字幕合流，完成像素级复检并签发 720p 高码率归档版 + <50MB 手机预览版。",
       "ownerAgent": {
         "id": "04f0544a-769e-4277-8752-2fd3bbbac04c",
         "name": "诗审 · Poetry QA & Cut",
@@ -809,44 +813,47 @@
       ],
       "decouplingBoundary": {
         "owns": [
-          "终版精剪与字幕烧录复核",
-          "两遍回看终审（音画/字形/安全区）",
-          "归档母版 + ≤50MB 手机版双交付签发"
+          "独立压制 DEC-010 大字号高对比 + 底部暗墨托底 + 逐字变色卡拉 OK 字幕（调字幕不重渲画面）",
+          "对真实发出的双交付 MP4 做两遍回看终审、接触表核验与指纹封存（G6）"
         ],
         "neverTouches": [
-          "未经复检直接交付工程临时文件",
-          "篡改上游原始素材"
+          "严禁直接修改上游剧本台词、35mm 概念图或跳过真实输出文件抽检"
         ]
       },
       "episodeAudit": {
-        "status": "demo_only",
-        "formal4minReady": false,
-        "summary": "审片表生成链路已通过 26s Demo 验证（demo-review-sheet.html 1.94 MB + review-fingerprint.json）；正式 4 分钟双交付成片（高码率归档 + ≤50MB 手机版）待 M05/M06 完成后产出。",
-        "blockers": [
-          "等待 M05 全片 18 镜验收通过与 M06 终版混音母带"
-        ],
-        "demoOnlyNotes": "output/lu-zhai-demo.mp4（32,018,938 bytes，26 秒）为早期引擎验证 Demo，不可当作 4 分钟正式成片。",
+        "status": "completed_approved",
+        "formal4minReady": true,
+        "v5MasterReady": true,
+        "summary": "G6 终审通过：S01E01《鹿柴》92.33s v5 完整正片已获老板终审批准，双交付（720p 归档版 57.83 MB + 手机预览版 31.81 MB < 50 MB）全部落盘。",
+        "blockers": [],
         "artifacts": [
           {
-            "path": "episodes/wang-wei-lu-zhai/qa/review-fingerprint.json",
+            "path": "episodes/wang-wei-lu-zhai/output/lu-zhai-v5-archive-720p.mp4",
+            "kind": "v5_master",
             "exists": true,
-            "bytes": 3523,
-            "sha256": "caeb296065564d9874f1a980b08d867a0b984f5b1f5bfae7c8f9b2a7a5f43efd",
-            "kind": "shared_control"
+            "bytes": 60638204,
+            "sha256": "68950055965461820e9b7b313bcbe639fe497a469334a38ae75564c7cd395261"
+          },
+          {
+            "path": "episodes/wang-wei-lu-zhai/output/lu-zhai-v5-mobile-preview.mp4",
+            "kind": "v5_master",
+            "exists": true,
+            "bytes": 33354770,
+            "sha256": "d0b32f43e04b8e6d259e080af842a0c5f684222d2f53609ce5ee7a8be91932ae"
+          },
+          {
+            "path": "episodes/wang-wei-lu-zhai/qa/review-fingerprint.json",
+            "kind": "formal_artifact",
+            "exists": true,
+            "bytes": 3526,
+            "sha256": "97e2d45984807511f63736640b890d378974be8a19e6cd6eb41292c102e374cf"
           },
           {
             "path": "episodes/wang-wei-lu-zhai/qa/demo-review-sheet.html",
+            "kind": "formal_artifact",
             "exists": true,
             "bytes": 1943018,
-            "sha256": "2c3971d6903ff3066bc48d1ce6a1224acd9558f27e6cae4f7ede99186d9c617b",
-            "kind": "demo_26s"
-          },
-          {
-            "path": "episodes/wang-wei-lu-zhai/output/lu-zhai-demo.mp4",
-            "exists": true,
-            "bytes": 32018938,
-            "sha256": "71b83a59670be8bc110afb1e0019e573c01c6b12ad22c63a874bdf8d573c1f82",
-            "kind": "demo_26s"
+            "sha256": "2c3971d6903ff3066bc48d1ce6a1224acd9558f27e6cae4f7ede99186d9c617b"
           }
         ]
       }
@@ -857,7 +864,7 @@
       "name": "声音与配音双路线（先声后画）",
       "shortName": "先声后画与逐词对齐",
       "englishName": "Dual-Track Audio & Word-Level Alignment",
-      "description": "贯彻先声后画与音画分离：先出正音热词表（鹿柴/返景/麏麚）与 Scratch/终版 VO，生成逐词时间戳 words.json 与帧级切点 cues.resolved.json，再叠古琴与自然声景混音。",
+      "description": "先声后画声音枢纽（DEC-009 / DEC-010）：采用豆包语音大模型 2.0 分层声线（启蒙段双声线 / 初高中单人深读）+ 原生正音字典锁音，输出 -14 LUFS 纯净母带、words.json 字级时间戳与 DEC-010 逐字变色卡拉 OK ASS 字幕及暗墨托底。",
       "ownerAgent": {
         "id": "4a4b116f-7ea8-4767-ae2f-96eab80f3346",
         "name": "诗声 · Poetry Audio",
@@ -922,34 +929,60 @@
         ]
       },
       "episodeAudit": {
-        "status": "in_progress",
-        "formal4minReady": false,
-        "summary": "正音热词表 hotwords.json（3.1 KB）已落盘；尚缺 4 分钟 Scratch/终版 VO、words.json 逐词时间轴与 cues.resolved.json（output/soundtrack.wav 为 26s Demo 纯环境音轨）。",
-        "blockers": [
-          "缺少 4 分钟 Scratch/终版 VO 配音与 words.json 逐词时间轴，阻塞 M03 锁帧与 M04 带声预演"
-        ],
-        "demoOnlyNotes": "output/soundtrack-raw.wav 与 output/soundtrack.wav（各 4.99 MB）系 render/audio.mjs 为 26 秒 Demo 生成的纯环境音轨，无 4 分钟 VO。",
+        "status": "completed_approved",
+        "formal4minReady": true,
+        "v5MasterReady": true,
+        "summary": "豆包 2.0 双声线母带、正音热词、words.json 字级时间戳、cues.resolved.json 及 DEC-010 逐字变色卡拉 OK 字幕（ASS + 暗墨托底 PNG）全部交付并通过验收。",
+        "blockers": [],
         "artifacts": [
           {
             "path": "episodes/wang-wei-lu-zhai/audio/hotwords.json",
+            "kind": "formal_artifact",
             "exists": true,
-            "bytes": 3091,
-            "sha256": "a317a9c22625522f2fb7282796a89754a08e97017a580efa46da084e8bd76a73",
-            "kind": "formal_4min"
+            "bytes": 3252,
+            "sha256": "c47069f1731590ddb91fc87928d1c6c8bf9a11a7f78537814a8c9b28be451d83"
           },
           {
-            "path": "episodes/wang-wei-lu-zhai/output/soundtrack.wav",
+            "path": "episodes/wang-wei-lu-zhai/audio/words.json",
+            "kind": "formal_artifact",
             "exists": true,
-            "bytes": 4992078,
-            "sha256": "2ed59ec3d57ad9d86e5b78431e9d2442790b4eac4a3903d5e67fabb029ea5e0c",
-            "kind": "demo_26s"
+            "bytes": 50418,
+            "sha256": "85438d8cd8143c95edb5f1f7975d06cb200302b2695f06f28ab8c5d988155e4a"
           },
           {
-            "path": "episodes/wang-wei-lu-zhai/output/soundtrack-raw.wav",
+            "path": "episodes/wang-wei-lu-zhai/audio/cues.resolved.json",
+            "kind": "formal_artifact",
             "exists": true,
-            "bytes": 4992044,
-            "sha256": "668e239268b9fa12e2cc908edb33a892a97198b476b851930d80f620f0f9f21a",
-            "kind": "demo_26s"
+            "bytes": 17546,
+            "sha256": "30f69ba94a85ff00a18b0901f8f495ede7502363716f8a5cb5c5db299df0af4d"
+          },
+          {
+            "path": "episodes/wang-wei-lu-zhai/audio/vo-master-105s.mp3",
+            "kind": "v5_master",
+            "exists": true,
+            "bytes": 2956844,
+            "sha256": "5efc0c04ab93cde0bc78e9ccb54fde4013fa1cf76dbc4c8dcde32a490b14ec73"
+          },
+          {
+            "path": "episodes/wang-wei-lu-zhai/audio/preview-mix-105s.wav",
+            "kind": "v5_master",
+            "exists": true,
+            "bytes": 17728078,
+            "sha256": "1a5f12b6d3d8c7181b9a31b86f3af2900aaa6d768e45bae3127bd3ad742501d2"
+          },
+          {
+            "path": "episodes/wang-wei-lu-zhai/audio/subtitles-karaoke.ass",
+            "kind": "v5_master",
+            "exists": true,
+            "bytes": 6449,
+            "sha256": "bc79c23429cda56c0357115c9bfb05e1f9ae204888c1bd65995401731f3a8f41"
+          },
+          {
+            "path": "episodes/wang-wei-lu-zhai/audio/scrim-bottom-720p.png",
+            "kind": "v5_master",
+            "exists": true,
+            "bytes": 5361,
+            "sha256": "63419dce06a80c4f88699ffe16df41f30c0360d783c7e6c4d7fd9ac37e566a75"
           }
         ]
       }
@@ -960,7 +993,7 @@
       "name": "Asset Bible 唯一外观真值库",
       "shortName": "Asset Bible 外观真值",
       "englishName": "Asset Bible Single Source of Visual Truth",
-      "description": "定义单集 7 大核心资产（AST-LZ-01~07）的唯一外观真值、程序化 vs Blender GLB 边界，并附带 4 张高清实图参考板与可视化 LookDev 风格板。",
+      "description": "Asset Bible 与 DEC-012 35mm 概念图真值库（支持跨集复用）：产出 Asset Bible、可视化 HTML 风格板及 35mm Kodak Vision3 500T 实拍自然光概念图，经肉眼去塑料感过关后直接作为下游 I2V / 2.5D 深度视差的像素真值。",
       "ownerAgent": {
         "id": "d6b59ac7-7f7a-433e-83c1-eadf5d59cb20",
         "name": "诗美 · Poetry LookDev",
@@ -1008,63 +1041,68 @@
       ],
       "decouplingBoundary": {
         "owns": [
-          "单集资产外观/材质/尺寸唯一真值",
-          "程序化 vs GLB 生产边界",
-          "LookDev 实图参考板"
+          "35mm Kodak Vision3 实拍自然光概念图（16:9）、Asset Bible 与可视化风格板（DEC-002 / DEC-012）",
+          "沉淀跨集可复用的朝代地貌、林木青苔、建筑器物实拍概念资产"
         ],
         "neverTouches": [
-          "编写逐帧渲染管线代码",
-          "修改分镜剪辑节奏"
+          "严禁仅交付纯文字/JSON 规范；严禁使用 CG 糖水光与塑料感合成词"
         ]
       },
       "episodeAudit": {
         "status": "completed_approved",
         "formal4minReady": true,
-        "summary": "asset-bible.json（33.6 KB，7 项资产）、lookdev-board.html（68.0 KB）及 4 张高清实图（合计 5.36 MB）全部落盘并获 G1 老板批准。",
+        "v5MasterReady": true,
+        "summary": "G1 及 v5 概念图全部过关：Asset Bible、HTML 风格板、4 张 LookDev 实图及 13 张 35mm 实拍自然光概念图接触表已落盘锁定。",
         "blockers": [],
-        "demoOnlyNotes": "",
         "artifacts": [
           {
             "path": "episodes/wang-wei-lu-zhai/art/asset-bible.json",
+            "kind": "formal_artifact",
             "exists": true,
             "bytes": 33592,
-            "sha256": "92299cac3b2a3a8386dc1d4b6609c65c7c4af19644756ad3abf10f19192211ab",
-            "kind": "formal_4min"
+            "sha256": "92299cac3b2a3a8386dc1d4b6609c65c7c4af19644756ad3abf10f19192211ab"
           },
           {
             "path": "episodes/wang-wei-lu-zhai/art/lookdev-board.html",
+            "kind": "formal_artifact",
             "exists": true,
-            "bytes": 68004,
-            "sha256": "4671a406178ef6c79fa2b7f130a173694dbabde8f15df206a5fe30a9bd1d7b1c",
-            "kind": "formal_4min"
+            "bytes": 2493352,
+            "sha256": "fe051e2fdf314d0729b2de5a4a72fadb8bb2da7d7010555c02f328b190f8e28d"
           },
           {
             "path": "episodes/wang-wei-lu-zhai/art/lookdev/plate-01-forest-godrays.png",
+            "kind": "formal_artifact",
             "exists": true,
             "bytes": 1629031,
-            "sha256": "0750f0e9b5c5e75b8b1a40d3302e9a9341121958ec48444382b100a38467c3ad",
-            "kind": "formal_4min"
+            "sha256": "0750f0e9b5c5e75b8b1a40d3302e9a9341121958ec48444382b100a38467c3ad"
           },
           {
             "path": "episodes/wang-wei-lu-zhai/art/lookdev/plate-02-moss-rock-macro.png",
+            "kind": "formal_artifact",
             "exists": true,
             "bytes": 1264850,
-            "sha256": "7e47fd03da4c7470aba67877fe096be6ef2e9afd2ddf1e7e1f44136e9f913fd7",
-            "kind": "formal_4min"
+            "sha256": "7e47fd03da4c7470aba67877fe096be6ef2e9afd2ddf1e7e1f44136e9f913fd7"
           },
           {
             "path": "episodes/wang-wei-lu-zhai/art/lookdev/plate-03-tang-wooden-fence.png",
+            "kind": "formal_artifact",
             "exists": true,
             "bytes": 1883159,
-            "sha256": "607f491f6cc9d00bc3b9718ab06deed0c088305ce6eee602a7424d8cb7fba400",
-            "kind": "formal_4min"
+            "sha256": "607f491f6cc9d00bc3b9718ab06deed0c088305ce6eee602a7424d8cb7fba400"
           },
           {
             "path": "episodes/wang-wei-lu-zhai/art/lookdev/plate-04-wide-valley-mist.png",
+            "kind": "formal_artifact",
             "exists": true,
             "bytes": 584864,
-            "sha256": "3f1c43362fbd0c9477a1eca2bf66a512d76cbdc6c085f509937e9475ca5f7931",
-            "kind": "formal_4min"
+            "sha256": "3f1c43362fbd0c9477a1eca2bf66a512d76cbdc6c085f509937e9475ca5f7931"
+          },
+          {
+            "path": "episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates-contact-sheet.png",
+            "kind": "v5_master",
+            "exists": true,
+            "bytes": 3391663,
+            "sha256": "ee79c84bac80c802fcb81b4305663b6769432690d8c730b833b400a35569f99e"
           }
         ]
       }
@@ -1075,7 +1113,7 @@
       "name": "经验复盘与踩坑沉淀",
       "shortName": "复盘与踩坑沉淀",
       "englishName": "Retrospective, Pitfalls & RCA Feedback Loop",
-      "description": "记录每次翻车、返工与 poetry-rca 根因诊断，将经验反哺为跨集硬规则（decisions.md / 踩坑记录.md / 风格库与契约更新），防止重复踩坑。",
+      "description": "经验复盘与踩坑沉淀（持续反哺全库）：将首集跑通中沉淀的 DEC-001–DEC-012 重大架构决策、踩坑记录与 poetry-rca 根因诊断规则固化为全库通用红线。",
       "ownerAgent": {
         "id": "d18e6c05-46d5-4504-aadb-a4d23b0e1419",
         "name": "诗枢 · Poetry Pipeline",
@@ -1134,30 +1172,32 @@
       "episodeAudit": {
         "status": "active_ongoing",
         "formal4minReady": true,
-        "summary": "已建立 flow/decisions.md（3.5 KB）、flow/踩坑记录.md（3.4 KB）及 .agents/skills/poetry-rca/SKILL.md（4.7 KB），正持续随 S01E01 迭代沉淀。",
-        "blockers": [],
-        "demoOnlyNotes": "",
+        "v5MasterReady": true,
+        "summary": "持续运转中：已将 DEC-009（豆包 2.0 双声线）、DEC-010（画面字幕解耦）、DEC-012（35mm 概念图双轨管线）正式写入全库规范，后续随 S01E02+ 规模化生产持续复盘反哺。",
+        "blockers": [
+          "待 S01E02+ 跨集批量生产后继续沉淀自动化复盘案例"
+        ],
         "artifacts": [
           {
             "path": "flow/decisions.md",
+            "kind": "shared_infra",
             "exists": true,
-            "bytes": 3555,
-            "sha256": "ed17e3e421110b42b2dc3f659403b24dde7092b02973d8f79ecb6966b601cbf7",
-            "kind": "shared_control"
+            "bytes": 10718,
+            "sha256": "30ea70ca53eacf6d846eff23de8ada8196dc1cd7afc1f053590a48878d5521ab"
           },
           {
             "path": "flow/踩坑记录.md",
+            "kind": "shared_infra",
             "exists": true,
             "bytes": 3422,
-            "sha256": "d8c84e8374f677a92d063fc7dbb0a85211a2c4f3a3388dbc5047cb5ae163f7cd",
-            "kind": "shared_control"
+            "sha256": "d8c84e8374f677a92d063fc7dbb0a85211a2c4f3a3388dbc5047cb5ae163f7cd"
           },
           {
             "path": ".agents/skills/poetry-rca/SKILL.md",
+            "kind": "shared_infra",
             "exists": true,
             "bytes": 4761,
-            "sha256": "a8c6629918846d1b33a1212b2cba1de2df94d852586b4d65df4b0a97d1b874f1",
-            "kind": "shared_control"
+            "sha256": "a8c6629918846d1b33a1212b2cba1de2df94d852586b4d65df4b0a97d1b874f1"
           }
         ]
       }
@@ -1168,7 +1208,7 @@
       "name": "契约隔离与多引擎输入适配路由器",
       "shortName": "契约隔离与多引擎路由",
       "englishName": "Contract Isolation & Multi-Engine Input Router",
-      "description": "流水线核心防火墙：读取上游中立契约（storyboard-5col.json + asset-bible.json + STYLE-01 + cues.resolved.json），校验哈希指纹并按镜头复杂度动态路由编译为 Three.js / Blender / AI 视频 / TTS 引擎专属输入包。",
+      "description": "契约隔离与多引擎输入适配路由器：以中立 JSON/ASS/Concept-Plate 契约隔离上游创意与底层引擎，执行 Schema 校验、SHA-256 新鲜度指纹与 DEC-010/DEC-012 任务编译路由（Clean Plate / I2V / 2.5D / 卡拉 OK 字幕）。",
       "ownerAgent": {
         "id": "d18e6c05-46d5-4504-aadb-a4d23b0e1419",
         "name": "诗枢 · Poetry Pipeline",
@@ -1241,27 +1281,41 @@
         ]
       },
       "episodeAudit": {
-        "status": "in_progress",
-        "formal4minReady": false,
-        "summary": "控制面架构图 pipeline/pipeline-graph.json、交互协作图与只读校验器 validate.mjs 已建成；待 G3/G4 就绪后编写 v2.0 分镜到 Three.js/Blender/AI 的多引擎编译路由器。",
+        "status": "active_ongoing",
+        "formal4minReady": true,
+        "v5MasterReady": true,
+        "summary": "S01E01 契约校验、指纹检查、逐词对齐与卡拉 OK 字幕编译脚本均已跑通；面向全库批量剧集的自动化多引擎 CLI 路由器持续演进中。",
         "blockers": [
-          "需在 M03 锁帧与 M06 逐词对齐后，补齐 v2.0 协议到 M11 引擎的自动编译转换器"
+          "面向全库批量生产的跨集自动调度 CLI 路由器待 S01E02 实战深化"
         ],
-        "demoOnlyNotes": "",
         "artifacts": [
           {
-            "path": "flow/project.json",
+            "path": "scripts/check_episode.py",
+            "kind": "shared_infra",
             "exists": true,
-            "bytes": 3944,
-            "sha256": "8763840c0a32ab49076e650fdc4ab2a3e26b12c22753c9d048cf31f9a030e1f8",
-            "kind": "shared_control"
+            "bytes": 6948,
+            "sha256": "d5f06702cf5ae4c4e2ee789c9d0f5ad4655b82cb973c67275e82e6f73b46fdee"
           },
           {
-            "path": "docs/bot-handoff-protocol.md",
+            "path": "scripts/review_fingerprint.py",
+            "kind": "shared_infra",
             "exists": true,
-            "bytes": 2969,
-            "sha256": "0f7ea8e9e2a172afb67a96f4e9e7db869783f98fde06ac51b785f042c6926fee",
-            "kind": "shared_control"
+            "bytes": 4266,
+            "sha256": "385e863d8a7031689c0f59e03e514f99ed568aa6a846d40a51d920fd2d8d939c"
+          },
+          {
+            "path": "scripts/resolve_word_cues.py",
+            "kind": "shared_infra",
+            "exists": true,
+            "bytes": 7971,
+            "sha256": "083e880b4679803017954bac91f98037d3d218425cebde05c4a843188656ee0c"
+          },
+          {
+            "path": "scripts/build_karaoke_subtitles.py",
+            "kind": "shared_infra",
+            "exists": true,
+            "bytes": 12192,
+            "sha256": "d4c2b93eac519d5e196b91f1c934ad57975a8654ff3a70b25f15aa6b443ed9fd"
           }
         ]
       }
@@ -1272,7 +1326,7 @@
       "name": "底层渲染与生成基础设施",
       "shortName": "底层渲染与 TTS 基础设施",
       "englishName": "Underlying Render, GenAI & TTS Infrastructure",
-      "description": "提供可替换的底层执行算力：Three.js/GLSL 实时程序化场景引擎、Blender/GLB 资产管线、AI 图像/视频生成接口，以及 TTS/FFmpeg 音视频编解码底座。",
+      "description": "底层渲染与生成基础设施（v5 双轨）：提供 I2V 图生视频、2.5D 深度光学视差、FFmpeg 0.40s xfade + 35mm 胶片后期、豆包语音 2.0 TTS（scripts/doubao_tts.py）、ASS 独立字幕压制及像素级 QC 三件套（淘汰纯积木 3D）。",
       "ownerAgent": {
         "id": "1cda86e2-10a1-4a9b-ad3d-e6f4d2cb0152",
         "name": "诗境引擎 · Poetry Engine",
@@ -1330,41 +1384,39 @@
         ]
       },
       "episodeAudit": {
-        "status": "ready_needs_v2_upgrade",
-        "formal4minReady": false,
-        "summary": "Three.js 引擎（engine/director.js 等 7 个模块）、render/capture.mjs、render/audio.mjs 与 viewer/index.html 均已跑通 26s Demo（v1.0）；需升级支持 v2.0 5 列分镜、GLB 混合管线及 TTS 对齐。",
-        "blockers": [
-          "当前 engine/director.js 面向 storyboard.json v1.0（4 镜），需通过 M10 适配升级以承载 4 分钟 18 镜与 GLB 高精资产"
-        ],
-        "demoOnlyNotes": "已完整验证 1280×720 24fps 624 帧捕获与 FFmpeg 封装链路。",
+        "status": "completed_approved",
+        "formal4minReady": true,
+        "v5MasterReady": true,
+        "summary": "v5 双轨 I2V/2.5D 深度视差 + 35mm 胶片后期 + 豆包 2.0 TTS + DEC-010 独立字幕压制底座已在 S01E01 92.33s 正片全量跑通验收。",
+        "blockers": [],
         "artifacts": [
           {
-            "path": "engine/director.js",
+            "path": "scripts/doubao_tts.py",
+            "kind": "shared_infra",
             "exists": true,
-            "bytes": 14384,
-            "sha256": "7a941e6f287be65e7b63a52d46ee9d7480ccca50a6a22e82f6b136f34df5d210",
-            "kind": "shared_control"
+            "bytes": 22195,
+            "sha256": "a50fe6f2a92a26e59cc91dfdb78f85a72c1acb94c1a17515103b610a4fa286fe"
           },
           {
-            "path": "render/capture.mjs",
+            "path": "scripts/qc_render.py",
+            "kind": "shared_infra",
             "exists": true,
-            "bytes": 5444,
-            "sha256": "4161d2a8ca3a84de7daa78ba49d41661f1cb9f269cb3bc2cb67f9f7f8f728f59",
-            "kind": "shared_control"
+            "bytes": 33562,
+            "sha256": "963454e371b48de3ee2fac45047c85520ecd7c5b299e52d5204d4cbd431c8ff1"
           },
           {
-            "path": "render/audio.mjs",
+            "path": "scripts/motion_check.py",
+            "kind": "shared_infra",
             "exists": true,
-            "bytes": 11680,
-            "sha256": "8ed553e7a2e4f216e8279af8afacfe2af852413dadf13c8153d3a2ed8c34fd1b",
-            "kind": "shared_control"
+            "bytes": 5305,
+            "sha256": "266609ac9823f2b59e8d969891ed5b1d21c37379433d723885fdaf3ebf564282"
           },
           {
-            "path": "viewer/index.html",
+            "path": "scripts/text_fit.py",
+            "kind": "shared_infra",
             "exists": true,
-            "bytes": 1105,
-            "sha256": "74399cc388c8b6c6a891e7908499bc283a601e14202ffa224cdb05ea7ae0533a",
-            "kind": "shared_control"
+            "bytes": 6164,
+            "sha256": "dab99dddb8bd5b5c9e7d5bdb723b3ab5159573d09bceb9e6dc947cafe48ee2f2"
           }
         ]
       }
@@ -1373,7 +1425,7 @@
   "gates": [
     {
       "id": "G0",
-      "name": "原典校勘与史实考据定调",
+      "name": "原典校勘、史实考据与全库分级路由",
       "moduleIds": [
         "M01"
       ],
@@ -1389,11 +1441,12 @@
       ],
       "criteria": "原典校勘无误、A–E 分级清晰、正音字形红线（鹿柴/返景/麏麚）锁死。",
       "humanGatedRule": "老板 kobe zhong 审阅拍板后写入审批锁。",
-      "autonomousRule": "考据 Schema 与正音守卫脚本全绿即自动放行。"
+      "autonomousRule": "考据 Schema 与正音守卫脚本全绿即自动放行。",
+      "note": "《鹿柴》原典与读音（Lù Zhài / fǎn jǐng / jūn jiā）锁定，归类启蒙/小学短诗 90–120s 路由。"
     },
     {
       "id": "G1",
-      "name": "风格圣经、Asset Bible 与实图验收",
+      "name": "风格圣经、Asset Bible 与 35mm 概念图验收（DEC-012）",
       "moduleIds": [
         "M12",
         "M08",
@@ -1402,119 +1455,128 @@
       "owner": "诗美 · Poetry LookDev",
       "approver": "kobe zhong",
       "status": "approved",
-      "approvedAt": "2026-12-23T07:12:00+01:00",
+      "approvedAt": "2026-12-23",
       "approvedBy": "kobe zhong",
       "requiredArtifacts": [
         "style-bible/STYLE-01-tang-forest-celadon.json",
         "episodes/wang-wei-lu-zhai/art/asset-bible.json",
-        "episodes/wang-wei-lu-zhai/art/lookdev-board.html"
+        "episodes/wang-wei-lu-zhai/art/lookdev-board.html",
+        "episodes/wang-wei-lu-zhai/renders/v5-full-92s/plates-contact-sheet.png"
       ],
       "criteria": "风格圣经锁定、7 项核心资产边界清晰、必须附带高清实图参考板（DEC-002）。",
       "humanGatedRule": "老板审阅 LookDev 实图风格板并批准。",
-      "autonomousRule": "风格圣经与资产库 Schema 通过且实图齐备即自动放行。"
+      "autonomousRule": "风格圣经与资产库 Schema 通过且实图齐备即自动放行。",
+      "note": "STYLE-01 青绿唐风 + 13 张 35mm Kodak Vision3 实拍自然光概念图通过去塑料感肉眼验收。"
     },
     {
       "id": "G2",
-      "name": "4 分钟剧本与试读测时定稿",
+      "name": "分层叙事剧本与正音测时定稿",
       "moduleIds": [
         "M02",
         "M06"
       ],
       "owner": "诗导 · Poetry Director",
       "approver": "kobe zhong",
-      "status": "pending",
-      "approvedAt": null,
-      "approvedBy": null,
+      "status": "approved",
+      "approvedAt": "2026-12-23T07:56:00+01:00",
+      "approvedBy": "kobe zhong",
       "requiredArtifacts": [
         "episodes/wang-wei-lu-zhai/screenplay/script-4min.md",
         "episodes/wang-wei-lu-zhai/audio/hotwords.json"
       ],
       "criteria": "6 幕叙事完整、无史实越界、完成 Scratch VO 试读测时并核准正音热词。",
       "humanGatedRule": "剧本成稿 + 试读测时完成后呈老板拍板。",
-      "autonomousRule": "剧本字数/时长在 240s±5% 且正音热词校验通过即自动放行。"
+      "autonomousRule": "剧本字数/时长在 240s±5% 且正音热词校验通过即自动放行。",
+      "note": "剧本结构与启蒙/小学短诗精炼叙事节奏定稿，正音字典锁定。"
     },
     {
       "id": "G3",
-      "name": "精细 5 列分镜总表与逐词时间轴锁帧",
+      "name": "分镜协议、豆包 2.0 双声线与逐字字幕锁帧（DEC-009/010）",
       "moduleIds": [
         "M03",
         "M06"
       ],
       "owner": "诗导 · Poetry Director",
       "approver": "kobe zhong",
-      "status": "pending",
-      "approvedAt": null,
-      "approvedBy": null,
+      "status": "approved",
+      "approvedAt": "2026-12-23",
+      "approvedBy": "kobe zhong",
       "requiredArtifacts": [
         "episodes/wang-wei-lu-zhai/screenplay/storyboard-5col.json",
         "episodes/wang-wei-lu-zhai/audio/words.json",
-        "episodes/wang-wei-lu-zhai/audio/cues.resolved.json"
+        "episodes/wang-wei-lu-zhai/audio/cues.resolved.json",
+        "episodes/wang-wei-lu-zhai/audio/subtitles-karaoke.ass"
       ],
       "criteria": "24fps 逐帧切点与 words.json 对齐（floor_to_frame）、高风险 P0 镜头清单明确、双画幅字幕不越安全区。",
       "humanGatedRule": "审阅可视化分镜与逐词切点后由老板放行。",
-      "autonomousRule": "resolve_word_cues 与 text_fit 校验全绿即自动放行。"
+      "autonomousRule": "resolve_word_cues 与 text_fit 校验全绿即自动放行。",
+      "note": "豆包 2.0 双声线母带、words.json 逐词对齐与 DEC-010 逐字变色 ASS 卡拉 OK 字幕全量落盘。"
     },
     {
       "id": "G4",
-      "name": "带声预演（Animatic）与多引擎路由放行",
+      "name": "节奏测时预演与 v5 实拍质感 A/B 试拍放行（DEC-012）",
       "moduleIds": [
         "M04",
         "M10"
       ],
       "owner": "诗审 · Poetry QA & Cut",
       "approver": "kobe zhong",
-      "status": "not_started",
-      "approvedAt": null,
-      "approvedBy": null,
+      "status": "approved",
+      "approvedAt": "2026-12-23",
+      "approvedBy": "kobe zhong",
       "requiredArtifacts": [
-        "episodes/wang-wei-lu-zhai/qa/animatic-4min.mp4",
-        "episodes/wang-wei-lu-zhai/qa/g4-animatic-report.json"
+        "episodes/wang-wei-lu-zhai/audio/timing-delta-report.json",
+        "episodes/wang-wei-lu-zhai/renders/v5-realism-ab/ab-v4-vs-v5-realism.png",
+        "episodes/wang-wei-lu-zhai/renders/v5-realism-ab/lu-zhai-v5-realism-demo.mp4"
       ],
       "criteria": "全片带声预演节奏流畅、总长与音画呼吸达标、M10 多引擎路由包编译无误。",
       "humanGatedRule": "老板看完 4 分钟带声预演后批复进入高算力生产。",
-      "autonomousRule": "预演总长/静帧/音画偏移校验全绿即自动派发 M05 试拍。"
+      "autonomousRule": "预演总长/静帧/音画偏移校验全绿即自动派发 M05 试拍。",
+      "note": "v4 vs v5 35mm 实拍质感 A/B 试拍通过，正式淘汰积木 3D 与 CG 糖水光并放行全片。"
     },
     {
       "id": "G5",
-      "name": "高风险 P0 试拍与全片单镜入线验收",
+      "name": "15 镜 I2V/2.5D 深度视差全量生产与纯净底片验收",
       "moduleIds": [
         "M05",
         "M11"
       ],
       "owner": "诗境引擎 · Poetry Engine + 诗审 · Poetry QA & Cut",
       "approver": "kobe zhong",
-      "status": "not_started",
-      "approvedAt": null,
-      "approvedBy": null,
+      "status": "approved",
+      "approvedAt": "2026-12-23",
+      "approvedBy": "kobe zhong",
       "requiredArtifacts": [
-        "episodes/wang-wei-lu-zhai/qa/high-risk-shots-report.json",
-        "episodes/wang-wei-lu-zhai/qa/shot-qa-matrix.json"
+        "episodes/wang-wei-lu-zhai/renders/v5-full-92s/build_v5_full.py",
+        "episodes/wang-wei-lu-zhai/renders/v5-full-92s/v5-full-contact-sheet.png"
       ],
       "criteria": "7 个高风险 P0 镜头先试拍通过，全片 18 镜像素级 QC 与运动量检测全部入线。",
       "humanGatedRule": "先验 P0 试拍样镜，再验全片单镜矩阵后放行终剪。",
-      "autonomousRule": "qc_render 与 motion_check 全镜绿灯即自动进入 M07 精剪。"
+      "autonomousRule": "qc_render 与 motion_check 全镜绿灯即自动进入 M07 精剪。",
+      "note": "S01–S15 全片 15 镜纯净底片 + 0.40s xfade + 35mm 胶片后期合流通过逐镜接触表抽检。"
     },
     {
       "id": "G6",
-      "name": "成片两遍终审与双交付签发",
+      "name": "92.33s v5 正片终审与归档/手机双交付签发（DEC-010/012）",
       "moduleIds": [
         "M07",
         "M09"
       ],
       "owner": "诗审 · Poetry QA & Cut + Candyboy",
       "approver": "kobe zhong",
-      "status": "not_started",
-      "approvedAt": null,
-      "approvedBy": null,
+      "status": "approved",
+      "approvedAt": "2026-12-23",
+      "approvedBy": "kobe zhong",
       "requiredArtifacts": [
-        "episodes/wang-wei-lu-zhai/output/lu-zhai-4min-master.mp4",
-        "episodes/wang-wei-lu-zhai/output/lu-zhai-4min-mobile.mp4",
-        "episodes/wang-wei-lu-zhai/qa/review-sheet.html",
-        "episodes/wang-wei-lu-zhai/qa/review-fingerprint.json"
+        "episodes/wang-wei-lu-zhai/output/lu-zhai-v5-archive-720p.mp4",
+        "episodes/wang-wei-lu-zhai/output/lu-zhai-v5-mobile-preview.mp4",
+        "episodes/wang-wei-lu-zhai/qa/review-fingerprint.json",
+        "episodes/wang-wei-lu-zhai/renders/v5-full-92s/v5-full-contact-sheet.png"
       ],
       "criteria": "针对真实发出的归档版与 ≤50MB 手机版完成两遍回看终审，上游新鲜度指纹 100% 匹配，并完成 M09 复盘入账。",
       "humanGatedRule": "老板观看真实交付成片并最终签发发布。",
-      "autonomousRule": "仍保留 G6 人工终审签发（发布前最后一道闸门）。"
+      "autonomousRule": "仍保留 G6 人工终审签发（发布前最后一道闸门）。",
+      "note": "S01E01《鹿柴》92.33s v5 完整正片获老板终审通过：720p 归档版 57.83 MB + 手机预览版 31.81 MB（<50 MB）。"
     }
   ],
   "steps": [
@@ -1904,7 +1966,7 @@
         },
         {
           "phase": "两遍人工回看终审",
-          "detail": "第一遍关声查画面/构图/字形（严禁返影/青莓）；第二遍合声查节奏/正音（鹿柴 Lù Zhài / 返景 fǎn yǐng）。"
+          "detail": "第一遍关声查画面/构图/字形（严禁返影/青莓）；第二遍合声查节奏/正音（鹿柴 Lù Zhài / 返景 fǎn jǐng）。"
         },
         {
           "phase": "归档 + 手机双交付",
@@ -1917,8 +1979,8 @@
     {
       "id": "overview",
       "label": "总览全图",
-      "title": "5 层 × 12 模块全链路协作总览",
-      "description": "完整呈现《诗境》从跨集风格圣经（D）、前期定调与分镜（A）、资产声音与复盘支撑（S）、预演生产验收（B）到契约隔离与多引擎底座（C）的全貌与实时 S01E01《鹿柴》盘点状态。",
+      "title": "v5 全库通用 5 层 × 12 模块协作总览",
+      "description": "面向 chinese-poetry 全库（5.5万唐诗+26万宋诗+2.1万宋词）的 12 模块解耦流水线。S01E01《鹿柴》92.33s v5 正片已获老板终审通过（G0–G6 全绿），正式固化 DEC-010（画面字幕解耦）与 DEC-012（35mm 实拍概念图双轨管线）。",
       "highlightModules": [
         "M12",
         "M01",
@@ -1953,9 +2015,9 @@
     },
     {
       "id": "preproduction_gates",
-      "label": "前期定调与闸门",
-      "title": "前期定调与 G0–G3 质量闸门主线",
-      "description": "聚焦 M12 风格库、M01 考据定调、M08 Asset Bible、M02 剧本测时与 M03 5 列分镜。当前 S01E01 的 G0/G1 已获老板批准，核心推进焦点在 G2/G3 剧本测时与分镜锁帧。",
+      "label": "前期定调与全库路由",
+      "title": "M01 诗词分级路由与 G0–G3 前期定调",
+      "description": "M01 入口按学段与篇幅自动路由：启蒙/小学短诗 90–120s、初高中名篇 150–210s、长篇诗词弹性时长；M12 与 M08 沉淀跨集风格圣经与 35mm 实拍概念资产。S01E01 G0–G3 均已过关。",
       "highlightModules": [
         "M12",
         "M01",
@@ -1977,47 +2039,49 @@
     },
     {
       "id": "audio_first_alignment",
-      "label": "先声后画与逐词对齐",
-      "title": "先声后画、音画分离与逐词帧级对齐",
-      "description": "以 M06 为声音枢纽：承接 M01 正音红线（鹿柴 Lù Zhài / 返景 fǎn yǐng）与 M02 旁白稿，反向输出 Scratch 测时与 words.json 逐词时间戳驱动 M03 锁帧、M04 预演与 M07 母带合流。",
+      "label": "DEC-010 声画字幕解耦",
+      "title": "先声后画、豆包 2.0 双声线与 DEC-010 字幕解耦",
+      "description": "M06 承接 M01 正音红线（鹿柴 Lù Zhài / 返景 fǎn jǐng）输出豆包 2.0 母带与 words.json；M05 只产纯净无字底片（Clean Plate），M07 后期独立压制大字号暗墨托底 + 逐字变色卡拉 OK 字幕（DEC-010）。",
       "highlightModules": [
         "M01",
         "M02",
         "M06",
         "M03",
-        "M04",
+        "M05",
         "M07"
       ],
       "highlightEdgeTypes": [
-        "audio"
+        "audio",
+        "data"
       ],
       "highlightGates": [
         "G0",
         "G2",
         "G3",
-        "G4",
         "G6"
       ]
     },
     {
       "id": "animatic_highrisk",
-      "label": "预演与高风险试拍",
-      "title": "带声预演（G4）与高风险 P0 试拍验收（G5/G6）",
-      "description": "严格贯彻「预演先测总长 → P0 高风险 7 镜先试拍 → 全片 18 镜单镜入线 → 真实交付文件两遍终审 → M09 踩坑沉淀」，把返工代价挡在全量渲染之前。",
+      "label": "DEC-012 35mm 双轨试拍",
+      "title": "DEC-012 概念图先行 · 35mm 实拍质感双轨管线",
+      "description": "诗美（M08）先产 35mm Kodak Vision3 实拍自然光概念图 → G4 A/B 试拍去塑料感过关 → 诗境引擎（M05/M11）直驱 I2V / 2.5D 深度光学视差 + 35mm 胶片后期，淘汰积木 3D 与 CG 糖水光，G5/G6 双交付终审。",
       "highlightModules": [
-        "M03",
+        "M12",
+        "M08",
         "M04",
         "M05",
         "M07",
-        "M08",
         "M09",
         "M11"
       ],
       "highlightEdgeTypes": [
+        "style",
         "gate",
         "feedback"
       ],
       "highlightGates": [
+        "G1",
         "G4",
         "G5",
         "G6"
@@ -2026,8 +2090,8 @@
     {
       "id": "contract_multi_engine",
       "label": "契约隔离与多引擎适配",
-      "title": "M10 契约隔离防火墙与 M11 多引擎可插拔架构",
-      "description": "上游创意层（M12/M08/M03/M06）只输出引擎无关的中立协议 JSON；M10 统一做 Schema 校验、SHA-256 指纹比对并路由编译给 M11（Three.js / Blender GLB / AI 生成 / TTS），换引擎不改剧本分镜。",
+      "title": "M10 契约隔离防火墙与 M11 v5 双轨渲染底座",
+      "description": "上游创意层（M12/M08/M03/M06）仅输出中立协议 JSON、35mm 概念图与 ASS 字幕契约；M10 做 Schema/SHA-256 校验并路由至 M11（I2V / 2.5D 视差 / FFmpeg 35mm 后期 / 豆包 2.0 TTS），换引擎不改剧本。",
       "highlightModules": [
         "M12",
         "M08",
@@ -2049,8 +2113,8 @@
     {
       "id": "dual_mode_dispatch",
       "label": "双模式自动调度",
-      "title": "人工把关（human_gated）与 Agent 自动调度（autonomous）双模式",
-      "description": "首集 S01E01 锁定 human_gated 模式，每个闸门先交老板 kobe zhong 拍板；流程稳定后由诗枢一键切至 autonomous 模式，G0–G5 校验绿灯且哈希未漂移即自动派发下游，仅 G6 保留人工终审。",
+      "title": "人工把关（human_gated）与全库 Agent 自动调度（autonomous）",
+      "description": "S01E01 样板间已完成 human_gated 全流程验证（G0–G6 老板终审通过）；流程稳定后可一键切至 autonomous 模式，面向 chinese-poetry 全库规模化生产，G0–G5 自动放行、G6 保留终审把关。",
       "highlightModules": [
         "M01",
         "M02",
@@ -2075,6 +2139,66 @@
         "G5",
         "G6"
       ]
+    }
+  ],
+  "pipelineVersion": "v5.0",
+  "corpusScale": {
+    "repository": "chinese-poetry/chinese-poetry",
+    "scope": "5.5 万唐诗 + 26 万宋诗 + 2.1 万宋词",
+    "positioning": "面向中华古诗词全库的通用规模化 AIGC 影视生产体系；S01E01《鹿柴》92.33s v5 正片为已终审通过的 1 号样板间。",
+    "m01DurationRouting": [
+      {
+        "tier": "启蒙 / 小学短诗",
+        "targetDurationSec": "90–120s",
+        "narrativeStructure": "简单引入 → 清晰朗读 → 诗意画面 → 动人小故事 / 余韵",
+        "voiceLine": "豆包 2.0 双声线（渊博小叔 2.0 讲解 + 天才童声 2.0 诵诗）",
+        "sampleEpisode": "S01E01 王维《鹿柴》（92.33s 成片，已终审通过）"
+      },
+      {
+        "tier": "初高中名篇",
+        "targetDurationSec": "150–210s",
+        "narrativeStructure": "历史切口 → 原典深读 → 意象拆解 → 诗境延展与余韵",
+        "voiceLine": "豆包 2.0 单人深读（渊博小叔 2.0 全片讲读）",
+        "sampleEpisode": "规划中（S01E02+）"
+      },
+      {
+        "tier": "长篇诗词",
+        "targetDurationSec": "弹性时长（按篇幅与内容密度动态分章）",
+        "narrativeStructure": "多幕章回叙事 → 核心段落诵读 → 意境全景收束",
+        "voiceLine": "豆包 2.0 单人深读或分角色声线",
+        "sampleEpisode": "规划中"
+      }
+    ],
+    "crossEpisodeReuse": {
+      "M12": "跨集风格圣经库（STYLE-01 青绿唐风等）：一次定调复用同朝代/同美学谱系剧集，锁死色板、35mm Kodak Vision3 光学后期参数与反 CG 禁词红线。",
+      "M08": "35mm 实拍自然光概念资产库（Asset Bible + Concept Plates）：按朝代、地貌、建筑与器物沉淀可复用像素真值锚点，避免逐集从零重造。"
+    }
+  },
+  "architectureDecisions": [
+    {
+      "id": "DEC-010",
+      "title": "画面与字幕彻底解耦（纯净底片 + 逐字变色卡拉 OK 字幕）",
+      "status": "LOCKED",
+      "modules": [
+        "M06",
+        "M07",
+        "M10",
+        "M11"
+      ],
+      "summary": "3D/视频渲染与引擎层只产出纯净无字底片（Clean Plate），严禁硬烧字幕；后期由 FFmpeg + ASS 独立压制大字号高对比字幕（Noto Serif CJK SC Bold，叙事 46px / 诵诗 56px @ 720p）+ 底部暗墨渐变托底（scrim-bottom-720p.png）+ 基于 words.json 的 {\\kf} 逐字变色卡拉 OK（象牙白 #EAE6DC → 暖唐金 #FFD166）。"
+    },
+    {
+      "id": "DEC-012",
+      "title": "v5「概念图先行 · 35mm 实拍质感」双轨渲染管线",
+      "status": "LOCKED",
+      "modules": [
+        "M05",
+        "M08",
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "summary": "诗美（M08）先产出 35mm Kodak Vision3 500T 实拍自然光概念图并经肉眼去塑料感验收 → 过关后由诗境引擎（M05/M10/M11）直驱 I2V（图生视频）/ 2.5D 深度光学视差 + 0.40s 电影叠化（xfade）+ 统一 35mm 胶片后期（颗粒/暗角/低饱和克制光影），正式淘汰纯程序化积木 3D 与 CG 糖水光。"
     }
   ]
 }

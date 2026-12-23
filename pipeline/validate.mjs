@@ -60,6 +60,13 @@ function main() {
   if (!graph.dispatchModes?.modes?.human_gated || !graph.dispatchModes?.modes?.autonomous) {
     errors.push("Missing dual dispatch modes (human_gated / autonomous)");
   }
+  const decIds = (graph.architectureDecisions || []).map((d) => d.id);
+  for (const dec of ["DEC-010", "DEC-012"]) {
+    if (!decIds.includes(dec)) errors.push(`Missing v5 architecture decision: ${dec}`);
+  }
+  if (!graph.corpusScale?.repository || (graph.corpusScale?.m01DurationRouting || []).length < 3) {
+    errors.push("Missing corpusScale or M01 3-tier duration routing");
+  }
 
   // 2. Verify all edge references
   const modSet = new Set((graph.modules || []).map((m) => m.id));
@@ -173,7 +180,7 @@ function main() {
   if (JSON_OUT) {
     console.log(JSON.stringify(report, null, 2));
   } else {
-    console.log(`=== 诗境 12 模块流水线只读盘点校验 ===`);
+    console.log(`=== 诗境 12 模块流水线只读盘点校验（${graph.pipelineVersion || "v1"}） ===`);
     console.log(`剧集: ${report.episode.code} 《${report.episode.title}》 | 模式: ${report.activeMode}`);
     console.log(
       `架构规模: ${report.schemaCounts.layers} 层 / ${report.schemaCounts.modules} 模块 / ${report.schemaCounts.steps} 步 / ${report.schemaCounts.gates} 闸门 / ${report.schemaCounts.edges} 连线 / ${report.schemaCounts.coreMechanisms} 核心机制`

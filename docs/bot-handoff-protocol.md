@@ -1,12 +1,30 @@
-# 诗境 · 6 位专家统一指针派发与交接规范
+# 诗境 · 全库通用流水线统一指针派发与交接规范（v5）
 
-> 适用于 Candyboy（总指挥）及诗研、诗美、诗导、诗声、诗境引擎、诗审全部 6 位专家 Bot。
+> 适用于 Candyboy（总指挥）及诗研、诗美、诗导、诗声、诗境引擎、诗审、诗枢全部 7 位专职伙伴。
+> 体系定位：面向 `chinese-poetry/chinese-poetry` 全库（5.5 万唐诗 + 26 万宋诗 + 2.1 万宋词）的 12 模块通用规模化 AIGC 影视生产流水线；S01E01《鹿柴》（92.33s v5 正片）为已获老板终审通过的 1 号样板间。
 
 ## 1. 指针化派发（Pointer-Based Dispatch）
 - 总指挥派单时，**只传递文件相对路径指针 + 明确范围 + 硬性验收标准**，禁止在消息里大段粘贴已落盘的 JSON、长剧本或美术规范正文，防止上下文漂移与版本错配。
-- 所有专家动工前，必须先读取 `AGENTS.md` → `flow/project.json` → 对应剧集 `episode.json` → 任务卡 `flow/tasks/T*.md`，确认上游闸门已为 `approved` 且依赖指纹为 `FRESH`。
+- 所有专家动工前，必须先读取 `AGENTS.md` → `flow/project.json` → `flow/decisions.md` → 对应剧集 `episode.json` → 任务卡 `flow/tasks/T*.md`，确认上游闸门已为 `approved` 且依赖指纹为 `FRESH`。
 
-## 2. 强制 6 字段交接汇报
+## 2. M01 全库诗词分级路由规则（入口必检）
+每部新剧集在 **M01（诗研 + 诗导）** 立项考据时，必须先标注学段分级并按以下路由向下游派单，严禁一刀切：
+- **启蒙 / 小学短诗（`90–120s`）**：采用轻盈故事化结构（简单引入 → 清晰朗读 → 诗意画面 → 动人小故事/余韵）；声音采用豆包 2.0 双声线（渊博小叔 2.0 讲解 + 天才童声 2.0 诵诗）。样板：S01E01《鹿柴》（92.33s）。
+- **初高中名篇（`150–210s`）**：采用历史切口 → 原典深读 → 意象拆解 → 诗境延展结构；声音采用豆包 2.0 单人深读（渊博小叔 2.0 全片讲读）。
+- **长篇诗词（弹性时长）**：按篇幅与叙事密度动态分章，经 G2 试读测时锁定实际总长。
+
+## 3. 核心架构交接红线（v5 强制生效）
+
+### 3.1 DEC-010｜画面与字幕彻底解耦（M05 / M06 / M07 / M11）
+- **纯净底片交接（Clean Plate）**：`诗境引擎`（M05 / M11）产出的 3D / I2V / 2.5D 视频底片严禁硬烧底部对白或诗句字幕，仅交付纯净无字底片（可保留约定片头书法诗题印章与电影黑边），确保调整字幕样式无需重渲画面。
+- **独立卡拉 OK 字幕压制**：`诗声`（M06）交付原生字级时间戳 `audio/words.json`、暗墨渐变托底 `audio/scrim-bottom-720p.png` 及由 `scripts/build_karaoke_subtitles.py` 生成的 `audio/subtitles-karaoke.ass`（`Noto Serif CJK SC Bold`，叙事 46px / 诵诗 56px @ 720p，未读象牙白 `#EAE6DC` → 已读暖唐金 `#FFD166`）；由 `诗审 / 合流管线`（M07）在成片合流阶段通过 FFmpeg + ASS 独立压制。
+
+### 3.2 DEC-012｜v5「概念图先行 · 35mm 实拍质感」双轨渲染管线（M08 / M05 / M11 / M12）
+- **概念图先行过关再动工**：`诗美`（M08）必须先按 **Kodak Vision3 500T 35mm 实拍自然光** 语法产出 16:9 意境概念图及接触表（严禁使用 `volumetric god-rays` / `unreal engine` / `8k render` / `CG 糖水光` 等塑料感提示词），经肉眼去塑料感验收通过后，方可交接给下游作为像素真值。
+- **双轨直驱渲染**：`诗境引擎`（M05 / M11）承接过关概念图，直驱 **I2V（图生视频，首帧锁定）** 或 **2.5D 深度光学视差**，配合 3.5–8.5s 防视觉疲劳切镜、`0.40s` 电影叠化（`xfade`）与统一 35mm 胶片后期（`saturation=0.92, contrast=1.03, noise=alls=3, vignette=PI/7`）合成纯净底片；**正式淘汰纯程序化积木 3D 与 CG 糖水光**。
+- **跨集资产复用（M12 / M08）**：同朝代、同地貌或同美学谱系的新剧集，`诗美` 必须优先检索并复用 `style-bible/`（M12 风格圣经）与既有 35mm 实拍概念资产（M08），仅对新增意象补产概念图，禁止每集推倒重来。
+
+## 4. 强制 6 字段交接汇报
 任何专家完成阶段性任务或提交闸门验收时，回复必须包含以下 6 个固定字段：
 1. **做了什么**：本次完成的核心动作摘要。
 2. **为什么**：关键创作或技术取舍的依据（引用 `flow/decisions.md` 或上游规范）。
@@ -15,15 +33,16 @@
 5. **问题与解决**：过程中遇到的阻塞、妥协或已修复缺陷；若触发 `poetry-rca` 必须附 `flow/踩坑记录.md` 条目编号。
 6. **下一步**：建议放行给哪位下游专家，或明确需要老板/总指挥拍板的事项。
 
-## 3. 视觉工种硬性可视化交付标准
+## 5. 视觉与音画工种硬性可视化交付标准
 - **静态美术与分镜工种（诗美 / 诗导）**：严禁仅交付纯 JSON 或纯文字文档。必须附带直观可视成品：
-  - 诗美：16:9 高清参考实图（`art/lookdev/*.png`）+ 浏览器直开 HTML 风格板（`art/lookdev-board.html`）。
-  - 诗导：除 `script-4min.md` 与 `storyboard-5col.json` 外，必须附带可按时间轴浏览的 HTML 可视化分镜总表（`storyboard-viewer.html`）。
-- **动态渲染与合成工种（诗境引擎 / 诗审）**：除静态抽帧外，动态镜头必须交付可播放 MP4，并附带 `scripts/qc_render.py`、`scripts/motion_check.py`、`scripts/text_fit.py` 实测报告及单文件 `qa/review-sheet.html`。
+  - 诗美：16:9 高清 LookDev 实图（`art/lookdev/*.png`）、35mm 概念图接触表（`plates-contact-sheet.png`）+ 浏览器直开 HTML 风格板（`art/lookdev-board.html`）。
+  - 诗导：除剧本文档与 `storyboard-5col.json` 外，必须附带可按时间轴浏览的 HTML 可视化分镜总表（`storyboard-viewer.html`）。
+- **声音工种（诗声）**：交付豆包 2.0 定稿母带（`-14.0 LUFS` ±0.3，True Peak ≤ `-1.5 dBFS`）、正音热词 `hotwords.json`、`words.json` 及 DEC-010 `subtitles-karaoke.ass`。
+- **动态渲染与终审工种（诗境引擎 / 诗审）**：交付可播放双版本成片（720p 高码率归档母版 CRF 17 + `<50 MB` 手机预览版 CRF 21），并附逐镜抽帧接触表（`v5-full-contact-sheet.png`）、像素级 QC 报告（`qc_render.py` / `motion_check.py` / `text_fit.py`）及 `qa/review-fingerprint.json`。
 
-## 4. 四级诚实验证状态（严禁混用或虚报）
+## 6. 四级诚实验证状态（严禁混用或虚报）
 所有交付与任务卡必须分开如实标注以下 4 项验证状态，**未做的明确标为未验证，禁止用“已抽帧”冒充“已观看运动”**：
-1. **已抽帧**：已对静态参考图或关键帧 PNG 进行肉眼构图/色彩/字幕检查。
+1. **已抽帧**：已对 35mm 概念图、静态参考图或全片逐镜接触表 PNG 进行肉眼构图/质感/字幕检查。
 2. **已观看运动**：已播放连续视频片段或通过 `motion_check.py` + `qc_render.py` 验证无闪帧、黑帧、静帧卡死与异常跳切。
-3. **已听音轨**：已核查音频响度（LUFS/True Peak）、正音读音（`hotwords.json`）与音画同步偏移。
-4. **老板认可**：已获得老板 kobe zhong 明确批准，并在 `episodes/<id>/episode.json` 中记录 `status: "approved"`、`approvedAt` 与 `approvedBy`。
+3. **已听音轨**：已核查音频响度（LUFS/True Peak）、正音读音（`hotwords.json`）与 `words.json` 逐字变色音画同步偏移。
+4. **老板认可**：已获得老板 kobe zhong 明确批准，并在 `episodes/<id>/episode.json` 或 `flow/project.json` 中记录 `status: "approved"`、`approvedAt` 与 `approvedBy`。

@@ -16,7 +16,9 @@
     "taskTemplate": "flow/tasks/TEMPLATE.md",
     "handoffProtocol": "docs/bot-handoff-protocol.md",
     "rcaSkill": ".agents/skills/poetry-rca/SKILL.md",
-    "styleBible": "style-bible/STYLE-01-tang-forest-celadon.json"
+    "styleBible": "style-bible/STYLE-01-tang-forest-celadon.json",
+    "pipelineGraph": "pipeline/pipeline-graph.json",
+    "architectureGraph": "pipeline/architecture-graph.html"
   },
   "studio": {
     "commander": {
@@ -106,6 +108,25 @@
           "qa/review-fingerprint.json",
           "qa/review-sheet.html"
         ]
+      },
+      {
+        "id": "poetry-pipeline",
+        "name": "诗枢 · Poetry Pipeline",
+        "role": "12 模块标准流水线架构、契约隔离与双模式自动调度中枢",
+        "gates": [
+          "G0",
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6"
+        ],
+        "outputs": [
+          "pipeline/pipeline-graph.json",
+          "pipeline/architecture-graph.html",
+          "pipeline/validate.mjs"
+        ]
       }
     ]
   },
@@ -114,8 +135,40 @@
       "id": "wang-wei-lu-zhai",
       "code": "S01E01",
       "title": "鹿柴：一束光的旅程",
+      "poet": "王维",
+      "dynasty": "唐",
+      "tier": "启蒙 / 小学短诗（90–120s）",
+      "pipelineVersion": "v5.0",
       "contractPath": "episodes/wang-wei-lu-zhai/episode.json",
-      "status": "in-progress"
+      "status": "completed_approved",
+      "approvedAt": "2026-12-23",
+      "approvedBy": "kobe zhong",
+      "finalDurationSec": 92.33,
+      "fps": 24,
+      "shotCount": 15,
+      "gatesSummary": {
+        "G0": "approved",
+        "G1": "approved",
+        "G2": "approved",
+        "G3": "approved",
+        "G4": "approved",
+        "G5": "approved",
+        "G6": "approved"
+      },
+      "deliverables": {
+        "archive720p": {
+          "path": "episodes/wang-wei-lu-zhai/output/lu-zhai-v5-archive-720p.mp4",
+          "bytes": 60638204,
+          "sha256": "68950055965461820e9b7b313bcbe639fe497a469334a38ae75564c7cd395261"
+        },
+        "mobilePreview": {
+          "path": "episodes/wang-wei-lu-zhai/output/lu-zhai-v5-mobile-preview.mp4",
+          "bytes": 33354770,
+          "sha256": "d0b32f43e04b8e6d259e080af842a0c5f684222d2f53609ce5ee7a8be91932ae"
+        },
+        "qcContactSheet": "episodes/wang-wei-lu-zhai/renders/v5-full-92s/v5-full-contact-sheet.png",
+        "karaokeSubtitles": "episodes/wang-wei-lu-zhai/audio/subtitles-karaoke.ass"
+      }
     }
   ],
   "requiredFiles": [
@@ -134,5 +187,24 @@
     "scripts/qc_render.py",
     "scripts/motion_check.py",
     "scripts/text_fit.py"
-  ]
+  ],
+  "pipelineVersion": "v5.0",
+  "corpusScale": {
+    "repository": "chinese-poetry/chinese-poetry",
+    "scope": "5.5 万唐诗 + 26 万宋诗 + 2.1 万宋词",
+    "m01DurationRouting": {
+      "elementaryShortPoemSec": "90-120",
+      "secondaryClassicSec": "150-210",
+      "longPoemSec": "flexible"
+    },
+    "crossEpisodeReuse": [
+      "style-bible/",
+      "art/asset-bible.json",
+      "35mm concept plates"
+    ]
+  },
+  "architectureDecisions": {
+    "DEC-010": "画面与字幕彻底解耦：引擎输出纯净无字底片（Clean Plate），后期 FFmpeg + ASS 独立压制大字号高对比 + 底部暗墨托底 + words.json 逐字变色卡拉 OK 字幕。",
+    "DEC-012": "v5「概念图先行 · 35mm 实拍质感」双轨渲染管线：诗美产 35mm Kodak Vision3 实拍自然光概念图 → 诗境引擎直驱 I2V / 2.5D 深度光学视差 + 35mm 胶片后期，淘汰积木 3D 与 CG 糖水光。"
+  }
 }

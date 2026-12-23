@@ -1,0 +1,390 @@
+{
+  "quotaChars": 20000,
+  "alertThresholdRatio": 0.85,
+  "alertThresholdChars": 17000,
+  "usedChars": 530,
+  "remainingChars": 19470,
+  "percentUsed": 2.65,
+  "alertTriggered": false,
+  "updatedAt": "2026-12-23T08:54:24+00:00",
+  "calls": [
+    {
+      "timestamp": "2026-12-23T08:35:30+00:00",
+      "chars": 12,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_ruyayichen_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "鹿柴，返景，青苔，辋川。",
+      "logId": "20261223163529431E4D40D348D764C3D0"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:07+00:00",
+      "chars": 24,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_ruyayichen_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "诗人王维在蓝田辋川，有一座安静的小山谷，叫鹿柴。",
+      "logId": "20261223163606B8F400C55156B67837F3"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:10+00:00",
+      "chars": 3,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_ruyayichen_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "鹿柴。",
+      "logId": "20261223163609CEEEAACFB119376E44C8"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:12+00:00",
+      "chars": 2,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_ruyayichen_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "唐，",
+      "logId": "20261223163611BD828C1ACD577C65F682"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:14+00:00",
+      "chars": 3,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_ruyayichen_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "王维。",
+      "logId": "202612231636134A90E30716F3F796BECB"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:17+00:00",
+      "chars": 12,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_ruyayichen_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "空山不见人，但闻人语响。",
+      "logId": "2026122316361654DC1E79233786691AB6"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:20+00:00",
+      "chars": 12,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_ruyayichen_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "返景入深林，复照青苔上。",
+      "logId": "20261223163618D0BDAC56521DA7827E22"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:25+00:00",
+      "chars": 24,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_female_xiaoxue_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "诗人王维在蓝田辋川，有一座安静的小山谷，叫鹿柴。",
+      "logId": "2026122316362379107B641E58C97DB02D"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:27+00:00",
+      "chars": 3,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_female_xiaoxue_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "鹿柴。",
+      "logId": "20261223163626431E4D40D348D764CBC6"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:30+00:00",
+      "chars": 2,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_female_xiaoxue_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "唐，",
+      "logId": "2026122316362967CBCDAF70457E635C89"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:32+00:00",
+      "chars": 3,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_female_xiaoxue_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "王维。",
+      "logId": "20261223163631F4F4756ADABFB88612AF"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:35+00:00",
+      "chars": 12,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_female_xiaoxue_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "空山不见人，但闻人语响。",
+      "logId": "202612231636346F91456FB5EDE565D423"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:38+00:00",
+      "chars": 12,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_female_xiaoxue_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "返景入深林，复照青苔上。",
+      "logId": "20261223163637439CB3E8CA7C0482E3CB"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:43+00:00",
+      "chars": 24,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "诗人王维在蓝田辋川，有一座安静的小山谷，叫鹿柴。",
+      "logId": "20261223163642545A46DCA6A891852810"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:45+00:00",
+      "chars": 3,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "鹿柴。",
+      "logId": "202612231636459350BF08576A4C641950"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:48+00:00",
+      "chars": 2,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "唐，",
+      "logId": "20261223163647CD172878C192AA637311"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:50+00:00",
+      "chars": 3,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "王维。",
+      "logId": "202612231636495E7DE9741142369315AA"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:52+00:00",
+      "chars": 12,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "空山不见人，但闻人语响。",
+      "logId": "20261223163651B74F0A4B8C1FAA65648C"
+    },
+    {
+      "timestamp": "2026-12-23T08:36:55+00:00",
+      "chars": 12,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "返景入深林，复照青苔上。",
+      "logId": "20261223163654A9D2D99DE2D7D47B0A7D"
+    },
+    {
+      "timestamp": "2026-12-23T08:43:56+00:00",
+      "chars": 18,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "一千多年前，陕西终南山下的蓝田辋川，",
+      "logId": "202612231643554AA0072D0B3E3B86C922"
+    },
+    {
+      "timestamp": "2026-12-23T08:43:59+00:00",
+      "chars": 19,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "诗人王维在深山里，有一座安静的小山谷。",
+      "logId": "2026122316435855817ADB9B568288EC4C"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:03+00:00",
+      "chars": 22,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "它叫鹿柴。柴就是古代山里用木头搭的篱笆围栏。",
+      "logId": "20261223164401D0A820598C716968CB88"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:05+00:00",
+      "chars": 18,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "今天，一起跟着一束光，听听这首小诗。",
+      "logId": "20261223164404B07BAD8791FB709E1B23"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:08+00:00",
+      "chars": 3,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "鹿柴。",
+      "logId": "202612231644072C55413B8062A664DA1F"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:10+00:00",
+      "chars": 2,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "唐，",
+      "logId": "20261223164409E9D83745E23EE3784F1D"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:12+00:00",
+      "chars": 3,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "王维。",
+      "logId": "202612231644111E1463C7EA441E8672D3"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:15+00:00",
+      "chars": 6,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "空山不见人，",
+      "logId": "202612231644148D427EF7E8FC798671A7"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:18+00:00",
+      "chars": 6,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "但闻人语响。",
+      "logId": "20261223164416AA0659044BA160896022"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:20+00:00",
+      "chars": 6,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "返景入深林，",
+      "logId": "2026122316441993FEE4EB2D98D0687F8C"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:23+00:00",
+      "chars": 6,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_tiancaitongsheng_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "复照青苔上。",
+      "logId": "2026122316442209B66FBDF783F2BAE3B5"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:26+00:00",
+      "chars": 18,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "空荡荡的山谷里，一眼望去看不见人影，",
+      "logId": "202612231644259BC121D7D975659A7BA5"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:29+00:00",
+      "chars": 14,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "远处却飘来几声轻轻的说话声。",
+      "logId": "202612231644279BC121D7D975659A7C2D"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:31+00:00",
+      "chars": 23,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "人声散去后，山谷反而更安静了。这就是以声衬静。",
+      "logId": "2026122316443063C8A0AE16CCAF62FA17"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:34+00:00",
+      "chars": 15,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "后两句里，返景的景，就是日光。",
+      "logId": "202612231644322A48326FA3A6FF66FB3F"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:37+00:00",
+      "chars": 18,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "太阳快落山了，一束余光斜斜钻进深林，",
+      "logId": "20261223164435B4D2C23636E72087E3FE"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:39+00:00",
+      "chars": 14,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "悄悄拂过山径上小小的鹿蹄印，",
+      "logId": "20261223164438E49DAB1E498968BBDE4B"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:42+00:00",
+      "chars": 20,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "刚好又照在湿润的绿青苔上，把青苔点亮了。",
+      "logId": "202612231644401AA165FE8FA9166542B3"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:45+00:00",
+      "chars": 18,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "王维既是诗人，也是唐代有名的大画家。",
+      "logId": "202612231644432369F6F0EE5014BE6C59"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:48+00:00",
+      "chars": 25,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "傍晚时，他爱独自走到林间坐一会儿，什么也不急着说，",
+      "logId": "20261223164446D84ACED654F57665D5E2"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:51+00:00",
+      "chars": 12,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "只静静看着光影慢慢移动。",
+      "logId": "20261223164449BDBFEBF9CF00D36305D1"
+    },
+    {
+      "timestamp": "2026-12-23T08:44:54+00:00",
+      "chars": 25,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "于是他用二十个字，把这幅诗中有画的傍晚留给了我们。",
+      "logId": "202612231644524F25C74CEC8DDB646A14"
+    },
+    {
+      "timestamp": "2026-12-23T08:54:24+00:00",
+      "chars": 39,
+      "billingSource": "api_usage_text_words",
+      "speaker": "zh_male_yuanboxiaoshu_uranus_bigtts",
+      "resourceId": "seed-tts-2.0",
+      "textPreview": "下次路过一片安静的树林，不妨也停下来，看看光影。这里是诗境，我们下一首诗再见。",
+      "logId": "20261223165422C7615FDBC615C6B32923"
+    }
+  ]
+}

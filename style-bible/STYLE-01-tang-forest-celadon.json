@@ -1,0 +1,576 @@
+{
+  "styleId": "STYLE-01-tang-forest-celadon",
+  "code": "STYLE-01",
+  "version": "1.0.0",
+  "schemaVersion": "poetry-cinema.style-bible/v1",
+  "name": "青绿幽林 · 电影写意写实",
+  "englishName": "Tang Forest Celadon — Cinematic Poetic Realism",
+  "status": "LOCKED_READ_ONLY",
+  "owner": "诗美 · Poetry LookDev",
+  "createdAt": "2026-12-23",
+  "applicableTo": [
+    "S01E01-wang-wei-lu-zhai",
+    "唐代山水田园诗（山林、幽谷、暮色、苔石、竹林题材）"
+  ],
+  "downstreamConsumers": [
+    "诗导 · Poetry Director (M01-M03 分镜与镜头调度)",
+    "诗境引擎 · Poetry Engine (M04-M06 Three.js/GLSL/Blender 渲染管线)",
+    "诗审 · Poetry QA (G4/G5/G7 视觉与文字合规验收)",
+    "诗音 · Poetry Audio (字幕入出点与 phoneticGuard 对齐)"
+  ],
+  "designPhilosophy": {
+    "summary": "以盛唐青绿山水矿石色韵为冷调基底，叠加电影级物理写实光影（3800K 低仰角夕阳返光、体积丁达尔光束、湿润苔藓微距质感），实现『写意不失物理可信、写实不流于数码艳俗』的东方禅境影像。",
+    "visualContrastAxis": "冷青绿/石青幽暗林影 ↔ 3800K 暖琥珀金斜阳返光（以光衬幽、以静制动）",
+    "antiDriftPrinciple": "下游所有模块对本文件仅具只读调用权限；禁止擅自提高饱和度、更改色温锚点、替换字幕字体或篡改原诗字形。"
+  },
+  "colorPalette": {
+    "colorSpace": {
+      "workingSpace": "Linear-sRGB (Three.js WebGL2)",
+      "displayOutput": "sRGB (Rec.709, Gamma 2.2)",
+      "toneMapping": "ACESFilmic (Custom Post-Pass)"
+    },
+    "coolShadowsAndAmbient": [
+      {
+        "id": "PAL-COOL-01",
+        "name": "深林墨底",
+        "englishName": "Deep Ink Backdrop",
+        "hex": "#05080A",
+        "linearRgb": [
+          0.0015,
+          0.0027,
+          0.0037
+        ],
+        "usage": "电影画幅上下遮幅、极暗树洞阴影、片头片尾暗场基底（禁纯黑 #000000）",
+        "kelvinApprox": 9500
+      },
+      {
+        "id": "PAL-COOL-02",
+        "name": "幽谷靛蓝 / 石青暗部",
+        "englishName": "Valley Indigo Azurite",
+        "hex": "#162A36",
+        "linearRgb": [
+          0.0086,
+          0.0232,
+          0.0369
+        ],
+        "usage": "背光树干暗面、深林背阴岩壁、远山层叠暗影",
+        "kelvinApprox": 8200
+      },
+      {
+        "id": "PAL-COOL-03",
+        "name": "青绿雾底",
+        "englishName": "Celadon Mist Shadow",
+        "hex": "#2E4D59",
+        "linearRgb": [
+          0.12,
+          0.22,
+          0.27
+        ],
+        "note": "引擎着色器 fogCol 冷端线性值严格锚定 vec3(0.12, 0.22, 0.27)（sRGB 观感约 #5F7E8B，暗部叠加后呈 #2E4D59）",
+        "usage": "背阳面空气透视雾效、山谷冷湿氤氲",
+        "kelvinApprox": 7500
+      },
+      {
+        "id": "PAL-COOL-04",
+        "name": "矿石青绿 / 幽林冷灰绿",
+        "englishName": "Mineral Malachite Pine",
+        "hex": "#2B463C",
+        "linearRgb": [
+          0.0242,
+          0.0612,
+          0.0452
+        ],
+        "usage": "背阴油松与华山松针叶、冷调竹林背光面、阴影青苔基底",
+        "kelvinApprox": 6800
+      },
+      {
+        "id": "PAL-COOL-05",
+        "name": "湿润花岗岩灰青",
+        "englishName": "Damp Qinling Granite",
+        "hex": "#3E4A4B",
+        "linearRgb": [
+          0.0482,
+          0.0685,
+          0.0704
+        ],
+        "usage": "秦岭北麓花岗岩/片麻岩湿润表面、山径阴湿石块",
+        "kelvinApprox": 6500
+      }
+    ],
+    "warmKeyAndHighlights": [
+      {
+        "id": "PAL-WARM-01",
+        "name": "3800K 夕阳琥珀金",
+        "englishName": "3800K Sunset Amber Gold",
+        "hex": "#E8A248",
+        "linearRgb": [
+          0.807,
+          0.361,
+          0.065
+        ],
+        "usage": "低仰角夕阳主定向光、树干边缘轮廓光、斜阳穿林核心色温锚点",
+        "kelvinApprox": 3800
+      },
+      {
+        "id": "PAL-WARM-02",
+        "name": "斜阳暖橙金（光束外晕）",
+        "englishName": "Volumetric Shaft Warm Orange",
+        "hex": "#F2A852",
+        "linearRgb": [
+          1,
+          0.64,
+          0.28
+        ],
+        "note": "对应 atmosphere.js 光束边缘线性色 vec3(1.0, 0.64, 0.28)",
+        "usage": "体积光束外层散射、迎光雾气暖端过渡（fogCol 暖端线性 vec3(0.76, 0.50, 0.30)）",
+        "kelvinApprox": 3400
+      },
+      {
+        "id": "PAL-WARM-03",
+        "name": "返景流金（光束核心）",
+        "englishName": "Returning Ray Core Gold",
+        "hex": "#FBE3A4",
+        "linearRgb": [
+          1,
+          0.88,
+          0.58
+        ],
+        "note": "对应 atmosphere.js 光束中心线性色 vec3(1.0, 0.88, 0.58)",
+        "usage": "体积光束核芯、飘浮微尘高光、极小面积湿苔镜面反光点",
+        "kelvinApprox": 4100
+      },
+      {
+        "id": "PAL-WARM-04",
+        "name": "苔面透射暖绿",
+        "englishName": "Sunlit Moss Translucent Olive-Emerald",
+        "hex": "#788F3C",
+        "linearRgb": [
+          0.1878,
+          0.2747,
+          0.0452
+        ],
+        "usage": "被 3800K 夕阳『复照』点亮的青苔绒毛次表面透射区（禁荧光草绿）",
+        "kelvinApprox": 4300
+      },
+      {
+        "id": "PAL-WARM-05",
+        "name": "宣纸暖象牙白",
+        "englishName": "Xuan Paper Warm Ivory",
+        "hex": "#F6EFE2",
+        "linearRgb": [
+          0.9216,
+          0.8632,
+          0.7605
+        ],
+        "usage": "片名书法、原诗字幕、片尾落款主文字色（配套淡金细线 rgba(232,194,134,0.14)）",
+        "kelvinApprox": 4500
+      },
+      {
+        "id": "PAL-ACCENT-01",
+        "name": "印泥朱砂",
+        "englishName": "Cinnabar Seal Red",
+        "hex": "#A83228",
+        "linearRgb": [
+          0.3916,
+          0.0319,
+          0.0212
+        ],
+        "usage": "仅限片头/片尾『诗境』闲章印鉴，严禁用于三维自然场景中",
+        "kelvinApprox": null
+      }
+    ],
+    "contrastTargets": {
+      "keyToFillRatio": "4:1 至 8:1（深林暗调保细节，受光青苔局部高亮）",
+      "warmCoolHueSeparationDeg": "165°–195°（青绿/靛蓝 195°–215° 对 琥珀金 30°–42°）",
+      "maxSceneSaturationHsl": 0.62,
+      "subtitleMinContrastRatio": 7
+    },
+    "forbiddenColors": [
+      "高饱和霓虹色与荧光绿（如 #00FF66、#39FF14）——破坏唐代青绿矿物沉稳感",
+      "现代数码赛博青/洋红（如 #00FFFF、#FF00FF）",
+      "无层次死灰/雾霾脏灰（低对比发闷灰 #808080 大面积铺底）",
+      "纯数码黑 #000000（暗部须保留微弱靛青信息 #05080A 以上）与纯数码白 #FFFFFF（高光与字幕须带暖象牙色温）"
+    ]
+  },
+  "lightingAndColorReference": {
+    "timeOfDay": "初秋至深秋日暮黄昏（返景窗口：日落前约 20–35 分钟）",
+    "sunDirection": {
+      "elevationDeg": {
+        "default": 8.34,
+        "min": 8,
+        "max": 15
+      },
+      "azimuthDeg": {
+        "default": 201.9,
+        "min": 190,
+        "max": 235,
+        "note": "西偏南低角斜切山谷，形成侧逆光穿林效果"
+      },
+      "engineVectorDefault": [
+        -0.37,
+        0.145,
+        -0.92
+      ],
+      "engineUniform": "uSunDir"
+    },
+    "keyLight": {
+      "colorHex": "#E8A248",
+      "kelvin": {
+        "default": 3800,
+        "min": 3500,
+        "max": 4100
+      },
+      "intensityMultiplier": {
+        "default": 2.6,
+        "min": 2,
+        "max": 3.4
+      },
+      "shadowSoftness": "PCFSoftShadowMap，半影柔和（penumbra 0.35–0.55），严禁生硬锯齿硬边"
+    },
+    "fillAndAmbient": {
+      "skyHemisphereColorHex": "#3C5E6B",
+      "groundBounceColorHex": "#1C2923",
+      "ambientIntensity": {
+        "default": 0.38,
+        "min": 0.25,
+        "max": 0.52
+      },
+      "note": "冷调天光填补背阴面，确保松树皮纹理与湿石轮廓在暗部仍清晰可读"
+    },
+    "rimAndBacklight": {
+      "purpose": "勾勒竹叶、松针簇、青苔绒毛与鹿蹄泥土边缘的暖金透射轮廓",
+      "subsurfaceStrengthMoss": {
+        "default": 0.65,
+        "min": 0.45,
+        "max": 0.85
+      },
+      "wetSpecularContrast": "湿润岩石/苔藓露水微区 roughness 0.22–0.38，干岩/树皮 roughness 0.78–0.92"
+    },
+    "volumetricScattering": {
+      "mieAnisotropyG": {
+        "default": 0.78,
+        "min": 0.7,
+        "max": 0.86
+      },
+      "godRayIntensity": {
+        "default": 0.85,
+        "min": 0.45,
+        "max": 1.05,
+        "engineUniform": "uGodRayIntensity"
+      },
+      "shaftMaxOpacity": 0.18,
+      "note": "体积光束必须呈柔和径向衰减（smoothstep 软边），严禁出现可见几何片硬边或过曝白条"
+    },
+    "postProcessing": {
+      "toneMapping": "ACESFilmic",
+      "exposure": {
+        "default": 1.08,
+        "min": 0.95,
+        "max": 1.18,
+        "engineUniform": "uExposure"
+      },
+      "bloomThreshold": 0.82,
+      "bloomStrength": {
+        "default": 0.22,
+        "min": 0.12,
+        "max": 0.32
+      },
+      "vignetteStrength": {
+        "default": 0.28,
+        "min": 0.18,
+        "max": 0.38
+      },
+      "filmGrainIntensity": {
+        "default": 0.025,
+        "min": 0.01,
+        "max": 0.04
+      }
+    }
+  },
+  "fogAndAtmosphere": {
+    "model": "ExponentialAerialPerspective（Three.js FogExp2 兼容扩展：1.0 - exp(-pow(dist * uFogDensity * k, 1.55))）",
+    "engineUniform": "uFogDensity",
+    "densityRange": {
+      "min": 0.006,
+      "default": 0.01,
+      "max": 0.018,
+      "unit": "m^-1"
+    },
+    "heightMistLayer": {
+      "baseElevationMeters": {
+        "default": 0.6,
+        "min": 0,
+        "max": 2.5
+      },
+      "falloffHeightMeters": {
+        "default": 5.5,
+        "min": 3,
+        "max": 10
+      },
+      "driftSpeedMetersPerSec": {
+        "default": 0.18,
+        "min": 0.08,
+        "max": 0.35
+      }
+    },
+    "directionalColorShift": {
+      "awayFromSunLinearRgb": [
+        0.12,
+        0.22,
+        0.27
+      ],
+      "awayFromSunHexApprox": "#2E4D59",
+      "towardSunLinearRgb": [
+        0.76,
+        0.5,
+        0.3
+      ],
+      "towardSunHexApprox": "#D49B6A",
+      "sunAlignmentExponent": 2.8,
+      "maxWarmBlendFactor": 0.75,
+      "maxFogOpacityCap": 0.94
+    },
+    "depthStratification": [
+      {
+        "layer": "foreground",
+        "distanceMeters": "0–8m",
+        "visualRole": "高微距清晰度（青苔绒毛、鹿蹄印泥土、近景松枝遮挡），雾效占比 < 12%"
+      },
+      {
+        "layer": "midground",
+        "distanceMeters": "8–35m",
+        "visualRole": "松栎混交林纵深廊道、竹林摇曳与体积光束主舞台，雾效占比 12%–55%"
+      },
+      {
+        "layer": "farground",
+        "distanceMeters": "35–220m",
+        "visualRole": "秦岭北麓重峦叠嶂剪影，呈青绿水墨层叠退远，雾效占比 55%–94%"
+      }
+    ]
+  },
+  "cameraLanguage": {
+    "aspectRatio": {
+      "masterCanvas": "16:9 (1920x1080 / 3840x2160)",
+      "cinemaLetterboxActiveRatio": "2.35:1（可选上下 #05080A 电影遮幅，遮幅内缘配 1px rgba(232,194,134,0.14) 淡金线）"
+    },
+    "focalLengthAndFov": {
+      "verticalFovDeg": {
+        "default": 36,
+        "min": 26,
+        "max": 48
+      },
+      "fullFrameEquivMm": {
+        "default": 38,
+        "min": 28,
+        "max": 85
+      },
+      "progressionRule": "由远及近遵循『广角入山（42°–48°）→ 中焦穿林（34°–40°）→ 长焦微距观苔（26°–32°）』的收束节奏"
+    },
+    "movementGrammar": {
+      "allowedMoves": [
+        "缓慢前推（Slow Dolly-In）",
+        "微幅平漂/侧移（Meditative Drift）",
+        "缓降/缓升（Slow Pedestal）",
+        "禅定静镜（Static Contemplation，允许极微呼吸感）"
+      ],
+      "maxTranslationSpeedMetersPerSec": 1.8,
+      "maxAngularVelocityDegPerSec": 4.5,
+      "allowedEasingCurves": [
+        "smoothstep",
+        "easeInOutSine",
+        "easeInOutCubic",
+        "easeOutSine"
+      ],
+      "breathingAmplitudeMeters": {
+        "default": 0.015,
+        "min": 0,
+        "max": 0.022
+      }
+    },
+    "depthOfFieldAndBokeh": {
+      "establishingShotFStop": "f/5.6–f/8.0（远山雾层清晰可辨）",
+      "forestCorridorFStop": "f/4.0（前后景自然分离）",
+      "mossMacroFStop": "f/2.0–f/2.8（青苔焦平面锐利，背景林影与光斑呈柔和圆形散景）"
+    },
+    "compositionPrinciples": {
+      "negativeSpaceMinRatio": 0.35,
+      "sanYuanAdaptation": "兼容郭熙『三远法』：开篇平远/高远入空山，中段深远入密林，尾段微距收束留白",
+      "foregroundFraming": "鼓励利用前景暗部松枝、竹叶或湿石边缘形成自然画框，增强纵深感"
+    },
+    "cameraRedlines": [
+      "严禁快速甩镜（Whip Pan）或急推急拉（Crash Zoom）",
+      "严禁现代手持抖动（Handheld Jitter）或纪录片式晃动",
+      "严禁 FPV 穿越机式高速俯冲、翻滚（Barrel Roll）或大角度滚转（Dutch Angle > 2°）",
+      "严禁围绕主体 360° 炫技环绕旋转（破坏东方山水『观照』视角）",
+      "严禁镜头穿模进入树干、岩石或硬切通过体积光束中心"
+    ]
+  },
+  "typographyAndSubtitles": {
+    "fontStack": {
+      "openingTitleCalligraphy": "\"Noto Serif CJK SC\", \"Noto Serif CJK TC\", \"Songti SC\", serif（可选公版/已授权行楷书法字体仅用于主片名，笔画须清瘦雅致，禁粗重综艺体）",
+      "poemSubtitleBody": "\"Noto Serif CJK SC\", \"Noto Serif CJK TC\", \"Source Han Serif SC\", serif",
+      "pinyinAndAnnotation": "\"Noto Serif CJK SC\", Georgia, serif",
+      "fallback": "serif"
+    },
+    "styling": {
+      "primaryColorHex": "#F6EFE2",
+      "secondaryPinyinColorHex": "#D8CEBC",
+      "sealBackgroundHex": "#A83228",
+      "sealTextHex": "#F6EFE2",
+      "openingTitleSizePxAt1080p": 56,
+      "poemSubtitleSizePxAt1080p": 30,
+      "pinyinSizePxAt1080p": 13,
+      "closingCardSizePxAt1080p": 22,
+      "letterSpacingEm": {
+        "title": 0.35,
+        "subtitle": 0.14,
+        "pinyin": 0.06
+      },
+      "textShadow": "0 2px 12px rgba(5, 8, 10, 0.78)"
+    },
+    "fadeRhythmSec": {
+      "titleFadeIn": 1,
+      "titleFadeOut": 0.9,
+      "subtitleFadeIn": 0.45,
+      "subtitleFadeOut": 0.45,
+      "minHoldDuration": 2.2
+    },
+    "safeAreas": {
+      "desktop16x9": {
+        "actionSafePercent": 90,
+        "titleSafePercent": 80,
+        "horizontalMarginPercentEachSide": 10,
+        "topMarginPercent": 10,
+        "bottomSubtitleBaselinePercentFromBottom": 11,
+        "note": "若启用 2.35:1 电影遮幅（上下各约 12% 高度），原诗字幕可优雅置于下遮幅中央或画内底端安全区之上，确保不压迫主景青苔"
+      },
+      "mobilePreview": {
+        "horizontalMarginPercentEachSide": 8,
+        "bottomClearancePercent": 16,
+        "minEffectiveFontScale": 1.15,
+        "note": "移动端竖屏/小窗预览时须规避底部播放进度条与手势条区域，字幕不折行超过单句五言"
+      }
+    },
+    "textualFidelityRedlines": {
+      "sourceAuthority": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/research/full-dossier.md",
+      "strictOrthographyRule": "原诗字幕必须严格忠实于《全唐诗·卷128》与清·赵殿成《王右丞集笺注·卷13》底本，严禁擅改任何一字。",
+      "forbiddenSubstitutions": [
+        {
+          "requiredText": "返景",
+          "forbiddenText": "返影",
+          "line": "返景入深林",
+          "reason": "原典底本作『返景』（《说文》：景，光也；古为『影』之本字，指夕阳西斜回照林间之日光余晖）。字幕严禁擅改为『返影』，仅可在注释条附注『景，古同影，指夕阳余光』。"
+        },
+        {
+          "requiredText": "青苔",
+          "forbiddenText": "青莓",
+          "line": "复照青苔上",
+          "reason": "主流通行本及《全唐诗》均作『青苔』，赵注『一作莓』仅作学术异文备案，正片字幕锁定『青苔』。"
+        }
+      ],
+      "phoneticGuardAlignment": [
+        {
+          "term": "鹿柴",
+          "requiredPinyin": "Lù Zhài",
+          "forbiddenPinyin": "Lù Chái",
+          "meaning": "柴通『寨/砦』，指以木栅围成的山间地名/鹿栅栏",
+          "grade": "A"
+        },
+        {
+          "term": "返景",
+          "requiredPinyin": "fǎn jǐng",
+          "forbiddenPinyin": "fǎn jǐng",
+          "meaning": "景本义为日光，指夕阳余晖；依 DEC-006 现行统编语文教材口径，字幕与配音统一规范为『字作返景、音读 fǎn jǐng』（传统旧读 fǎn yǐng 仅作学术注记）",
+          "grade": "A/B"
+        },
+        {
+          "term": "复照",
+          "requiredPinyin": "fù zhào",
+          "forbiddenPinyin": "fú zhào",
+          "meaning": "副词『又、再』义，读去声",
+          "grade": "A"
+        },
+        {
+          "term": "青苔",
+          "requiredPinyin": "qīng tái",
+          "forbiddenPinyin": "qīng tāi",
+          "meaning": "苔藓植物读阳平 tái",
+          "grade": "B"
+        },
+        {
+          "term": "麏麚",
+          "requiredPinyin": "jūn jiā",
+          "forbiddenPinyin": "qún lù",
+          "meaning": "裴迪和诗『但有麏麚跡』，麏为獐属、麚为牡鹿",
+          "grade": "A"
+        }
+      ]
+    }
+  },
+  "lookdevKeyframes": [
+    {
+      "keyframeId": "KF-01-OPENING-MIST",
+      "referenceImage": "episodes/wang-wei-lu-zhai/keyframes/kf-01-opening-2.5s.png",
+      "shotRole": "开篇空山薄雾（高远/平远建立）",
+      "lightingState": "3800K 低斜阳刚掠过远山脊线，林谷大部处于冷青绿雾影中",
+      "cameraFraming": "FOV 42°–46°，高位缓俯冲，留白 ≥45% 容纳片名与『诗境』朱印",
+      "colorMood": "冷青绿 #2E4D59 + 靛蓝 #162A36 为主（80%），天际与远脊微染暖金 #E8A248（20%）",
+      "qaPassCriteria": [
+        "远中近三层山林雾效层次分明，无雾效断层",
+        "片名『鹿 柴』与朱砂印章清晰落于 Title Safe 80% 安全区内",
+        "无纯黑死暗块，远山保留水墨青绿过渡"
+      ]
+    },
+    {
+      "keyframeId": "KF-02-DEEP-FOREST",
+      "referenceImage": "episodes/wang-wei-lu-zhai/keyframes/kf-02-forest-9.5s.png",
+      "shotRole": "深林幽径与松栎纵深（深远推进）",
+      "lightingState": "高大松栎树冠遮蔽天光，仅林隙透入微弱侧逆光，冷湿雾气浮于林底",
+      "cameraFraming": "FOV 36°–40°，沿林间土径缓慢前推，前景树干构成自然暗框",
+      "colorMood": "矿石青绿 #2B463C 与湿岩灰青 #3E4A4B 主导，林深处隐现暖金微光",
+      "qaPassCriteria": [
+        "呈现秦岭北麓松栎混交与竹林共生的自然林相，无热带或现代人工行道树感",
+        "林径泥土自然蜿蜒，无现代水泥/规整石阶",
+        "字幕『空山不见人』『但闻人语响』对比度 ≥7:1"
+      ]
+    },
+    {
+      "keyframeId": "KF-03-RETURNING-RAYS",
+      "referenceImage": "episodes/wang-wei-lu-zhai/keyframes/kf-03-godrays-16.0s.png",
+      "shotRole": "返景入深林（体积光束爆发与冷暖对撞）",
+      "lightingState": "3800K 夕阳主光以 8°–15° 低仰角穿破树冠，uGodRayIntensity 0.80–0.95，浮尘可见",
+      "cameraFraming": "FOV 32°–38°，侧逆光追踪光束斜切深林落向苔石",
+      "colorMood": "冷暖双色对撞峰值：阴影 #162A36/#2E4D59 与流金光束 #F2A852/#FBE3A4",
+      "qaPassCriteria": [
+        "体积光束边缘柔和无几何片硬边，光束走向严格与 uSunDir 一致",
+        "字幕严格写作『返景入深林』（严禁『返影』）",
+        "高光在 ACESFilmic 下柔和滚降，无大面积死白过曝"
+      ]
+    },
+    {
+      "keyframeId": "KF-04-MOSS-MACRO",
+      "referenceImage": "episodes/wang-wei-lu-zhai/keyframes/kf-04-moss-21.5s.png",
+      "shotRole": "复照青苔上（微距受光与禅寂收束）",
+      "lightingState": "聚焦斜阳暖金光斑缓慢抚过荫湿巨石青苔绒毛，湿润石面微现暖色高光",
+      "cameraFraming": "FOV 27°–30°，低机位微距缓推，浅景深虚化背景深林",
+      "colorMood": "苔面透射暖绿 #788F3C + 夕阳琥珀金 #E8A248 点亮冷青绿暗调背景",
+      "qaPassCriteria": [
+        "青苔绒毛呈自然湿润橄榄翠绿，绝无荧光塑料绿",
+        "花岗岩肌理与青苔过渡自然（湿润粗糙度反差可见）",
+        "字幕『复照青苔上』不遮挡主光斑核心区域"
+      ]
+    },
+    {
+      "keyframeId": "KF-05-CLOSING-MAP-AND-CARD",
+      "referenceImage": "episodes/wang-wei-lu-zhai/keyframes/kf-05-closing-24.5s.png",
+      "shotRole": "片尾立体山水地图与落款留白",
+      "lightingState": "微暗沉静冷青绿基底配暖金等高线/地理标线，渐隐至宣纸暖白落款",
+      "cameraFraming": "缓慢拉升俯瞰或静镜留白，文字落于中心安全区",
+      "colorMood": "深林墨底 #05080A + 青绿山势 #2E4D59 + 暖金淡线 #E8A248 + 象牙白 #F6EFE2",
+      "qaPassCriteria": [
+        "地图仅标示蓝田辋川谷地与商山古道（武关道）历史区位 [B]，严禁伪称『鹿柴精确考古原址』[D]",
+        "落款清晰规范，渐出节奏舒缓无突兀硬切"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "wang-wei-lu-zhai",
+  "code": "S01E01",
+  "title": "鹿柴：一束光的旅程",
+  "poet": "王维",
+  "dynasty": "唐",
+  "aspectRatio": "16:9",
+  "mobileAspectRatio": "9:16",
+  "resolution": {
+    "landscape": {
+      "width": 1280,
+      "height": 720
+    },
+    "portrait": {
+      "width": 720,
+      "height": 1280
+    }
+  },
+  "fps": 24,
+  "targetDurationSec": 240,
+  "safeArea": {
+    "16:9": {
+      "widthPx": 1280,
+      "heightPx": 720,
+      "marginLeftPx": 128,
+      "marginRightPx": 128,
+      "marginTopPx": 54,
+      "marginBottomPx": 72,
+      "maxSubtitleWidthPx": 1024
+    },
+    "9:16": {
+      "widthPx": 720,
+      "heightPx": 1280,
+      "marginLeftPx": 64,
+      "marginRightPx": 64,
+      "marginTopPx": 160,
+      "marginBottomPx": 220,
+      "maxSubtitleWidthPx": 592
+    }
+  },
+  "voicePolicy": {
+    "noSilentDowngrade": true,
+    "requirePhoneticGuard": true,
+    "hotwordsPath": "episodes/wang-wei-lu-zhai/audio/hotwords.json",
+    "timingRounding": "floor_to_frame",
+    "note": "禁止静默降级音色或跳过正音核对；视觉切点与字幕入点采用 floor(sec * fps) 向下取整到帧，宁早一帧不晚一帧。"
+  },
+  "dependencies": {
+    "poem": "episodes/wang-wei-lu-zhai/poem.json",
+    "researchArchive": "episodes/wang-wei-lu-zhai/research/archive.json",
+    "researchDossier": "episodes/wang-wei-lu-zhai/research/full-dossier.md",
+    "styleBibleJson": "style-bible/STYLE-01-tang-forest-celadon.json",
+    "styleBibleMd": "style-bible/STYLE-01-tang-forest-celadon.md",
+    "assetBible": "episodes/wang-wei-lu-zhai/art/asset-bible.json",
+    "lookdevBoard": "episodes/wang-wei-lu-zhai/art/lookdev-board.html",
+    "lookdevPlates": [
+      "episodes/wang-wei-lu-zhai/art/lookdev/plate-01-forest-godrays.png",
+      "episodes/wang-wei-lu-zhai/art/lookdev/plate-02-moss-rock-macro.png",
+      "episodes/wang-wei-lu-zhai/art/lookdev/plate-03-tang-wooden-fence.png",
+      "episodes/wang-wei-lu-zhai/art/lookdev/plate-04-wide-valley-mist.png"
+    ],
+    "screenplayScript": "episodes/wang-wei-lu-zhai/screenplay/script-4min.md",
+    "screenplayStoryboard": "episodes/wang-wei-lu-zhai/screenplay/storyboard-5col.json",
+    "hotwords": "episodes/wang-wei-lu-zhai/audio/hotwords.json",
+    "demoStoryboard": "episodes/wang-wei-lu-zhai/storyboard.json",
+    "demoVideo": "episodes/wang-wei-lu-zhai/output/lu-zhai-demo.mp4"
+  },
+  "gates": {
+    "G0": {
+      "name": "原典校勘与史实考据",
+      "owner": "诗研 · Poetry Researcher",
+      "status": "approved",
+      "approvedAt": "2026-12-23T07:12:00+01:00",
+      "approvedBy": "kobe zhong",
+      "artifacts": [
+        "episodes/wang-wei-lu-zhai/research/archive.json",
+        "episodes/wang-wei-lu-zhai/research/full-dossier.md"
+      ]
+    },
+    "G1": {
+      "name": "视觉定调与 LookDev 实图验收",
+      "owner": "诗美 · Poetry LookDev",
+      "status": "approved",
+      "approvedAt": "2026-12-23T07:12:00+01:00",
+      "approvedBy": "kobe zhong",
+      "artifacts": [
+        "style-bible/STYLE-01-tang-forest-celadon.json",
+        "episodes/wang-wei-lu-zhai/art/asset-bible.json",
+        "episodes/wang-wei-lu-zhai/art/lookdev-board.html"
+      ]
+    },
+    "G2": {
+      "name": "剧本与 24fps 高颗粒度 5 列分镜",
+      "owner": "诗导 · Poetry Director",
+      "status": "approved",
+      "approvedAt": "2026-12-23T07:56:00+01:00",
+      "approvedBy": "kobe zhong",
+      "artifacts": [
+        "episodes/wang-wei-lu-zhai/screenplay/script-4min.md",
+        "episodes/wang-wei-lu-zhai/screenplay/storyboard-5col.json"
+      ],
+      "notes": "52-shot 24fps v2 screenplay & storyboard-viewer.html approved by user; released to Poetry Audio (M06)."
+    },
+    "G3": {
+      "name": "Scratch/终版 VO 配音、逐词时间轴与古琴混音",
+      "owner": "诗声 · Poetry Audio",
+      "status": "pending",
+      "approvedAt": null,
+      "approvedBy": null,
+      "artifacts": [
+        "episodes/wang-wei-lu-zhai/audio/hotwords.json"
+      ]
+    },
+    "G4": {
+      "name": "高风险 P0 镜头试拍与资产联调",
+      "owner": "诗境引擎 · Poetry Engine",
+      "status": "pending",
+      "approvedAt": null,
+      "approvedBy": null,
+      "artifacts": []
+    },
+    "G5": {
+      "name": "全片 24fps 渲染与像素级复检",
+      "owner": "诗境引擎 · Poetry Engine + 诗审 · Poetry QA",
+      "status": "pending",
+      "approvedAt": null,
+      "approvedBy": null,
+      "artifacts": []
+    },
+    "G6": {
+      "name": "成片审片表终审与发布交付",
+      "owner": "诗审 · Poetry QA + Candyboy",
+      "status": "pending",
+      "approvedAt": null,
+      "approvedBy": null,
+      "artifacts": []
+    }
+  }
+}

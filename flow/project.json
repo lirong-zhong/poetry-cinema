@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "projectName": "诗境 · Poetry Cinema",
+  "updatedAt": "2026-12-23",
+  "governance": {
+    "firstEpisodeHumanGate": true,
+    "note": "首集（S01E01《鹿柴》）每个核心闸门均须先交老板 kobe zhong 审阅拍板，再放行下游；流程与效果稳定后由 Candyboy 自主审核。",
+    "handoffProtocol": "docs/bot-handoff-protocol.md",
+    "rcaSkill": ".agents/skills/poetry-rca/SKILL.md"
+  },
+  "documents": {
+    "index": "AGENTS.md",
+    "decisions": "flow/decisions.md",
+    "pitfalls": "flow/踩坑记录.md",
+    "tasksDir": "flow/tasks/",
+    "taskTemplate": "flow/tasks/TEMPLATE.md",
+    "handoffProtocol": "docs/bot-handoff-protocol.md",
+    "rcaSkill": ".agents/skills/poetry-rca/SKILL.md",
+    "styleBible": "style-bible/STYLE-01-tang-forest-celadon.json"
+  },
+  "studio": {
+    "commander": {
+      "id": "candyboy",
+      "name": "Candyboy",
+      "role": "总指挥 · Chief Commander",
+      "responsibilities": [
+        "控制面维护与任务卡派发（指针化）",
+        "跨工种协调与闸门放行",
+        "老板汇报与审批锁更新"
+      ]
+    },
+    "specialists": [
+      {
+        "id": "poetry-researcher",
+        "name": "诗研 · Poetry Researcher",
+        "role": "古籍校勘与史实考据",
+        "gates": [
+          "G0"
+        ],
+        "outputs": [
+          "research/archive.json",
+          "research/full-dossier.md"
+        ]
+      },
+      {
+        "id": "poetry-lookdev",
+        "name": "诗美 · Poetry LookDev",
+        "role": "美术定调、资产规范与可视化风格板",
+        "gates": [
+          "G1"
+        ],
+        "outputs": [
+          "style-bible/STYLE-01-tang-forest-celadon.json",
+          "art/asset-bible.json",
+          "art/lookdev/*.png",
+          "art/lookdev-board.html"
+        ]
+      },
+      {
+        "id": "poetry-director",
+        "name": "诗导 · Poetry Director",
+        "role": "剧本创作与 24fps 高颗粒度 5 列分镜",
+        "gates": [
+          "G2"
+        ],
+        "outputs": [
+          "screenplay/script-4min.md",
+          "screenplay/storyboard-5col.json",
+          "screenplay/storyboard-viewer.html"
+        ]
+      },
+      {
+        "id": "poetry-audio",
+        "name": "诗声 · Poetry Audio",
+        "role": "正音热词、Scratch/终版 VO 配音、逐词时间轴与古琴声景混音",
+        "gates": [
+          "G3"
+        ],
+        "outputs": [
+          "audio/hotwords.json",
+          "audio/words.json",
+          "audio/cues.resolved.json"
+        ]
+      },
+      {
+        "id": "poetry-engine",
+        "name": "诗境引擎 · Poetry Engine",
+        "role": "Three.js / GLSL / Blender GLB 场景与 24fps 逐帧渲染管线",
+        "gates": [
+          "G4",
+          "G5"
+        ],
+        "outputs": [
+          "output/"
+        ]
+      },
+      {
+        "id": "poetry-qa",
+        "name": "诗审 · Poetry QA",
+        "role": "像素级成片复检、字体宽度校验、图文审片表与新鲜度指纹",
+        "gates": [
+          "G5",
+          "G6"
+        ],
+        "outputs": [
+          "qa/review-fingerprint.json",
+          "qa/review-sheet.html"
+        ]
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "id": "wang-wei-lu-zhai",
+      "code": "S01E01",
+      "title": "鹿柴：一束光的旅程",
+      "contractPath": "episodes/wang-wei-lu-zhai/episode.json",
+      "status": "in-progress"
+    }
+  ],
+  "requiredFiles": [
+    "AGENTS.md",
+    "flow/project.json",
+    "flow/decisions.md",
+    "flow/踩坑记录.md",
+    "flow/tasks/TEMPLATE.md",
+    "docs/bot-handoff-protocol.md",
+    ".agents/skills/poetry-rca/SKILL.md",
+    "scripts/check_episode.py",
+    "scripts/build_hotwords.py",
+    "scripts/resolve_word_cues.py",
+    "scripts/review_fingerprint.py",
+    "scripts/build_review_sheet.py",
+    "scripts/qc_render.py",
+    "scripts/motion_check.py",
+    "scripts/text_fit.py"
+  ]
+}

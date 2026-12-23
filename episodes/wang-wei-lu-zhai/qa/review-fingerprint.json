@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "wang-wei-lu-zhai",
+  "recordedAt": "2026-12-23T08:13:31+01:00",
+  "fileCount": 17,
+  "files": {
+    "episodes/wang-wei-lu-zhai/art/asset-bible.json": {
+      "exists": true,
+      "sizeBytes": 33592,
+      "sha256": "92299cac3b2a3a8386dc1d4b6609c65c7c4af19644756ad3abf10f19192211ab"
+    },
+    "episodes/wang-wei-lu-zhai/art/lookdev-board.html": {
+      "exists": true,
+      "sizeBytes": 2493352,
+      "sha256": "fe051e2fdf314d0729b2de5a4a72fadb8bb2da7d7010555c02f328b190f8e28d"
+    },
+    "episodes/wang-wei-lu-zhai/art/lookdev/plate-01-forest-godrays.png": {
+      "exists": true,
+      "sizeBytes": 1629031,
+      "sha256": "0750f0e9b5c5e75b8b1a40d3302e9a9341121958ec48444382b100a38467c3ad"
+    },
+    "episodes/wang-wei-lu-zhai/art/lookdev/plate-02-moss-rock-macro.png": {
+      "exists": true,
+      "sizeBytes": 1264850,
+      "sha256": "7e47fd03da4c7470aba67877fe096be6ef2e9afd2ddf1e7e1f44136e9f913fd7"
+    },
+    "episodes/wang-wei-lu-zhai/art/lookdev/plate-03-tang-wooden-fence.png": {
+      "exists": true,
+      "sizeBytes": 1883159,
+      "sha256": "607f491f6cc9d00bc3b9718ab06deed0c088305ce6eee602a7424d8cb7fba400"
+    },
+    "episodes/wang-wei-lu-zhai/art/lookdev/plate-04-wide-valley-mist.png": {
+      "exists": true,
+      "sizeBytes": 584864,
+      "sha256": "3f1c43362fbd0c9477a1eca2bf66a512d76cbdc6c085f509937e9475ca5f7931"
+    },
+    "episodes/wang-wei-lu-zhai/audio/hotwords.json": {
+      "exists": true,
+      "sizeBytes": 3091,
+      "sha256": "a317a9c22625522f2fb7282796a89754a08e97017a580efa46da084e8bd76a73"
+    },
+    "episodes/wang-wei-lu-zhai/episode.json": {
+      "exists": true,
+      "sizeBytes": 4741,
+      "sha256": "13f760c289f27864495a35dd040cb3f8c01119a7ffb1a55574ff74057368def5"
+    },
+    "episodes/wang-wei-lu-zhai/output/lu-zhai-demo.mp4": {
+      "exists": true,
+      "sizeBytes": 32018938,
+      "sha256": "71b83a59670be8bc110afb1e0019e573c01c6b12ad22c63a874bdf8d573c1f82"
+    },
+    "episodes/wang-wei-lu-zhai/poem.json": {
+      "exists": true,
+      "sizeBytes": 2065,
+      "sha256": "b25a4aa361c971b8e48b25c5d427a4bc0038ecdf833e1847243591fccef061f6"
+    },
+    "episodes/wang-wei-lu-zhai/research/archive.json": {
+      "exists": true,
+      "sizeBytes": 2947,
+      "sha256": "8f46d687e2e126fad53f25dec89b5ff5da06ae452ce9bd5fc46b7ebf98dc2405"
+    },
+    "episodes/wang-wei-lu-zhai/research/full-dossier.md": {
+      "exists": true,
+      "sizeBytes": 24563,
+      "sha256": "5449ef252cf2ac7cfc3fdeb8503a9769408ad54d1115f7d2aa1b76e05ae3bed3"
+    },
+    "episodes/wang-wei-lu-zhai/screenplay/script-4min.md": {
+      "exists": true,
+      "sizeBytes": 123095,
+      "sha256": "5ef82666d18b64116b6ef0d2817a10990b98a43ec9c1001ecd2b00eca48feb05"
+    },
+    "episodes/wang-wei-lu-zhai/screenplay/storyboard-5col.json": {
+      "exists": true,
+      "sizeBytes": 369422,
+      "sha256": "1a8080c9adb8209b7218cbd220910547d84fce10e646724acbc276a8487c85bc"
+    },
+    "episodes/wang-wei-lu-zhai/storyboard.json": {
+      "exists": true,
+      "sizeBytes": 5793,
+      "sha256": "b4a9bfeb02b10039a4e6cfd5fe9ba8101b949791392fe72036b39f64eff71388"
+    },
+    "style-bible/STYLE-01-tang-forest-celadon.json": {
+      "exists": true,
+      "sizeBytes": 21740,
+      "sha256": "c9545b99d7c2f429abd993c3e43235b88ce2a674a63e84006f4c6a4ee4f425f5"
+    },
+    "style-bible/STYLE-01-tang-forest-celadon.md": {
+      "exists": true,
+      "sizeBytes": 6958,
+      "sha256": "0e52c162f114cc1a9af19bec4183533ca823354bdd86ff6309bc104f52990ca2"
+    }
+  }
+}

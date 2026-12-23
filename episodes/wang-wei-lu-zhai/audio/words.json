@@ -1,0 +1,2470 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "wang-wei-lu-zhai",
+  "versionLabel": "v3-tight 连续节奏双声线版（DEC-009 豆包2.0 + VO-21 自然收尾）",
+  "phoneticStandard": "DEC-006 (鹿柴 Lù Zhài / 返景 fǎn jǐng / 辋川 Wǎngchuān / 青苔 qīng tái)",
+  "fps": 24,
+  "totalDurationSec": 92.333,
+  "totalFrames": 2216,
+  "voice": "dual:zh_male_yuanboxiaoshu_uranus_bigtts+zh_male_tiancaitongsheng_uranus_bigtts",
+  "segmentCount": 21,
+  "wordCount": 307,
+  "words": [
+    {
+      "word": "一",
+      "start": 0.6,
+      "end": 0.76,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "千",
+      "start": 0.76,
+      "end": 0.99,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "多",
+      "start": 0.99,
+      "end": 1.15,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "年",
+      "start": 1.15,
+      "end": 1.31,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "前",
+      "start": 1.31,
+      "end": 1.8,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "陕",
+      "start": 2.04,
+      "end": 2.32,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "西",
+      "start": 2.32,
+      "end": 2.53,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "终",
+      "start": 2.53,
+      "end": 2.72,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "南",
+      "start": 2.72,
+      "end": 2.87,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "山",
+      "start": 2.87,
+      "end": 3.1,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "下",
+      "start": 3.1,
+      "end": 3.37,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 3.37,
+      "end": 3.62,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "蓝",
+      "start": 3.62,
+      "end": 3.85,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "田",
+      "start": 3.85,
+      "end": 4.06,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "辋",
+      "start": 4.06,
+      "end": 4.25,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "川",
+      "start": 4.25,
+      "end": 4.58,
+      "voSegmentId": "VO-01",
+      "shotId": "SHOT-01",
+      "granularity": "char"
+    },
+    {
+      "word": "诗",
+      "start": 5.058,
+      "end": 5.273,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "人",
+      "start": 5.273,
+      "end": 5.433,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "王",
+      "start": 5.433,
+      "end": 5.613,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "维",
+      "start": 5.613,
+      "end": 5.853,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "在",
+      "start": 5.853,
+      "end": 6.033,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "深",
+      "start": 6.033,
+      "end": 6.243,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "山",
+      "start": 6.243,
+      "end": 6.453,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "里",
+      "start": 6.453,
+      "end": 6.743,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "有",
+      "start": 6.953,
+      "end": 7.113,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "一",
+      "start": 7.113,
+      "end": 7.193,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "座",
+      "start": 7.193,
+      "end": 7.353,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "安",
+      "start": 7.393,
+      "end": 7.553,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "静",
+      "start": 7.553,
+      "end": 7.733,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 7.733,
+      "end": 7.803,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "小",
+      "start": 7.803,
+      "end": 7.953,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "山",
+      "start": 7.953,
+      "end": 8.153,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "谷",
+      "start": 8.153,
+      "end": 8.4396,
+      "voSegmentId": "VO-02",
+      "shotId": "SHOT-02",
+      "granularity": "char"
+    },
+    {
+      "word": "它",
+      "start": 8.92,
+      "end": 9.085,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "叫",
+      "start": 9.085,
+      "end": 9.455,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "鹿",
+      "start": 9.505,
+      "end": 9.705,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "柴",
+      "start": 9.705,
+      "end": 9.935,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "柴",
+      "start": 10.7,
+      "end": 10.805,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "就",
+      "start": 10.805,
+      "end": 10.945,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "是",
+      "start": 10.945,
+      "end": 11.105,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "古",
+      "start": 11.105,
+      "end": 11.285,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "代",
+      "start": 11.285,
+      "end": 11.455,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "山",
+      "start": 11.455,
+      "end": 11.695,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "里",
+      "start": 11.695,
+      "end": 11.795,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "用",
+      "start": 11.795,
+      "end": 11.885,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "木",
+      "start": 11.885,
+      "end": 12.045,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "头",
+      "start": 12.045,
+      "end": 12.205,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "搭",
+      "start": 12.205,
+      "end": 12.405,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 12.405,
+      "end": 12.555,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "篱",
+      "start": 12.555,
+      "end": 12.705,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "笆",
+      "start": 12.705,
+      "end": 12.885,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "围",
+      "start": 12.885,
+      "end": 13.035,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "栏",
+      "start": 13.035,
+      "end": 13.305,
+      "voSegmentId": "VO-03",
+      "shotId": "SHOT-03",
+      "granularity": "char"
+    },
+    {
+      "word": "今",
+      "start": 13.849,
+      "end": 14.009,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "天",
+      "start": 14.009,
+      "end": 14.309,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "一",
+      "start": 14.399,
+      "end": 14.479,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "起",
+      "start": 14.479,
+      "end": 14.629,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "跟",
+      "start": 14.629,
+      "end": 14.779,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "着",
+      "start": 14.779,
+      "end": 14.919,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "一",
+      "start": 14.919,
+      "end": 14.979,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "束",
+      "start": 14.979,
+      "end": 15.149,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "光",
+      "start": 15.149,
+      "end": 15.409,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "听",
+      "start": 15.729,
+      "end": 15.909,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "听",
+      "start": 15.909,
+      "end": 15.999,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "这",
+      "start": 15.999,
+      "end": 16.119,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "首",
+      "start": 16.119,
+      "end": 16.249,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "小",
+      "start": 16.249,
+      "end": 16.429,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "诗",
+      "start": 16.429,
+      "end": 16.739,
+      "voSegmentId": "VO-04",
+      "shotId": "SHOT-04",
+      "granularity": "char"
+    },
+    {
+      "word": "鹿",
+      "start": 17.769,
+      "end": 18.149,
+      "voSegmentId": "VO-05",
+      "shotId": "SHOT-05",
+      "granularity": "char"
+    },
+    {
+      "word": "柴",
+      "start": 18.149,
+      "end": 18.279,
+      "voSegmentId": "VO-05",
+      "shotId": "SHOT-05",
+      "granularity": "char"
+    },
+    {
+      "word": "唐",
+      "start": 19.6233,
+      "end": 19.6433,
+      "voSegmentId": "VO-05",
+      "shotId": "SHOT-05",
+      "granularity": "char"
+    },
+    {
+      "word": "王",
+      "start": 20.3733,
+      "end": 20.5433,
+      "voSegmentId": "VO-05",
+      "shotId": "SHOT-05",
+      "granularity": "char"
+    },
+    {
+      "word": "维",
+      "start": 20.7933,
+      "end": 21.0333,
+      "voSegmentId": "VO-05",
+      "shotId": "SHOT-05",
+      "granularity": "char"
+    },
+    {
+      "word": "空",
+      "start": 22.049,
+      "end": 22.399,
+      "voSegmentId": "VO-06",
+      "shotId": "SHOT-06",
+      "granularity": "char"
+    },
+    {
+      "word": "山",
+      "start": 22.399,
+      "end": 22.879,
+      "voSegmentId": "VO-06",
+      "shotId": "SHOT-06",
+      "granularity": "char"
+    },
+    {
+      "word": "不",
+      "start": 22.969,
+      "end": 23.189,
+      "voSegmentId": "VO-06",
+      "shotId": "SHOT-06",
+      "granularity": "char"
+    },
+    {
+      "word": "见",
+      "start": 23.189,
+      "end": 23.569,
+      "voSegmentId": "VO-06",
+      "shotId": "SHOT-06",
+      "granularity": "char"
+    },
+    {
+      "word": "人",
+      "start": 23.569,
+      "end": 23.959,
+      "voSegmentId": "VO-06",
+      "shotId": "SHOT-06",
+      "granularity": "char"
+    },
+    {
+      "word": "但",
+      "start": 24.744,
+      "end": 25.134,
+      "voSegmentId": "VO-07",
+      "shotId": "SHOT-07",
+      "granularity": "char"
+    },
+    {
+      "word": "闻",
+      "start": 25.134,
+      "end": 25.514,
+      "voSegmentId": "VO-07",
+      "shotId": "SHOT-07",
+      "granularity": "char"
+    },
+    {
+      "word": "人",
+      "start": 25.514,
+      "end": 25.954,
+      "voSegmentId": "VO-07",
+      "shotId": "SHOT-07",
+      "granularity": "char"
+    },
+    {
+      "word": "语",
+      "start": 25.954,
+      "end": 26.094,
+      "voSegmentId": "VO-07",
+      "shotId": "SHOT-07",
+      "granularity": "char"
+    },
+    {
+      "word": "响",
+      "start": 26.094,
+      "end": 26.474,
+      "voSegmentId": "VO-07",
+      "shotId": "SHOT-07",
+      "granularity": "char"
+    },
+    {
+      "word": "返",
+      "start": 27.572,
+      "end": 28.032,
+      "voSegmentId": "VO-08",
+      "shotId": "SHOT-08",
+      "granularity": "char"
+    },
+    {
+      "word": "景",
+      "start": 28.032,
+      "end": 28.542,
+      "voSegmentId": "VO-08",
+      "shotId": "SHOT-08",
+      "granularity": "char"
+    },
+    {
+      "word": "入",
+      "start": 28.542,
+      "end": 28.832,
+      "voSegmentId": "VO-08",
+      "shotId": "SHOT-08",
+      "granularity": "char"
+    },
+    {
+      "word": "深",
+      "start": 28.832,
+      "end": 29.272,
+      "voSegmentId": "VO-08",
+      "shotId": "SHOT-08",
+      "granularity": "char"
+    },
+    {
+      "word": "林",
+      "start": 29.272,
+      "end": 29.562,
+      "voSegmentId": "VO-08",
+      "shotId": "SHOT-08",
+      "granularity": "char"
+    },
+    {
+      "word": "复",
+      "start": 30.633,
+      "end": 30.923,
+      "voSegmentId": "VO-09",
+      "shotId": "SHOT-09",
+      "granularity": "char"
+    },
+    {
+      "word": "照",
+      "start": 30.923,
+      "end": 31.333,
+      "voSegmentId": "VO-09",
+      "shotId": "SHOT-09",
+      "granularity": "char"
+    },
+    {
+      "word": "青",
+      "start": 31.333,
+      "end": 31.783,
+      "voSegmentId": "VO-09",
+      "shotId": "SHOT-09",
+      "granularity": "char"
+    },
+    {
+      "word": "苔",
+      "start": 31.783,
+      "end": 32.153,
+      "voSegmentId": "VO-09",
+      "shotId": "SHOT-09",
+      "granularity": "char"
+    },
+    {
+      "word": "上",
+      "start": 32.153,
+      "end": 32.568,
+      "voSegmentId": "VO-09",
+      "shotId": "SHOT-09",
+      "granularity": "char"
+    },
+    {
+      "word": "空",
+      "start": 33.568,
+      "end": 33.803,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "荡",
+      "start": 33.803,
+      "end": 33.993,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "荡",
+      "start": 33.993,
+      "end": 34.153,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 34.153,
+      "end": 34.243,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "山",
+      "start": 34.243,
+      "end": 34.493,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "谷",
+      "start": 34.493,
+      "end": 34.663,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "里",
+      "start": 34.663,
+      "end": 34.973,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "一",
+      "start": 35.183,
+      "end": 35.333,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "眼",
+      "start": 35.333,
+      "end": 35.473,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "望",
+      "start": 35.473,
+      "end": 35.653,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "去",
+      "start": 35.653,
+      "end": 35.933,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "看",
+      "start": 35.963,
+      "end": 36.143,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "不",
+      "start": 36.143,
+      "end": 36.253,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "见",
+      "start": 36.253,
+      "end": 36.393,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "人",
+      "start": 36.393,
+      "end": 36.613,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "影",
+      "start": 36.613,
+      "end": 36.773,
+      "voSegmentId": "VO-10",
+      "shotId": "SHOT-10",
+      "granularity": "char"
+    },
+    {
+      "word": "远",
+      "start": 37.444,
+      "end": 37.554,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "处",
+      "start": 37.554,
+      "end": 37.754,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "却",
+      "start": 37.754,
+      "end": 37.894,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "飘",
+      "start": 37.894,
+      "end": 38.164,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "来",
+      "start": 38.164,
+      "end": 38.444,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "几",
+      "start": 38.474,
+      "end": 38.654,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "声",
+      "start": 38.654,
+      "end": 38.834,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "轻",
+      "start": 38.834,
+      "end": 39.054,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "轻",
+      "start": 39.054,
+      "end": 39.254,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 39.254,
+      "end": 39.354,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "说",
+      "start": 39.354,
+      "end": 39.534,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "话",
+      "start": 39.534,
+      "end": 39.724,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "声",
+      "start": 39.724,
+      "end": 39.994,
+      "voSegmentId": "VO-11",
+      "shotId": "SHOT-11",
+      "granularity": "char"
+    },
+    {
+      "word": "人",
+      "start": 41.903,
+      "end": 42.108,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "声",
+      "start": 42.108,
+      "end": 42.328,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "散",
+      "start": 42.328,
+      "end": 42.518,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "去",
+      "start": 42.518,
+      "end": 42.688,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "后",
+      "start": 42.688,
+      "end": 43.058,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "山",
+      "start": 43.138,
+      "end": 43.438,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "谷",
+      "start": 43.438,
+      "end": 43.578,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "反",
+      "start": 43.578,
+      "end": 43.778,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "而",
+      "start": 43.778,
+      "end": 43.918,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "更",
+      "start": 43.918,
+      "end": 44.118,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "安",
+      "start": 44.118,
+      "end": 44.328,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "静",
+      "start": 44.328,
+      "end": 44.568,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "了",
+      "start": 44.568,
+      "end": 44.788,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "这",
+      "start": 45.063,
+      "end": 45.138,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "就",
+      "start": 45.138,
+      "end": 45.218,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "是",
+      "start": 45.218,
+      "end": 45.578,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "以",
+      "start": 45.618,
+      "end": 45.808,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "声",
+      "start": 45.808,
+      "end": 46.068,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "衬",
+      "start": 46.068,
+      "end": 46.308,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "静",
+      "start": 46.308,
+      "end": 46.548,
+      "voSegmentId": "VO-12",
+      "shotId": "SHOT-13",
+      "granularity": "char"
+    },
+    {
+      "word": "后",
+      "start": 47.1028,
+      "end": 47.3178,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "两",
+      "start": 47.3178,
+      "end": 47.5078,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "句",
+      "start": 47.5078,
+      "end": 47.6978,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "里",
+      "start": 47.6978,
+      "end": 48.0278,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "返",
+      "start": 48.1978,
+      "end": 48.5178,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "景",
+      "start": 48.5178,
+      "end": 48.7378,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 48.7378,
+      "end": 48.8678,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "景",
+      "start": 48.8678,
+      "end": 49.3178,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "就",
+      "start": 49.3778,
+      "end": 49.5478,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "是",
+      "start": 49.5478,
+      "end": 49.9378,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "日",
+      "start": 49.9878,
+      "end": 50.1478,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "光",
+      "start": 50.1478,
+      "end": 50.4778,
+      "voSegmentId": "VO-13",
+      "shotId": "SHOT-14",
+      "granularity": "char"
+    },
+    {
+      "word": "太",
+      "start": 51.008,
+      "end": 51.278,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "阳",
+      "start": 51.278,
+      "end": 51.448,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "快",
+      "start": 51.448,
+      "end": 51.618,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "落",
+      "start": 51.618,
+      "end": 51.728,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "山",
+      "start": 51.728,
+      "end": 51.958,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "了",
+      "start": 51.958,
+      "end": 52.258,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "一",
+      "start": 52.428,
+      "end": 52.568,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "束",
+      "start": 52.568,
+      "end": 52.758,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "余",
+      "start": 52.758,
+      "end": 52.918,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "光",
+      "start": 52.918,
+      "end": 53.168,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "斜",
+      "start": 53.168,
+      "end": 53.468,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "斜",
+      "start": 53.468,
+      "end": 53.678,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "钻",
+      "start": 53.678,
+      "end": 53.878,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "进",
+      "start": 53.878,
+      "end": 54.018,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "深",
+      "start": 54.018,
+      "end": 54.218,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "林",
+      "start": 54.218,
+      "end": 54.438,
+      "voSegmentId": "VO-14",
+      "shotId": "SHOT-15",
+      "granularity": "char"
+    },
+    {
+      "word": "悄",
+      "start": 54.949,
+      "end": 55.169,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "悄",
+      "start": 55.169,
+      "end": 55.299,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "拂",
+      "start": 55.299,
+      "end": 55.549,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "过",
+      "start": 55.549,
+      "end": 55.669,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "山",
+      "start": 55.669,
+      "end": 55.949,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "径",
+      "start": 55.949,
+      "end": 56.139,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "上",
+      "start": 56.139,
+      "end": 56.409,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "小",
+      "start": 56.509,
+      "end": 56.769,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "小",
+      "start": 56.769,
+      "end": 56.969,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 56.969,
+      "end": 57.099,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "鹿",
+      "start": 57.099,
+      "end": 57.249,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "蹄",
+      "start": 57.249,
+      "end": 57.539,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "印",
+      "start": 57.539,
+      "end": 57.589,
+      "voSegmentId": "VO-15",
+      "shotId": "SHOT-16",
+      "granularity": "char"
+    },
+    {
+      "word": "刚",
+      "start": 58.097,
+      "end": 58.247,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "好",
+      "start": 58.247,
+      "end": 58.417,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "又",
+      "start": 58.417,
+      "end": 58.537,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "照",
+      "start": 58.537,
+      "end": 58.767,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "在",
+      "start": 58.767,
+      "end": 59.077,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "湿",
+      "start": 59.077,
+      "end": 59.387,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "润",
+      "start": 59.387,
+      "end": 59.577,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 59.577,
+      "end": 59.747,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "绿",
+      "start": 59.747,
+      "end": 59.877,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "青",
+      "start": 59.877,
+      "end": 60.097,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "苔",
+      "start": 60.097,
+      "end": 60.327,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "上",
+      "start": 60.327,
+      "end": 60.647,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "把",
+      "start": 60.957,
+      "end": 61.087,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "青",
+      "start": 61.087,
+      "end": 61.287,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "苔",
+      "start": 61.287,
+      "end": 61.447,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "点",
+      "start": 61.447,
+      "end": 61.627,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "亮",
+      "start": 61.627,
+      "end": 61.867,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "了",
+      "start": 61.867,
+      "end": 62.0604,
+      "voSegmentId": "VO-16",
+      "shotId": "SHOT-17",
+      "granularity": "char"
+    },
+    {
+      "word": "王",
+      "start": 64.03,
+      "end": 64.17,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "维",
+      "start": 64.17,
+      "end": 64.37,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "既",
+      "start": 64.37,
+      "end": 64.56,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "是",
+      "start": 64.56,
+      "end": 64.7,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "诗",
+      "start": 64.7,
+      "end": 64.99,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "人",
+      "start": 64.99,
+      "end": 65.28,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "也",
+      "start": 65.36,
+      "end": 65.55,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "是",
+      "start": 65.55,
+      "end": 65.8,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "唐",
+      "start": 65.8,
+      "end": 66.04,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "代",
+      "start": 66.04,
+      "end": 66.22,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "有",
+      "start": 66.22,
+      "end": 66.37,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "名",
+      "start": 66.37,
+      "end": 66.57,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 66.57,
+      "end": 66.67,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "大",
+      "start": 66.67,
+      "end": 66.83,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "画",
+      "start": 66.83,
+      "end": 67.03,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "家",
+      "start": 67.03,
+      "end": 67.3391,
+      "voSegmentId": "VO-17",
+      "shotId": "SHOT-19",
+      "granularity": "char"
+    },
+    {
+      "word": "傍",
+      "start": 67.989,
+      "end": 68.049,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "晚",
+      "start": 68.049,
+      "end": 68.139,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "时",
+      "start": 68.139,
+      "end": 68.539,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "他",
+      "start": 68.839,
+      "end": 69.019,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "爱",
+      "start": 69.019,
+      "end": 69.119,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "独",
+      "start": 69.119,
+      "end": 69.289,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "自",
+      "start": 69.289,
+      "end": 69.409,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "走",
+      "start": 69.409,
+      "end": 69.569,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "到",
+      "start": 69.569,
+      "end": 69.709,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "林",
+      "start": 69.709,
+      "end": 69.889,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "间",
+      "start": 69.889,
+      "end": 70.079,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "坐",
+      "start": 70.079,
+      "end": 70.309,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "一",
+      "start": 70.309,
+      "end": 70.359,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "会",
+      "start": 70.359,
+      "end": 70.589,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "儿",
+      "start": 70.589,
+      "end": 70.619,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "什",
+      "start": 71.039,
+      "end": 71.329,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "么",
+      "start": 71.329,
+      "end": 71.439,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "也",
+      "start": 71.439,
+      "end": 71.539,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "不",
+      "start": 71.539,
+      "end": 71.679,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "急",
+      "start": 71.679,
+      "end": 71.859,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "着",
+      "start": 71.859,
+      "end": 71.959,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "说",
+      "start": 71.959,
+      "end": 72.2319,
+      "voSegmentId": "VO-18",
+      "shotId": "SHOT-20",
+      "granularity": "char"
+    },
+    {
+      "word": "只",
+      "start": 72.632,
+      "end": 72.887,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "静",
+      "start": 72.887,
+      "end": 73.137,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "静",
+      "start": 73.137,
+      "end": 73.317,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "看",
+      "start": 73.317,
+      "end": 73.577,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "着",
+      "start": 73.577,
+      "end": 73.687,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "光",
+      "start": 73.687,
+      "end": 73.917,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "影",
+      "start": 73.917,
+      "end": 74.107,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "慢",
+      "start": 74.357,
+      "end": 74.497,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "慢",
+      "start": 74.497,
+      "end": 74.637,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "移",
+      "start": 74.637,
+      "end": 74.787,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "动",
+      "start": 74.787,
+      "end": 75.017,
+      "voSegmentId": "VO-19",
+      "shotId": "SHOT-21",
+      "granularity": "char"
+    },
+    {
+      "word": "于",
+      "start": 75.686,
+      "end": 75.716,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "是",
+      "start": 75.716,
+      "end": 75.836,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "他",
+      "start": 75.836,
+      "end": 76.036,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "用",
+      "start": 76.036,
+      "end": 76.176,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "二",
+      "start": 76.176,
+      "end": 76.366,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "十",
+      "start": 76.366,
+      "end": 76.566,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "个",
+      "start": 76.566,
+      "end": 76.666,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "字",
+      "start": 76.666,
+      "end": 76.976,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "把",
+      "start": 77.376,
+      "end": 77.536,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "这",
+      "start": 77.536,
+      "end": 77.706,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "幅",
+      "start": 77.706,
+      "end": 77.946,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "诗",
+      "start": 77.946,
+      "end": 78.186,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "中",
+      "start": 78.186,
+      "end": 78.396,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "有",
+      "start": 78.396,
+      "end": 78.576,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "画",
+      "start": 78.576,
+      "end": 78.816,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 78.816,
+      "end": 78.956,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "傍",
+      "start": 78.956,
+      "end": 79.186,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "晚",
+      "start": 79.186,
+      "end": 79.496,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "留",
+      "start": 79.576,
+      "end": 79.736,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "给",
+      "start": 79.736,
+      "end": 79.866,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "了",
+      "start": 79.866,
+      "end": 79.976,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "我",
+      "start": 79.976,
+      "end": 80.086,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "们",
+      "start": 80.086,
+      "end": 80.296,
+      "voSegmentId": "VO-20",
+      "shotId": "SHOT-22",
+      "granularity": "char"
+    },
+    {
+      "word": "下",
+      "start": 81.529,
+      "end": 81.809,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "次",
+      "start": 81.809,
+      "end": 82.129,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "路",
+      "start": 82.269,
+      "end": 82.429,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "过",
+      "start": 82.429,
+      "end": 82.569,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "一",
+      "start": 82.569,
+      "end": 82.679,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "片",
+      "start": 82.679,
+      "end": 82.889,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "安",
+      "start": 82.889,
+      "end": 83.089,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "静",
+      "start": 83.089,
+      "end": 83.269,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "的",
+      "start": 83.269,
+      "end": 83.409,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "树",
+      "start": 83.409,
+      "end": 83.629,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "林",
+      "start": 83.629,
+      "end": 83.959,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "不",
+      "start": 84.319,
+      "end": 84.439,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "妨",
+      "start": 84.439,
+      "end": 84.649,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "也",
+      "start": 84.649,
+      "end": 84.749,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "停",
+      "start": 84.749,
+      "end": 84.959,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "下",
+      "start": 84.959,
+      "end": 85.119,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "来",
+      "start": 85.119,
+      "end": 85.399,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "看",
+      "start": 85.639,
+      "end": 85.849,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "看",
+      "start": 85.849,
+      "end": 86.059,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "光",
+      "start": 86.059,
+      "end": 86.339,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "影",
+      "start": 86.339,
+      "end": 86.599,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "这",
+      "start": 87.014,
+      "end": 87.169,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "里",
+      "start": 87.169,
+      "end": 87.289,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "是",
+      "start": 87.289,
+      "end": 87.539,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "诗",
+      "start": 87.539,
+      "end": 87.789,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "境",
+      "start": 87.789,
+      "end": 88.049,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "我",
+      "start": 88.539,
+      "end": 88.659,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "们",
+      "start": 88.659,
+      "end": 88.809,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "下",
+      "start": 88.809,
+      "end": 89.059,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "一",
+      "start": 89.059,
+      "end": 89.099,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "首",
+      "start": 89.099,
+      "end": 89.249,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "诗",
+      "start": 89.249,
+      "end": 89.439,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "再",
+      "start": 89.439,
+      "end": 89.579,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    },
+    {
+      "word": "见",
+      "start": 89.579,
+      "end": 89.759,
+      "voSegmentId": "VO-21",
+      "shotId": "SHOT-24",
+      "granularity": "char"
+    }
+  ]
+}

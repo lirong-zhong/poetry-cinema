@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "wang-wei-lu-zhai",
+  "generatedAt": "2026-12-23T09:05:46+01:00",
+  "sources": [
+    "episodes/wang-wei-lu-zhai/research/archive.json",
+    "episodes/wang-wei-lu-zhai/research/full-dossier.md",
+    "episodes/wang-wei-lu-zhai/poem.json"
+  ],
+  "hotwordList": [
+    "辋川",
+    "返景",
+    "青苔",
+    "鹿柴",
+    "麏麚",
+    "斤竹岭",
+    "裴迪",
+    "商山道",
+    "蓝田"
+  ],
+  "phoneticGuard": [
+    {
+      "term": "辋川",
+      "pinyin": "Wǎng Chuān",
+      "avoidPinyin": [
+        "Gāng Chuān"
+      ],
+      "avoidText": [
+        "网川"
+      ],
+      "priority": "P0",
+      "note": "王维蓝田别业所在地，读 wǎng chuān。",
+      "source": "research/archive+dossier"
+    },
+    {
+      "term": "返景",
+      "pinyin": "fǎn jǐng",
+      "avoidPinyin": [
+        "fǎn yǐng"
+      ],
+      "avoidText": [
+        "返影"
+      ],
+      "priority": "P0",
+      "note": "DEC-006 现行统编/人教社语文教材口径：「景」本义日光，指傍晚落日西斜回照林间的余晖，读 fǎn jǐng。",
+      "source": "DEC-006+storyboard-5col.json"
+    },
+    {
+      "term": "青苔",
+      "pinyin": "qīng tái",
+      "avoidPinyin": [],
+      "avoidText": [
+        "青莓"
+      ],
+      "priority": "P0",
+      "note": "原诗末句核心意象；字幕严禁 OCR/输入错作「青莓」。",
+      "source": "research/archive+dossier"
+    },
+    {
+      "term": "鹿柴",
+      "pinyin": "Lù Zhài",
+      "avoidPinyin": [
+        "Lù Chái"
+      ],
+      "avoidText": [],
+      "priority": "P0",
+      "note": "“柴”在此处通“寨”，指以木栅栏围成的山间鹿苑，读 zhài。",
+      "source": "poem.json+research"
+    },
+    {
+      "term": "麏麚",
+      "pinyin": "jūn jiā",
+      "avoidPinyin": [
+        "qún jiā",
+        "jūn lù"
+      ],
+      "avoidText": [],
+      "priority": "P0",
+      "note": "裴迪同题《鹿柴》“但有麏麚迹”中之獐与牡鹿，读 jūn jiā。",
+      "source": "research/archive+dossier"
+    },
+    {
+      "term": "斤竹岭",
+      "pinyin": "Jīn Zhú Lǐng",
+      "avoidPinyin": [],
+      "avoidText": [],
+      "priority": "P1",
+      "note": "《辋川集》二十景之一。",
+      "source": "research/archive+dossier"
+    },
+    {
+      "term": "裴迪",
+      "pinyin": "Péi Dí",
+      "avoidPinyin": [],
+      "avoidText": [
+        "培迪"
+      ],
+      "priority": "P1",
+      "note": "王维《辋川集》唱和诗友。",
+      "source": "research/archive+dossier"
+    },
+    {
+      "term": "商山道",
+      "pinyin": "Shāng Shān Dào",
+      "avoidPinyin": [],
+      "avoidText": [],
+      "priority": "P2",
+      "note": "唐代秦岭交通古道（亦涉武关道），“但闻人语响”之地理背景考据。",
+      "source": "research/archive+dossier"
+    },
+    {
+      "term": "蓝田",
+      "pinyin": "Lán Tián",
+      "avoidPinyin": [],
+      "avoidText": [],
+      "priority": "P2",
+      "note": "今陕西西安蓝田县，辋川别业所在。",
+      "source": "research/archive+dossier"
+    }
+  ],
+  "phoneticStandard": "DEC-006 现行统编/人教社语文教材口径（鹿柴 Lù Zhài / 返景 fǎn jǐng）"
+}

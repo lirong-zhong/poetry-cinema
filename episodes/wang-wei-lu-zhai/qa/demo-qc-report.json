@@ -1,0 +1,47 @@
+{
+  "videoPath": "episodes/wang-wei-lu-zhai/output/lu-zhai-demo.mp4",
+  "status": "PASS",
+  "video": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "durationSec": 26.0,
+    "bitRateKbps": 9852.0
+  },
+  "audio": {
+    "present": true,
+    "codec": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "integratedLufs": -13.4,
+    "loudnessRangeLu": 9.6,
+    "truePeakDbfs": -1.3
+  },
+  "pixels": {
+    "framesAnalyzed": 624,
+    "meanLumaMin": 2.23,
+    "meanLumaMax": 118.02,
+    "meanLumaAvg": 73.26,
+    "frameDiffMadAvg": 2.807,
+    "frameDiffMadMax": 45.066,
+    "blackFrameCount": 39,
+    "blackFramesSample": [
+      0,
+      1,
+      2,
+      3,
+      589,
+      590,
+      591,
+      592,
+      593,
+      594
+    ],
+    "flashFrameCount": 0,
+    "flashFrames": [],
+    "frozenStretchCount": 0,
+    "frozenStretches": []
+  },
+  "issues": []
+}

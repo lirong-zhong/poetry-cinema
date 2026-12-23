@@ -1,0 +1,69 @@
+{
+  "poemId": "wang-wei-lu-zhai",
+  "gradingLegend": {
+    "A": "确凿历史文献或诗作原文可证（Primary textual/historical record）",
+    "B": "学界主流考证共识（Mainstream scholarly consensus）",
+    "C": "合理历史推论（Reasoned historical inference）",
+    "D": "后世传闻或文学演义（Later anecdote / legend）",
+    "E": "本片艺术创作与导演调度（Artistic direction / cinematic visualization）"
+  },
+  "entries": [
+    {
+      "id": "hist-01",
+      "category": "geography_and_estate",
+      "grade": "A",
+      "fact": "《鹿柴》为王维晚年隐居蓝田辋川别业（今陕西西安蓝田县辋川镇一带）时所作《辋川集》二十首之第五首。辋川别业原为初唐诗人宋之问旧庄，后为王维所得。",
+      "sources": [
+        "《旧唐书·王维传》",
+        "《王右丞集笺注》清·赵殿成注"
+      ]
+    },
+    {
+      "id": "hist-02",
+      "category": "companion_poem",
+      "grade": "A",
+      "fact": "诗人裴迪与王维同游辋川并逐首唱和。裴迪同题和诗《鹿柴》云：“日夕见寒山，便为独往客。不知松林事，但有麏麚迹。”印证了鹿柴为日暮松林幽境。",
+      "sources": [
+        "《辋川集》裴迪和诗"
+      ]
+    },
+    {
+      "id": "lit-01",
+      "category": "philology",
+      "grade": "A",
+      "fact": "“柴”通“寨”，《说文》训小木散材，山间以柴木为栅称柴；“返景”即“返影”，夕阳西下时斜射回照的余光。",
+      "sources": [
+        "《王右丞集笺注》",
+        "《唐诗鉴赏辞典》"
+      ]
+    },
+    {
+      "id": "lit-02",
+      "category": "aesthetics",
+      "grade": "B",
+      "fact": "全诗以“以声衬静”（空山不见人，但闻人语响）与“以光衬幽”（返景入深林，复照青苔上）构筑双重反差，体现盛唐山水诗与禅宗“空寂”“刹那明照”的美学意境。",
+      "sources": [
+        "叶嘉莹《唐宋词名家论稿》及王维诗讲录",
+        "袁行霈《中国诗歌艺术研究》"
+      ]
+    },
+    {
+      "id": "hist-03",
+      "category": "dating",
+      "grade": "C",
+      "fact": "一般推定《辋川集》作于天宝年间（约744—755年）王维半官半隐时期，时年约四五十岁，心境趋于淡泊澄明。",
+      "sources": [
+        "陈铁民《王维集校注》编年考证"
+      ]
+    },
+    {
+      "id": "dir-01",
+      "category": "cinematic_direction",
+      "grade": "E",
+      "fact": "本片以“一束夕阳的旅程”为视觉主轴：从终南山青绿薄雾俯冲切入，穿行幽暗古松林，追随 3800K 暖金斜阳穿透林隙（体积光束与浮尘），最终定格在深林巨石青苔的微距光影与摇曳叶影上，以极简古琴泛音与山风留白呼应全诗禅意。",
+      "sources": [
+        "《诗境》第一季导演阐述"
+      ]
+    }
+  ]
+}

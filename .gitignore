@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*.tmp
+# rebuildable / huge intermediates
+episodes/*/frames/
+episodes/*/renders/**/frames/
+episodes/*/renders/**/*.png
+episodes/*/audio/*.wav
+episodes/*/audio/**/*.wav
+episodes/*/audio/clips/

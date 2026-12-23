@@ -1,0 +1,676 @@
+{
+  "bibleId": "ASSET-BIBLE-S01E01-wang-wei-lu-zhai",
+  "episodeId": "S01E01-wang-wei-lu-zhai",
+  "poemTitle": "鹿柴",
+  "author": "唐·王维",
+  "version": "1.0.0",
+  "schemaVersion": "poetry-cinema.asset-bible/v1",
+  "status": "LOCKED_READ_ONLY",
+  "owner": "诗美 · Poetry LookDev",
+  "createdAt": "2026-12-23",
+  "styleBibleRef": {
+    "styleId": "STYLE-01-tang-forest-celadon",
+    "path": "/workspace/poetry-cinema-demo/style-bible/STYLE-01-tang-forest-celadon.json"
+  },
+  "dossierRef": {
+    "dossierId": "S01E01-wang-wei-lu-zhai-dossier",
+    "path": "/workspace/poetry-cinema-demo/episodes/wang-wei-lu-zhai/research/full-dossier.md"
+  },
+  "worldUnitsAndCoordinates": {
+    "unit": "meter (1 Three.js unit = 1.0m)",
+    "upAxis": "+Y",
+    "heroFocalPoint": [
+      0,
+      1.1,
+      0
+    ],
+    "sunDirectionDefault": [
+      -0.37,
+      0.145,
+      -0.92
+    ],
+    "geographicalBasis": "陕西西安蓝田县东南辋川峪（秦岭北麓，平均海拔约 800m，暖温带半湿润季风气候，年降水量 750–900mm）[B]"
+  },
+  "pipelineBoundarySummary": {
+    "proceduralOnly": [
+      "AST-LZ-02 (辋川谷地竹林)",
+      "AST-LZ-04 (夕阳体积光束与浮尘)"
+    ],
+    "hybridProceduralAndGlb": [
+      "AST-LZ-01 (秦岭北麓松栎混交林)",
+      "AST-LZ-03 (荫湿青苔巨石)",
+      "AST-LZ-05 (鹿蹄印泥土与林间山径)",
+      "AST-LZ-06 (片尾立体山水地图)"
+    ],
+    "glbOnlyOptionalProp": [
+      "AST-LZ-07 (唐代山林简朴木栅·可选远景意象)"
+    ],
+    "glbAssetRootConvention": "episodes/wang-wei-lu-zhai/art/glb/<assetId>_<variant>_v<major>.glb",
+    "rule": "凡镜头 6m 内作为视觉焦点的英雄造型（主苔石、前景古松树干、鹿蹄印泥土凹痕、立体山水 DEM 基底）采用 Blender 精雕 GLB + 烘焙法线/AO；凡大面积重复群落、动态大气光学与连续地形植被（80+ 背景森林、竹林、体积光束、浮尘、青苔绒毛实例化）采用 Three.js 程序化几何与 GLSL 着色器。"
+  },
+  "assets": [
+    {
+      "assetId": "AST-LZ-01",
+      "name": "秦岭北麓松栎混交林",
+      "englishName": "Qinling Northern Slope Pine-Oak Mixed Forest",
+      "category": "vegetation_hero_and_biome",
+      "dossierReference": "full-dossier.md §3.2（蓝田秦岭北麓暖温带落叶阔叶林与松栎混交林带：油松 Pinus tabulaeformis、华山松 Pinus armandii、栎类）、§2.3 裴迪诗『松林/深林』",
+      "authenticityGrade": "B (生态林相) / E (具体排布与风动)",
+      "pipelineBoundary": {
+        "type": "hybrid",
+        "proceduralScope": "中远景 80–120 株背景森林树干与枝冠（InstancedMesh）、Canvas2D/GLSL 程序化松针簇与初秋栎叶面片、顶点风动着色器（wind sway）及三档 LOD 切换。",
+        "glbScope": "前景 4–6 株构图框景古松与老栎树主干/盘根（位于林隙空地边缘，用于形成『大教堂穹顶』式透光缝隙，承载高精树皮凹凸与苔藓附生）。",
+        "glbNamingConvention": "episodes/wang-wei-lu-zhai/art/glb/AST-LZ-01_hero-pine-trunk_v1.glb, AST-LZ-01_hero-oak-trunk_v1.glb",
+        "rationale": "前景树干在 Shot 02–03 距镜头 <8m，需真实鳞片状松皮与扭曲盘根；中远景树海须靠程序化实例化控制 draw calls 并支持实时雾效着色器。"
+      },
+      "appearanceTruth": {
+        "speciesMixRatio": "油松/华山松 60% + 辽东栎/锐齿槲栎 40%（禁止出现热带棕榈、热带芭蕉或南国榕树气根）",
+        "silhouette": "油松树冠呈平顶伞状或古拙苍劲的不规则层云状；栎树呈宽阔舒展的落叶阔叶冠层，林冠顶部故意留出窄缝供 8°–15° 夕阳斜射入林。",
+        "scaleMeters": {
+          "heroPineHeight": "14.0–22.0m",
+          "heroPineDbh": "0.48–0.85m",
+          "oakHeight": "11.0–17.0m",
+          "canopyClearanceAboveTrail": "3.2–5.5m"
+        },
+        "materialsAndPbr": {
+          "bark": {
+            "roughness": "0.84–0.94",
+            "metalness": 0,
+            "detail": "油松龟裂灰褐/暗红褐鳞片皮，根部阴面附生微薄冷绿地衣"
+          },
+          "pineNeedles": {
+            "roughness": "0.62–0.76",
+            "metalness": 0,
+            "translucency": "0.28（逆光微透暖黄绿）"
+          },
+          "oakLeaves": {
+            "roughness": "0.58–0.72",
+            "metalness": 0,
+            "seasonalTint": "初秋深青绿为主，边缘 15%–25% 渐染暖赭/淡黄（呼应《辋川集》秋色意象）"
+          }
+        },
+        "colorPaletteBinding": {
+          "pineShadowHex": "#2B463C (PAL-COOL-04)",
+          "barkShadowHex": "#282420 (叠加 PAL-COOL-02 暗影)",
+          "autumnOakAccentHex": "#7A6A3B",
+          "backlitRimHex": "#E8A248 (PAL-WARM-01)"
+        },
+        "lightingInteraction": "树冠阴影须在林底与主苔石上投射缓慢摇曳的斑驳叶影（dappled leaf shadow）；逆光针叶簇边缘响应 3800K 暖金轮廓光。"
+      },
+      "reusableParameters": {
+        "forestInstanceCount": {
+          "default": 95,
+          "min": 65,
+          "max": 140,
+          "unit": "trees",
+          "engineBinding": "forest.js treeCount"
+        },
+        "pineToOakRatio": {
+          "default": 0.6,
+          "min": 0.5,
+          "max": 0.75,
+          "unit": "ratio",
+          "engineBinding": "forest.js speciesRatio"
+        },
+        "canopyGapAperture": {
+          "default": 0.32,
+          "min": 0.22,
+          "max": 0.45,
+          "unit": "normalized",
+          "engineBinding": "forest.js clearingGap"
+        },
+        "windSwayAmplitude": {
+          "default": 0.08,
+          "min": 0.03,
+          "max": 0.16,
+          "unit": "meters",
+          "engineBinding": "uWindAmp"
+        },
+        "windSwayFrequency": {
+          "default": 0.45,
+          "min": 0.25,
+          "max": 0.8,
+          "unit": "Hz",
+          "engineBinding": "uWindFreq"
+        },
+        "autumnYellowingRatio": {
+          "default": 0.2,
+          "min": 0.05,
+          "max": 0.35,
+          "unit": "ratio",
+          "engineBinding": "uAutumnMix"
+        }
+      },
+      "antiDriftRedlines": [
+        "严禁出现热带植物、南方热带雨林藤蔓或整齐划一的现代人工行道树阵列",
+        "严禁树叶呈高饱和荧光绿或盛秋满山血红枫叶（须守住青绿幽林基调）",
+        "严禁低精度十字交叉纸片树冠出现在距镜头 12m 以内"
+      ],
+      "qaCheckpoints": [
+        "G4: 校验前景树干轮廓具秦岭油松/栎树自然扭曲形态，无重复克隆感",
+        "G5: 校验背光面针叶色相落于青绿/靛蓝区间，受光边缘现 3800K 暖金透光",
+        "G7: 校验风动柔和缓慢（≤0.80Hz），无抽搐抖动或穿模"
+      ]
+    },
+    {
+      "assetId": "AST-LZ-02",
+      "name": "辋川谷地竹林",
+      "englishName": "Wangchuan Valley Bamboo Grove",
+      "category": "vegetation_supporting",
+      "dossierReference": "full-dossier.md §3.2（谷中多竹林，《辋川集》有《斤竹岭》《竹里馆》一手诗证 [A]）",
+      "authenticityGrade": "A/B (辋川谷地实有竹林) / E (丛簇排布与透光)",
+      "pipelineBoundary": {
+        "type": "procedural",
+        "proceduralScope": "全程序化生成：分段圆柱竹竿（带微微弯曲弧度与凸起竹节环）、竹节高光渐变、多层级 InstancedMesh 丛簇排布、纤细披针形竹叶卡片及逆光次表面透射 GLSL 着色器。",
+        "glbScope": "无（竹林几何规律性强、单竿面数低且需大数量柔和风摆，程序化管线最优）。",
+        "glbNamingConvention": "N/A (procedural)",
+        "rationale": "竹竿与竹节呈高度规律的参数化圆柱结构，程序化生成可灵活避让山径与苔石，且能实现自然错落的微风沙沙摆动。"
+      },
+      "appearanceTruth": {
+        "speciesCharacter": "秦岭北麓山谷耐寒淡竹/刚竹类（细挺清瘦，非南方粗巨毛竹）",
+        "silhouette": "三五成丛、错落斜倚于山径侧翼与巨石背阴处，竹梢轻垂并向林隙光区微倾。",
+        "scaleMeters": {
+          "culmHeight": "4.5–8.5m",
+          "culmDiameter": "0.032–0.058m",
+          "internodeLength": "0.24–0.36m",
+          "leafLength": "0.09–0.14m"
+        },
+        "materialsAndPbr": {
+          "culm": {
+            "roughness": "0.38–0.52（带微弱蜡质粉霜光泽，竹节处略哑光 0.65）",
+            "metalness": 0
+          },
+          "leaves": {
+            "roughness": "0.48–0.62",
+            "metalness": 0,
+            "translucency": "0.45（夕阳侧逆光下呈温润玉绿透光）"
+          }
+        },
+        "colorPaletteBinding": {
+          "culmBaseHex": "#365042 (PAL-COOL-04 衍生灰青竹色)",
+          "culmNodeRingHex": "#24342C",
+          "leafShadowHex": "#2B463C (PAL-COOL-04)",
+          "leafBacklitTranslucencyHex": "#788F3C (PAL-WARM-04)"
+        },
+        "lightingInteraction": "侧逆光穿过竹叶产生细碎修长的动态叶影，竹竿表皮在斜阳角度呈现纵向柔和高光带。"
+      },
+      "reusableParameters": {
+        "clumpCount": {
+          "default": 8,
+          "min": 4,
+          "max": 14,
+          "unit": "clumps",
+          "engineBinding": "bamboo.clumpCount"
+        },
+        "culmsPerClump": {
+          "default": 14,
+          "min": 8,
+          "max": 22,
+          "unit": "culms",
+          "engineBinding": "bamboo.culmsPerClump"
+        },
+        "culmDiameterMeters": {
+          "default": 0.044,
+          "min": 0.032,
+          "max": 0.058,
+          "unit": "meters",
+          "engineBinding": "bamboo.radius"
+        },
+        "windFlexStrength": {
+          "default": 0.14,
+          "min": 0.05,
+          "max": 0.25,
+          "unit": "meters",
+          "engineBinding": "uBambooSway"
+        },
+        "leafBacklightTranslucency": {
+          "default": 0.45,
+          "min": 0.25,
+          "max": 0.65,
+          "unit": "normalized",
+          "engineBinding": "uBambooSSS"
+        }
+      },
+      "antiDriftRedlines": [
+        "严禁将竹林铺满全屏喧宾夺主（竹林为松栎深林的侧翼陪衬，占比 ≤20% 画面植被）",
+        "严禁竹竿呈塑料亮绿或过于粗壮（直径不得超过 0.06m）",
+        "严禁竹竿笔直如金属钢管（须具自然微弯弧度与竹节起伏）"
+      ],
+      "qaCheckpoints": [
+        "G4: 校验竹竿直径、节间比例与微弯形态自然，位于山径侧翼且不遮挡主苔石光路",
+        "G5: 校验逆光竹叶透射呈温润橄榄青绿，无荧光刺眼绿",
+        "G7: 校验竹梢微风摆动轻盈连贯，与松林风向一致"
+      ]
+    },
+    {
+      "assetId": "AST-LZ-03",
+      "name": "荫湿青苔巨石",
+      "englishName": "Shaded Damp Mossy Boulder",
+      "category": "hero_focal_asset",
+      "dossierReference": "full-dossier.md §1.1『复照青苔上』[A]、§3.2（阴凉湿润微气候易于林下苔藓生长）[B]、§3.3（斜阳余晖在潮湿青苔表面形成高反差暖色光斑）[B]/[E]",
+      "authenticityGrade": "A (青苔意象) / B (秦岭花岗岩湿润苔藓生态) / E (微距主石构图)",
+      "pipelineBoundary": {
+        "type": "hybrid",
+        "proceduralScope": "主石表面的三平面映射（Triplanar）湿岩与丝绒青苔混合 GLSL 着色器、动态斑驳叶影投射、InstancedMesh 微距青苔绒毛丛与少量孢子体细节；中远景散落配石全程序化置换生成。",
+        "glbScope": "位于世界坐标 (0, 1.1, 0) 的核心英雄青苔巨石（Shot 03–04 绝对视觉中心），须在 Blender 雕刻自然秦岭花岗岩/片麻岩层理裂隙、略微平缓的受光顶冠与低洼积湿凹槽，并烘焙 4K Normal/AO/Curvature/Cavity 贴图。",
+        "glbNamingConvention": "episodes/wang-wei-lu-zhai/art/glb/AST-LZ-03_hero-moss-boulder_v1.glb",
+        "rationale": "Shot 04 为 FOV 27°–30° 微距凝视（距石面 <1.8m），必须由高精度 GLB 提供真实岩体折面与微结构，再叠加程序化青苔绒毛与湿润光学着色器以实现电影级微距质感。"
+      },
+      "appearanceTruth": {
+        "geologyAndSilhouette": "秦岭北麓深灰青色花岗岩/片麻岩巨石，呈不规则卧石形态，具温和水平层理与风化裂隙；顶面微平缓如天然石坛，承接斜切而来的夕阳主光束。",
+        "scaleMeters": {
+          "heroWidthX": "2.4–3.2m",
+          "heroHeightY": "1.2–1.65m（露地高度）",
+          "heroDepthZ": "2.0–2.8m",
+          "mossTuftHeight": "0.012–0.035m"
+        },
+        "materialsAndPbr": {
+          "dampGraniteRock": {
+            "roughness": "湿润区 0.24–0.38 / 半干岩面 0.72–0.86（强烈干湿粗糙度反差）",
+            "metalness": 0,
+            "microDetail": "可见花岗岩颗粒结晶微凹凸与裂隙深色水渍"
+          },
+          "velvetMossCarpet": {
+            "roughness": "0.78–0.90（丝绒漫反射基底）+ 露水微珠局部高光 0.18–0.28",
+            "metalness": 0,
+            "sheenAndSubsurface": "绒毛边缘具备丝绒掠射光泽（velvet rim sheen）与次表面暖绿透射（0.65）"
+          }
+        },
+        "colorPaletteBinding": {
+          "rockBaseHex": "#3E4A4B (PAL-COOL-05)",
+          "rockWetCreviceHex": "#162A36 (PAL-COOL-02)",
+          "mossShadowHex": "#2B463C (PAL-COOL-04)",
+          "mossSunlitHex": "#788F3C (PAL-WARM-04)",
+          "dewSpecularHighlightHex": "#FBE3A4 (PAL-WARM-03)"
+        },
+        "lightingInteraction": "当 3800K 体积光束扫过石冠时，受光青苔从冷矿石绿 #2B463C 渐变为透射暖橄榄翠绿 #788F3C，周围背阴岩壁保持湿润石青暗调，形成全片情感高潮『复照青苔上』。"
+      },
+      "reusableParameters": {
+        "mossCoverageRatio": {
+          "default": 0.68,
+          "min": 0.5,
+          "max": 0.85,
+          "unit": "ratio",
+          "engineBinding": "mossRock.mossMask"
+        },
+        "mossNormalSlopeThreshold": {
+          "default": 0.52,
+          "min": 0.35,
+          "max": 0.7,
+          "unit": "dotY",
+          "engineBinding": "uMossSlope"
+        },
+        "rockWetness": {
+          "default": 0.72,
+          "min": 0.45,
+          "max": 0.9,
+          "unit": "normalized",
+          "engineBinding": "uRockWetness"
+        },
+        "mossSubsurfaceStrength": {
+          "default": 0.65,
+          "min": 0.45,
+          "max": 0.85,
+          "unit": "normalized",
+          "engineBinding": "uMossSSS"
+        },
+        "tuftInstanceCount": {
+          "default": 2800,
+          "min": 1500,
+          "max": 5000,
+          "unit": "tufts",
+          "engineBinding": "mossRock.tuftCount"
+        },
+        "beamHighlightBoost": {
+          "default": 1,
+          "min": 0,
+          "max": 1.35,
+          "unit": "multiplier",
+          "engineBinding": "uBeamStrength"
+        }
+      },
+      "antiDriftRedlines": [
+        "严禁青苔呈光滑塑料草皮或均匀荧光绿（必须有厚薄不均、绒毛微距起伏与自然斑驳色差）",
+        "严禁巨石像人工切磨的园林太湖石或现代假山石",
+        "严禁石面全干无湿润反光，或全湿像涂了清漆的塑料"
+      ],
+      "qaCheckpoints": [
+        "G4: 校验微距镜头下岩体裂隙、青苔边缘过渡与绒毛密度无低模棱角",
+        "G5: 校验受光青苔色相锚定 #788F3C、背阴锚定 #2B463C，干湿粗糙度对比清晰",
+        "G7: 校验主光斑随时间柔和呼吸/明灭，与 Shot 04 字幕『复照青苔上』节奏严丝合缝"
+      ]
+    },
+    {
+      "assetId": "AST-LZ-04",
+      "name": "夕阳体积光束与浮尘",
+      "englishName": "Sunset Volumetric Light Shafts & Floating Dust Motes",
+      "category": "atmosphere_and_vfx",
+      "dossierReference": "full-dossier.md §3.3（太阳高度角极低 8°–15°，3800K 暖金定向光配合山谷微湿空气形成丁达尔体积光束与飘浮微尘）[A]/[B]/[E]",
+      "authenticityGrade": "A (返景低角度光学物理) / E (体积光束与浮尘美术强化)",
+      "pipelineBoundary": {
+        "type": "procedural",
+        "proceduralScope": "100% 程序化 Three.js + GLSL：围绕光轴交叉的三重/多片软边体积光束几何、相机距离与视角柔和衰减（camFade + facing）、内部动态流动雾丝噪声（wisps）及 GPU 粒子驱动的缓慢飘浮微尘/花粉。",
+        "glbScope": "无（体积光学与微粒必须依赖实时着色器与相机视角动态衰减）。",
+        "glbNamingConvention": "N/A (procedural)",
+        "rationale": "体积光束的真实感核心在于与 uSunDir 的严格数学对齐、径向 smoothstep 衰减以及穿镜自动淡出，纯程序化 GLSL 实现性能最优且杜绝穿模硬边。"
+      },
+      "appearanceTruth": {
+        "silhouetteAndGeometry": "1 组主光束群（Cathedral Shaft）自西偏南树冠缝隙斜刺向英雄苔石 (0, 1.0, 0)，辅以 3–5 组次级深林远近光柱营造空间纵深；光柱宽度上窄下宽呈自然微扩散。",
+        "scaleMeters": {
+          "primaryShaftLength": "26.0–38.0m",
+          "primaryShaftWidth": "2.2–4.0m",
+          "secondaryShaftWidth": "1.4–2.8m",
+          "dustMoteDiameter": "0.004–0.012m"
+        },
+        "materialsAndPbr": {
+          "blending": "AdditiveBlending（depthWrite: false, transparent: true）",
+          "radialFalloff": "pow(smoothstep(0.0, 1.0, across), 2.1)——零硬边",
+          "moteBehavior": "仅在进入体积光束包络区内被点亮，离开光束即隐入冷调林影"
+        },
+        "colorPaletteBinding": {
+          "shaftOuterGlowHex": "#F2A852 (PAL-WARM-02, linear 1.0, 0.64, 0.28)",
+          "shaftCoreHex": "#FBE3A4 (PAL-WARM-03, linear 1.0, 0.88, 0.58)",
+          "dustMoteHighlightHex": "#FBE3A4 (PAL-WARM-03)"
+        },
+        "lightingInteraction": "光束方向向量严格绑定全局 uSunDir（默认仰角 8.34°，允许区间 8.0°–15.0°）；Shot 01–02 强度收敛（0.35–0.55），Shot 03 升至峰值（0.85–0.95），Shot 04 随暮色微缓收敛（0.65–0.75）。"
+      },
+      "reusableParameters": {
+        "godRayIntensity": {
+          "default": 0.85,
+          "min": 0.45,
+          "max": 1.05,
+          "unit": "normalized",
+          "engineBinding": "uGodRayIntensity"
+        },
+        "shaftBaseAlpha": {
+          "default": 0.165,
+          "min": 0.08,
+          "max": 0.18,
+          "unit": "alpha",
+          "engineBinding": "atmosphere.js rayMat alpha"
+        },
+        "sunElevationDeg": {
+          "default": 8.34,
+          "min": 8,
+          "max": 15,
+          "unit": "degrees",
+          "engineBinding": "uSunDir"
+        },
+        "dustMoteCount": {
+          "default": 420,
+          "min": 200,
+          "max": 800,
+          "unit": "particles",
+          "engineBinding": "atmosphere.js moteCount"
+        },
+        "dustDriftSpeed": {
+          "default": 0.12,
+          "min": 0.05,
+          "max": 0.25,
+          "unit": "m/s",
+          "engineBinding": "uMoteSpeed"
+        }
+      },
+      "antiDriftRedlines": [
+        "严禁出现可见的平面片边缘、三角形硬切边或激光束般的锐利直线",
+        "严禁体积光束方向与场景树干投影方向不一致",
+        "严禁浮尘变成高速乱飞的萤火虫或雪花噪点（须极缓、极细、仅在光区微亮）"
+      ],
+      "qaCheckpoints": [
+        "G4: 校验所有角度下光束无几何片穿帮或硬边，穿镜时平滑淡出",
+        "G5: 校验光束色温严格落于 3800K 琥珀流金区间（无偏红霓虹或偏白过曝）",
+        "G7: 校验主光束落点精准覆盖主苔石受光冠面，与树影方向误差 < 2°"
+      ]
+    },
+    {
+      "assetId": "AST-LZ-05",
+      "name": "鹿蹄印泥土与林间山径",
+      "englishName": "Deer Hoofprints in Damp Soil & Mountain Forest Trail",
+      "category": "terrain_and_storytelling_detail",
+      "dossierReference": "full-dossier.md §1.4 & §2.3 裴迪同题唱和《鹿柴》『但有麏麚跡』[A]、§3.4 辋川山间暗径 [A]/[B]、§4.2 严禁喧闹人工鹿园红线 [A]/[B]",
+      "authenticityGrade": "A (麏麚足迹诗证) / B (秦岭北麓山林土径) / E (微距叙事排布)",
+      "pipelineBoundary": {
+        "type": "hybrid",
+        "proceduralScope": "林间蜿蜒山径高度场（getGroundHeight 地形微下凹）、湿润深褐腐殖土 PBR 材质混合、程序化散布枯松针、初秋落栎叶与碎石子。",
+        "glbScope": "1 组高精度偶蹄类野生鹿/獐蹄印（麏麚双瓣偶蹄凹痕，含边缘微隆起的湿泥唇缘与浅积水反光微面），以 Decal 贴花网格/高精法线高度贴图（GLB + Normal/Roughness）嵌入山径阴湿泥面。",
+        "glbNamingConvention": "episodes/wang-wei-lu-zhai/art/glb/AST-LZ-05_deer-hoofprint-decal_v1.glb",
+        "rationale": "『不见人、不见鹿，唯见湿泥中一对新鲜鹿蹄印』是以迹衬幽的绝妙视觉留白；远中景山径需程序化与地形无缝融合，而近景鹿蹄印凹痕须由烘焙高精法线保证真实物理光影。"
+      },
+      "appearanceTruth": {
+        "trailCharacter": "自然踩踏而成的狭窄山林暗径，随地势柔和蜿蜒，地表由深褐潮湿腐殖土、腐叶层与散落松针构成，边缘被低矮蕨类与枯草自然侵蚀。",
+        "hoofprintAnatomy": "典型野生鹿科/獐属双瓣偶蹄印（心形/月牙对瓣，前端尖、后端微圆），长约 0.055–0.075m，宽约 0.040–0.055m，下陷深度 0.015–0.028m；呈 3–5 枚不规则斜行步迹，消失于深林灌丛方向。",
+        "scaleMeters": {
+          "trailWidth": "0.9–1.5m",
+          "hoofprintLength": "0.055–0.075m",
+          "hoofprintDepth": "0.015–0.028m",
+          "strideSpacing": "0.42–0.65m"
+        },
+        "materialsAndPbr": {
+          "dampLoamSoil": {
+            "roughness": "0.32–0.48（凹印底部积微水区 0.16–0.26，呈暗调柔反光）",
+            "metalness": 0
+          },
+          "fallenPineNeedlesAndLeaves": {
+            "roughness": "0.68–0.84",
+            "metalness": 0,
+            "scatterDensity": "山径边缘密集、中央踏面稀疏"
+          }
+        },
+        "colorPaletteBinding": {
+          "dampLoamHex": "#24211D (暗褐冷调，暗部融于 PAL-COOL-02)",
+          "wetPrintRimHighlightHex": "#E8A248 (PAL-WARM-01 微弱侧逆光勾边)",
+          "fallenNeedleHex": "#5C432B",
+          "trailEdgeMossHex": "#2B463C (PAL-COOL-04)"
+        },
+        "lightingInteraction": "低角度夕阳在微湿鹿蹄印的泥土唇缘与印底浅水膜上勾出极克制的暖金反光，一眼可辨而不显刻意摆拍。"
+      },
+      "reusableParameters": {
+        "trailWidthMeters": {
+          "default": 1.15,
+          "min": 0.9,
+          "max": 1.5,
+          "unit": "meters",
+          "engineBinding": "terrain.trailWidth"
+        },
+        "soilWetness": {
+          "default": 0.68,
+          "min": 0.45,
+          "max": 0.85,
+          "unit": "normalized",
+          "engineBinding": "uSoilWetness"
+        },
+        "litterScatterDensity": {
+          "default": 0.55,
+          "min": 0.3,
+          "max": 0.8,
+          "unit": "normalized",
+          "engineBinding": "terrain.litterDensity"
+        },
+        "hoofprintCount": {
+          "default": 5,
+          "min": 3,
+          "max": 8,
+          "unit": "prints",
+          "engineBinding": "decal.hoofprintCount"
+        },
+        "hoofprintDepthMeters": {
+          "default": 0.022,
+          "min": 0.015,
+          "max": 0.028,
+          "unit": "meters",
+          "engineBinding": "uHoofDepth"
+        }
+      },
+      "antiDriftRedlines": [
+        "严禁出现现代规整青石台阶、水泥路缘、景区木栈道或铁链护栏",
+        "严禁出现成群活体驯鹿/梅花鹿喧闹奔跑（须守住『空山不见人』『但有麏麚跡』的空寂感）",
+        "严禁鹿蹄印过大变形（如马蹄/牛蹄）或画蛇添足地发光高亮"
+      ],
+      "qaCheckpoints": [
+        "G4: 校验鹿蹄印为真实偶蹄双瓣形态、尺度 5.5–7.5cm 准确，无贴花浮空或 Z-fighting",
+        "G5: 校验泥土湿润暗褐与落叶暖赭自然融合 STYLE-01 冷暖色板",
+        "G7: 校验山径无任何现代人工铺装痕迹"
+      ]
+    },
+    {
+      "assetId": "AST-LZ-06",
+      "name": "片尾立体山水地图",
+      "englishName": "Closing 3D Celadon-Ink Landscape Map",
+      "category": "end_credit_geography_visualization",
+      "dossierReference": "full-dossier.md §3.1（陕西西安蓝田县东南约20公里辋川镇/辋川峪，秦岭北麓，平均海拔约800m，周边山峰1200m+，辋峪河纵贯）[B]、§3.4（唐代长安—蓝田—武关道/商山道干线，辋川位于西侧支谷）[A]/[B]、§4.2（严禁伪称鹿柴精确考古原址）[D]",
+      "authenticityGrade": "B (蓝田辋川与商山道宏观地理) / C (辋川别业分区) / E (青绿水墨三维化呈现)",
+      "pipelineBoundary": {
+        "type": "hybrid",
+        "proceduralScope": "青绿水墨等高线 GLSL 着色器（高程映射石青→青绿→淡金脊线）、程序化动态描金/水墨流线（辋峪河水系与唐代商山古道虚线轨迹）、Canvas2D/SVG 高清书法地名标注层。",
+        "glbScope": "基于真实蓝田—秦岭北麓—辋川峪—商山道数字高程模型（DEM）重拓扑的风格化低多边形/平滑浮雕三维山体基底（GLB），确保山势南高北低、东西环抱、谷道如车辋屈曲的真实地貌骨架。",
+        "glbNamingConvention": "episodes/wang-wei-lu-zhai/art/glb/AST-LZ-06_lantian-wangchuan-relief_v1.glb",
+        "rationale": "真实历史地理走势（长安东南→蓝田→辋川支谷 vs 商山道干线）需由 DEM 衍生 GLB 保证空间准确，而视觉风格化的青绿等高线、水墨云雾与标线动画则由程序化着色器驱动，便于整季各集复用同一地图样式规范。"
+      },
+      "appearanceTruth": {
+        "geographicScope": "覆盖唐代长安东南隅至蓝田县、辋川峪（辋峪河谷）及东侧商山古道（武关道：蓝田—七盘岭—蓝桥—牧护关）宏观片区，约 45km × 35km 缩微沙盘。",
+        "silhouette": "边缘自然羽化融入深林墨底 #05080A（无生硬矩形切块），秦岭山脉呈青绿矿石层叠浮雕感，海拔微度夸张 1.4x–1.8x 以强化山水画卷立体层次。",
+        "scaleMeters": {
+          "tabletopNormalizedSpanX": "12.0m",
+          "tabletopNormalizedSpanZ": "9.5m",
+          "reliefMaxHeightY": "1.6–2.2m",
+          "verticalExaggeration": "1.4x–1.8x"
+        },
+        "materialsAndPbr": {
+          "terrainShader": "非写实电影水墨青绿浮雕着色器：低谷深靛蓝 #162A36 → 山腰青绿 #2E4D59/#2B463C → 高脊淡暖金勾线 #E8A248（roughness 0.75，边缘菲涅尔微亮）",
+          "riverLine": "细润青白水墨流光（#8FA9B0），沿辋峪河谷缓缓流淌",
+          "ancientRoadLine": "极细 3800K 暖金虚线（#E8A248, alpha 0.65）标示唐代商山古道（武关道）干线"
+        },
+        "colorPaletteBinding": {
+          "backdropHex": "#05080A (PAL-COOL-01)",
+          "valleyShadowHex": "#162A36 (PAL-COOL-02)",
+          "slopeCeladonHex": "#2E4D59 (PAL-COOL-03)",
+          "contourAndRoadGoldHex": "#E8A248 (PAL-WARM-01)",
+          "labelTypographyHex": "#F6EFE2 (PAL-WARM-05)",
+          "wangchuanRegionSealHex": "#A83228 (PAL-ACCENT-01，仅作柔化区域光晕/方印，严禁作精准单点钉)"
+        },
+        "historicalLabelingRules": [
+          "必标地名（[B] 级）：长安（西北方向指引）、蓝田、秦岭北麓、辋川峪（区域圈注，表『唐·王维辋川别业故地所在山谷』）、商山道（武关道）",
+          "严禁在地图上打点标注『唐代鹿柴确凿遗址坐标』——因考古无单景微址实证 [D]，仅可于辋川谷地范围以柔和水墨圆晕示意『《辋川集》诗境所在』"
+        ]
+      },
+      "reusableParameters": {
+        "verticalExaggeration": {
+          "default": 1.6,
+          "min": 1.2,
+          "max": 2,
+          "unit": "multiplier",
+          "engineBinding": "map.elevationScale"
+        },
+        "contourLineIntervalMeters": {
+          "default": 100,
+          "min": 50,
+          "max": 200,
+          "unit": "real_meters",
+          "engineBinding": "uContourStep"
+        },
+        "contourGoldOpacity": {
+          "default": 0.35,
+          "min": 0.2,
+          "max": 0.55,
+          "unit": "alpha",
+          "engineBinding": "uContourAlpha"
+        },
+        "roadTraceProgress": {
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "unit": "normalized",
+          "engineBinding": "uRoadProgress"
+        },
+        "edgeVignetteFadeRadius": {
+          "default": 0.82,
+          "min": 0.7,
+          "max": 0.92,
+          "unit": "normalized",
+          "engineBinding": "uEdgeFade"
+        }
+      },
+      "antiDriftRedlines": [
+        "严禁使用现代卫星地图贴图、现代高速公路/省道/水库或现代表格风 UI 图钉",
+        "严禁将地图做成发光赛博蓝全息网格（须严格坚守青绿山水矿石色与暖金淡线）",
+        "严禁宣称或标注未经考古实证的『鹿柴精确原址点位』[D]"
+      ],
+      "qaCheckpoints": [
+        "G4: 校验山势南高北低、辋川位于蓝田东南且紧邻商山道西侧支谷的方位准确",
+        "G5: 校验地图色板与 STYLE-01 完全统一，文字全落于 16:9 Title Safe 80% 区域内",
+        "G7: 校验无任何现代地物及 [D] 级伪史实标注"
+      ]
+    },
+    {
+      "assetId": "AST-LZ-07",
+      "name": "唐代山林简朴木栅（鹿柴意象·可选远景配景）",
+      "englishName": "Tang Rustic Wooden Timber Enclosure (Optional Background Motif)",
+      "category": "supporting_prop_optional",
+      "dossierReference": "full-dossier.md §1.4（『柴，士迈切，音与砦同，栅也……别墅有篱落者，亦谓之柴』）[A]、§4.2（唐代山林简朴木栅，严禁喧闹人工鹿园）[A]/[B]",
+      "authenticityGrade": "A (柴=木栅本义) / C (山林篱落形态推论) / E (极克制远景剪影)",
+      "pipelineBoundary": {
+        "type": "glb",
+        "proceduralScope": "无（仅作为极少量远景/侧景手工摆件，复用松树皮/湿苔材质规范）。",
+        "glbScope": "1 套残缺古朴的去皮原木立桩与藤蔓/麻绳绑扎横木段（长度 3.5m，可模块化拼接 2–3 段），表面自然风化开裂、桩脚覆苔。",
+        "glbNamingConvention": "episodes/wang-wei-lu-zhai/art/glb/AST-LZ-07_tang-wooden-enclosure_v1.glb",
+        "rationale": "若诗导在 Shot 02 远景选择呼应『鹿柴』木栅本义，必须由受控 GLB 锁定唐代山林简朴手作感，杜绝现代锯木栅栏侵入。"
+      },
+      "appearanceTruth": {
+        "silhouette": "高低微差、略微倾斜风化的原木立桩与粗糙横木，隐没于林边灌木与青苔之中，仅在远景或浅景深虚化处若隐若现。",
+        "scaleMeters": {
+          "postHeight": "0.95–1.25m",
+          "postDiameter": "0.08–0.13m",
+          "segmentLength": "3.5m"
+        },
+        "materialsAndPbr": {
+          "weatheredTimber": {
+            "roughness": "0.86–0.95",
+            "metalness": 0,
+            "detail": "灰褐风化木纹、无漆无钉、藤蔓/粗麻绑扎、底端附生青苔"
+          }
+        },
+        "colorPaletteBinding": {
+          "timberHex": "#3A342E",
+          "mossBaseHex": "#2B463C (PAL-COOL-04)"
+        },
+        "lightingInteraction": "始终处于冷调林影或极弱边缘逆光中，严禁抢占主苔石视觉重心。"
+      },
+      "reusableParameters": {
+        "visibilityEnabled": {
+          "default": false,
+          "min": false,
+          "max": true,
+          "unit": "boolean",
+          "engineBinding": "scene.showOptionalEnclosure"
+        },
+        "segmentCount": {
+          "default": 2,
+          "min": 0,
+          "max": 3,
+          "unit": "segments",
+          "engineBinding": "enclosure.segments"
+        },
+        "minDistanceFromCameraMeters": {
+          "default": 10,
+          "min": 8,
+          "max": 25,
+          "unit": "meters",
+          "engineBinding": "enclosure.minDist"
+        }
+      },
+      "antiDriftRedlines": [
+        "严禁使用现代刷漆木板、金属铁钉/铁丝网或规整农家乐篱笆",
+        "严禁将木栅围成封闭热闹的动物园式鹿圈"
+      ],
+      "qaCheckpoints": [
+        "G4: 若启用，校验无金属件、无现代机制锯木痕迹，桩脚与地面青苔自然融合",
+        "G5: 校验亮度与饱和度低于主苔石与体积光束，不喧宾夺主"
+      ]
+    }
+  ],
+  "globalAntiDriftSummary": [
+    "所有资产色板均只读绑定 STYLE-01-tang-forest-celadon，严禁出现未登记的高饱和色或现代材质。",
+    "所有自然光影统一服从全局 uSunDir（3800K、8°–15° 低仰角）与 uFogDensity（0.006–0.018）。",
+    "任何资产不得违背 full-dossier.md 的 A–E 真实性红线：禁改『返景』为『返影』、禁现代铺装与热带植被、禁伪称唐代鹿柴精确考古坐标。"
+  ]
+}

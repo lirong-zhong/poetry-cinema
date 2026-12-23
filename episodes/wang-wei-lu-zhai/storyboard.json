@@ -1,0 +1,337 @@
+{
+  "protocolVersion": "1.0",
+  "episodeId": "wang-wei-lu-zhai",
+  "title": "鹿柴",
+  "subtitle": "唐 · 王维《辋川集》第五首",
+  "seal": "诗境",
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "durationSeconds": 26,
+    "totalFrames": 624
+  },
+  "palette": {
+    "shadowTeal": "#0c1f2b",
+    "midCeladon": "#1d424d",
+    "mistCool": "#3a6170",
+    "mistWarm": "#e8a878",
+    "sunGold": "#ffbe6b",
+    "sunCore": "#fff0d0",
+    "mossShadow": "#1b4428",
+    "mossMid": "#3c7a38",
+    "mossLit": "#b8d652"
+  },
+  "environment": {
+    "sunAzimuthDeg": -22,
+    "sunElevationTrack": [
+      {
+        "t": 0,
+        "value": 9.5
+      },
+      {
+        "t": 13,
+        "value": 8.2
+      },
+      {
+        "t": 26,
+        "value": 6.4
+      }
+    ],
+    "fogDensityTrack": [
+      {
+        "t": 0,
+        "value": 0.0045
+      },
+      {
+        "t": 6.5,
+        "value": 0.0068
+      },
+      {
+        "t": 13,
+        "value": 0.0075
+      },
+      {
+        "t": 19.5,
+        "value": 0.0055
+      },
+      {
+        "t": 26,
+        "value": 0.005
+      }
+    ],
+    "godRayIntensityTrack": [
+      {
+        "t": 0,
+        "value": 0.25
+      },
+      {
+        "t": 6.5,
+        "value": 0.65
+      },
+      {
+        "t": 13,
+        "value": 1.25
+      },
+      {
+        "t": 19.5,
+        "value": 1.05
+      },
+      {
+        "t": 26,
+        "value": 0.7
+      }
+    ],
+    "exposureTrack": [
+      {
+        "t": 0,
+        "value": 1.08
+      },
+      {
+        "t": 6.5,
+        "value": 1.02
+      },
+      {
+        "t": 13,
+        "value": 1.12
+      },
+      {
+        "t": 19.5,
+        "value": 1.15
+      },
+      {
+        "t": 24,
+        "value": 1.1
+      },
+      {
+        "t": 26,
+        "value": 0.88
+      }
+    ]
+  },
+  "shots": [
+    {
+      "id": "shot-01-empty-mountains",
+      "name": "群山薄雾俯冲",
+      "startTime": 0,
+      "endTime": 6.5,
+      "fovStart": 46,
+      "fovEnd": 42,
+      "cameraPosStart": [
+        28,
+        34,
+        72
+      ],
+      "cameraPosMid": [
+        18,
+        26,
+        56
+      ],
+      "cameraPosEnd": [
+        10,
+        18,
+        42
+      ],
+      "lookAtStart": [
+        -8,
+        13,
+        -60
+      ],
+      "lookAtMid": [
+        -5,
+        10,
+        -45
+      ],
+      "lookAtEnd": [
+        -2,
+        7.5,
+        -22
+      ],
+      "easing": "smoothstep",
+      "breathingAmp": 0.12
+    },
+    {
+      "id": "shot-02-deep-forest",
+      "name": "深林幽径",
+      "startTime": 6.5,
+      "endTime": 13,
+      "fovStart": 40,
+      "fovEnd": 36,
+      "cameraPosStart": [
+        7.8,
+        3.6,
+        22
+      ],
+      "cameraPosMid": [
+        4.2,
+        3.2,
+        15.2
+      ],
+      "cameraPosEnd": [
+        1.6,
+        2.8,
+        9.6
+      ],
+      "lookAtStart": [
+        -1.5,
+        3.8,
+        -10
+      ],
+      "lookAtMid": [
+        -0.8,
+        3,
+        -4
+      ],
+      "lookAtEnd": [
+        0,
+        2,
+        0.2
+      ],
+      "easing": "easeInOutSine",
+      "breathingAmp": 0.07
+    },
+    {
+      "id": "shot-03-returning-rays",
+      "name": "一束光的旅程",
+      "startTime": 13,
+      "endTime": 19.5,
+      "fovStart": 40,
+      "fovEnd": 34,
+      "cameraPosStart": [
+        5.2,
+        3,
+        6.8
+      ],
+      "cameraPosMid": [
+        3.8,
+        2.5,
+        5.2
+      ],
+      "cameraPosEnd": [
+        2.4,
+        2.05,
+        3.7
+      ],
+      "lookAtStart": [
+        -0.6,
+        2.6,
+        -0.5
+      ],
+      "lookAtMid": [
+        -0.3,
+        1.9,
+        -0.1
+      ],
+      "lookAtEnd": [
+        -0.05,
+        1.25,
+        0.05
+      ],
+      "easing": "easeInOutCubic",
+      "breathingAmp": 0.035
+    },
+    {
+      "id": "shot-04-moss-macro",
+      "name": "青苔微距与留白",
+      "startTime": 19.5,
+      "endTime": 26,
+      "fovStart": 30,
+      "fovEnd": 27,
+      "cameraPosStart": [
+        2.15,
+        1.85,
+        2.85
+      ],
+      "cameraPosMid": [
+        1.55,
+        1.65,
+        2.35
+      ],
+      "cameraPosEnd": [
+        1.05,
+        1.52,
+        2.05
+      ],
+      "lookAtStart": [
+        -0.08,
+        1.08,
+        0.06
+      ],
+      "lookAtMid": [
+        -0.12,
+        1.06,
+        0.02
+      ],
+      "lookAtEnd": [
+        -0.15,
+        1.08,
+        0
+      ],
+      "easing": "easeOutSine",
+      "breathingAmp": 0.015
+    }
+  ],
+  "overlays": {
+    "openingTitle": {
+      "startTime": 0.5,
+      "fadeIn": 1,
+      "holdEnd": 3.4,
+      "fadeOut": 4.3,
+      "title": "鹿 柴",
+      "author": "唐 · 王维",
+      "seal": "诗境"
+    },
+    "subtitles": [
+      {
+        "line": "空山不见人",
+        "pinyin": "Kōng shān bú jiàn rén",
+        "startTime": 3.8,
+        "endTime": 6.3
+      },
+      {
+        "line": "但闻人语响",
+        "pinyin": "Dàn wén rén yǔ xiǎng",
+        "startTime": 7.4,
+        "endTime": 12.2
+      },
+      {
+        "line": "返景入深林",
+        "pinyin": "Fǎn yǐng rù shēn lín",
+        "startTime": 13.8,
+        "endTime": 18.8
+      },
+      {
+        "line": "复照青苔上",
+        "pinyin": "Fù zhào qīng tái shàng",
+        "startTime": 20,
+        "endTime": 23.6
+      }
+    ],
+    "closingCard": {
+      "startTime": 23.9,
+      "endTime": 26,
+      "line1": "唐 · 王维《辋川集》第五首",
+      "line2": "诗境  ·  POETRY CINEMA"
+    }
+  },
+  "audioCues": [
+    {
+      "track": "mountain_wind",
+      "startTime": 0,
+      "endTime": 26,
+      "peakDb": -16
+    },
+    {
+      "track": "forest_birds",
+      "startTime": 1.5,
+      "endTime": 14,
+      "peakDb": -22
+    },
+    {
+      "track": "guqin_melody",
+      "startTime": 10.5,
+      "endTime": 25.5,
+      "peakDb": -9
+    }
+  ]
+}

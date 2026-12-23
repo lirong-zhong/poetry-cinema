@@ -1,0 +1,3987 @@
+{
+  "protocolVersion": "3.0",
+  "episodeId": "S01E01-wang-wei-lu-zhai",
+  "metadata": {
+    "episodeTitle": "《鹿柴：一束光的旅程》",
+    "poemTitle": "鹿柴",
+    "poet": "唐 · 王维",
+    "versionLabel": "v3 105s 学生启蒙精细版（DEC-006 / DEC-007）",
+    "targetAudience": "学生群体（启蒙 / 小学低中年级短诗）",
+    "narrativeMode": "简单引入 → 清晰朗读 → 诗意画面 → 动人小故事与余韵",
+    "fps": 24,
+    "totalDurationSec": 105.0,
+    "totalFrames": 2520,
+    "shotCount": 24,
+    "voSegmentCount": 20,
+    "silentBreathShotCount": 4,
+    "totalVoChineseChars": 273,
+    "estimatedVoSpeakingSec": 64.1,
+    "estimatedSilenceAndBreathSec": 40.9,
+    "styleId": "STYLE-01-tang-forest-celadon",
+    "styleCode": "STYLE-01",
+    "phoneticStandard": "DEC-006 现行统编/人教社语文教材口径（鹿柴 Lù Zhài / 返景 fǎn jǐng）",
+    "upstreamRefs": [
+      "episodes/wang-wei-lu-zhai/research/full-dossier.md",
+      "style-bible/STYLE-01-tang-forest-celadon.json",
+      "episodes/wang-wei-lu-zhai/art/asset-bible.json"
+    ]
+  },
+  "phoneticGuard": [
+    {
+      "term": "鹿柴",
+      "pinyin": "Lù Zhài",
+      "forbiddenPinyin": [
+        "Lù Chái"
+      ],
+      "meaningForStudents": "「柴」通「寨」，指古代山林里用木头搭的篱笆围栏。",
+      "standard": "DEC-006 现行统编/人教社语文教材口径",
+      "factGrade": "A"
+    },
+    {
+      "term": "返景",
+      "pinyin": "fǎn jǐng",
+      "forbiddenPinyin": [
+        "fǎn yǐng"
+      ],
+      "forbiddenChars": [
+        "返影"
+      ],
+      "meaningForStudents": "「景」就是日光，指傍晚太阳落山前斜斜照回林间的余光。",
+      "standard": "DEC-006 现行统编/人教社语文教材口径",
+      "factGrade": "A"
+    },
+    {
+      "term": "复照",
+      "pinyin": "fù zhào",
+      "forbiddenPinyin": [],
+      "meaningForStudents": "又一次照耀、再照到。",
+      "standard": "DEC-006 现行统编/人教社语文教材口径",
+      "factGrade": "A"
+    },
+    {
+      "term": "青苔",
+      "pinyin": "qīng tái",
+      "forbiddenChars": [
+        "青莓"
+      ],
+      "meaningForStudents": "长在潮湿石头上的绿色苔藓。",
+      "standard": "DEC-006 现行统编/人教社语文教材口径",
+      "factGrade": "A"
+    },
+    {
+      "term": "辋川",
+      "pinyin": "Wǎngchuān",
+      "forbiddenPinyin": [
+        "Gāngchuān"
+      ],
+      "meaningForStudents": "陕西蓝田终南山下的山水谷地，王维晚年隐居写诗作画的地方。",
+      "standard": "DEC-006 现行统编/人教社语文教材口径",
+      "factGrade": "A"
+    }
+  ],
+  "assetCatalog": {
+    "AST-LZ-01": "秦岭北麓松栎混交林",
+    "AST-LZ-02": "辋川谷地竹林",
+    "AST-LZ-03": "荫湿青苔巨石",
+    "AST-LZ-04": "夕阳体积光束与浮尘",
+    "AST-LZ-05": "鹿蹄印泥土与林间山径",
+    "AST-LZ-07": "唐代山林简朴木栅（鹿柴意象）"
+  },
+  "lookdevPlates": {
+    "plate-01": {
+      "filename": "plate-01-forest-godrays.png",
+      "title": "Plate 01｜深林体积光束（返景入深林）",
+      "role": "松栎混交林斜阳丁达尔光束与冷暖对撞"
+    },
+    "plate-02": {
+      "filename": "plate-02-moss-rock-macro.png",
+      "title": "Plate 02｜青苔巨石微距（复照青苔上）",
+      "role": "荫湿花岗岩青苔绒毛受暖金光斑点亮"
+    },
+    "plate-03": {
+      "filename": "plate-03-tang-wooden-fence.png",
+      "title": "Plate 03｜唐代山林木栅（鹿柴意象）",
+      "role": "未经漆饰的自然木栅篱笆与林间土径"
+    },
+    "plate-04": {
+      "filename": "plate-04-wide-valley-mist.png",
+      "title": "Plate 04｜空山薄雾远景（终南蓝田辋川）",
+      "role": "青绿水墨层叠远山与黄昏低角度微光"
+    }
+  },
+  "acts": [
+    {
+      "actId": "ACT-01",
+      "title": "第一幕｜轻巧引入：走进终南山下的「鹿柴」",
+      "startSec": 0.0,
+      "endSec": 18.0,
+      "startFrame": 0,
+      "endFrame": 432,
+      "goal": "用轻松有画面感的开场带学生走进一千多年前的终南山蓝田辋川，直观记住「鹿柴（Lù Zhài）」是山里的木头篱笆围栏。"
+    },
+    {
+      "actId": "ACT-02",
+      "title": "第二幕｜全诗清晰慢读：空山、人语与一束光",
+      "startSec": 18.0,
+      "endSec": 36.0,
+      "startFrame": 432,
+      "endFrame": 864,
+      "goal": "留足呼吸气口，以清晰从容的语速完整朗诵 20 字原诗，字幕同步呈现 Lù Zhài 与 fǎn jǐng 教材正音。"
+    },
+    {
+      "actId": "ACT-03",
+      "title": "第三幕｜跟着一束光看懂诗意：以声衬静与返景入林",
+      "startSec": 36.0,
+      "endSec": 76.0,
+      "startFrame": 864,
+      "endFrame": 1824,
+      "goal": "用孩子一听就懂的感官体验讲透两层诗美：先听远谷人语消散感受「以声衬静」，再追踪夕阳「返景（fǎn jǐng）」穿透深林点亮青苔。"
+    },
+    {
+      "actId": "ACT-04",
+      "title": "第四幕｜王维的小故事与余韵：诗中有画的傍晚",
+      "startSec": 76.0,
+      "endSec": 105.0,
+      "startFrame": 1824,
+      "endFrame": 2520,
+      "goal": "以王维「既是诗人又是大画家」的温暖傍晚小画面收束全片，最后留足 7.5 秒纯净青苔夕阳余韵与片尾落款。"
+    }
+  ],
+  "globalEnvironmentKeyframes": [
+    {
+      "timeSec": 0.0,
+      "frame": 0,
+      "sunElevationDeg": 13.8,
+      "sunAzimuthDeg": 196.0,
+      "uSunDir": [
+        -0.268,
+        0.239,
+        -0.933
+      ],
+      "keyLightKelvin": 3980,
+      "keyLightIntensity": 2.35,
+      "ambientIntensity": 0.44,
+      "uFogDensity": 0.0155,
+      "uGodRayIntensity": 0.5,
+      "uExposure": 1.04,
+      "note": "开篇空山薄雾，高远青绿冷调为主"
+    },
+    {
+      "timeSec": 9.0,
+      "frame": 216,
+      "sunElevationDeg": 13.2,
+      "sunAzimuthDeg": 198.0,
+      "uSunDir": [
+        -0.301,
+        0.228,
+        -0.926
+      ],
+      "keyLightKelvin": 3940,
+      "keyLightIntensity": 2.45,
+      "ambientIntensity": 0.42,
+      "uFogDensity": 0.0135,
+      "uGodRayIntensity": 0.55,
+      "uExposure": 1.05,
+      "note": "缓入山谷木栅，薄雾渐薄、斜阳初露暖边"
+    },
+    {
+      "timeSec": 18.0,
+      "frame": 432,
+      "sunElevationDeg": 12.6,
+      "sunAzimuthDeg": 200.0,
+      "uSunDir": [
+        -0.334,
+        0.218,
+        -0.917
+      ],
+      "keyLightKelvin": 3900,
+      "keyLightIntensity": 2.5,
+      "ambientIntensity": 0.4,
+      "uFogDensity": 0.0125,
+      "uGodRayIntensity": 0.6,
+      "uExposure": 1.06,
+      "note": "进入第二幕全诗慢读，空山沉静通透"
+    },
+    {
+      "timeSec": 28.5,
+      "frame": 684,
+      "sunElevationDeg": 11.4,
+      "sunAzimuthDeg": 202.5,
+      "uSunDir": [
+        -0.375,
+        0.198,
+        -0.906
+      ],
+      "keyLightKelvin": 3820,
+      "keyLightIntensity": 2.85,
+      "ambientIntensity": 0.37,
+      "uFogDensity": 0.011,
+      "uGodRayIntensity": 0.88,
+      "uExposure": 1.09,
+      "note": "「返景入深林」初现体积光束峰值"
+    },
+    {
+      "timeSec": 36.0,
+      "frame": 864,
+      "sunElevationDeg": 10.8,
+      "sunAzimuthDeg": 204.0,
+      "uSunDir": [
+        -0.399,
+        0.187,
+        -0.898
+      ],
+      "keyLightKelvin": 3800,
+      "keyLightIntensity": 2.65,
+      "ambientIntensity": 0.38,
+      "uFogDensity": 0.0115,
+      "uGodRayIntensity": 0.72,
+      "uExposure": 1.08,
+      "note": "朗诵毕，切入第三幕空山回望"
+    },
+    {
+      "timeSec": 44.5,
+      "frame": 1068,
+      "sunElevationDeg": 10.4,
+      "sunAzimuthDeg": 206.0,
+      "uSunDir": [
+        -0.431,
+        0.181,
+        -0.884
+      ],
+      "keyLightKelvin": 3790,
+      "keyLightIntensity": 2.55,
+      "ambientIntensity": 0.39,
+      "uFogDensity": 0.012,
+      "uGodRayIntensity": 0.64,
+      "uExposure": 1.07,
+      "note": "「以声衬静」纯声景留白段，冷青绿雾气流动"
+    },
+    {
+      "timeSec": 52.0,
+      "frame": 1248,
+      "sunElevationDeg": 9.9,
+      "sunAzimuthDeg": 208.5,
+      "uSunDir": [
+        -0.47,
+        0.172,
+        -0.866
+      ],
+      "keyLightKelvin": 3750,
+      "keyLightIntensity": 2.95,
+      "ambientIntensity": 0.35,
+      "uFogDensity": 0.0102,
+      "uGodRayIntensity": 0.92,
+      "uExposure": 1.1,
+      "note": "夕阳「返景」低角切入树冠缝隙"
+    },
+    {
+      "timeSec": 61.5,
+      "frame": 1476,
+      "sunElevationDeg": 9.3,
+      "sunAzimuthDeg": 211.0,
+      "uSunDir": [
+        -0.508,
+        0.162,
+        -0.846
+      ],
+      "keyLightKelvin": 3700,
+      "keyLightIntensity": 3.1,
+      "ambientIntensity": 0.33,
+      "uFogDensity": 0.0095,
+      "uGodRayIntensity": 0.98,
+      "uExposure": 1.12,
+      "note": "体积光束穿林到达地面与鹿蹄印，浮尘最清晰"
+    },
+    {
+      "timeSec": 71.5,
+      "frame": 1716,
+      "sunElevationDeg": 8.8,
+      "sunAzimuthDeg": 213.5,
+      "uSunDir": [
+        -0.545,
+        0.153,
+        -0.824
+      ],
+      "keyLightKelvin": 3660,
+      "keyLightIntensity": 3.0,
+      "ambientIntensity": 0.32,
+      "uFogDensity": 0.0085,
+      "uGodRayIntensity": 0.86,
+      "uExposure": 1.11,
+      "note": "青苔巨石微距暖金点亮高潮与纯画面呼吸"
+    },
+    {
+      "timeSec": 81.0,
+      "frame": 1944,
+      "sunElevationDeg": 8.5,
+      "sunAzimuthDeg": 216.0,
+      "uSunDir": [
+        -0.581,
+        0.148,
+        -0.8
+      ],
+      "keyLightKelvin": 3620,
+      "keyLightIntensity": 2.75,
+      "ambientIntensity": 0.34,
+      "uFogDensity": 0.01,
+      "uGodRayIntensity": 0.78,
+      "uExposure": 1.08,
+      "note": "第四幕王维傍晚林间静坐意象，温润平和"
+    },
+    {
+      "timeSec": 97.5,
+      "frame": 2340,
+      "sunElevationDeg": 8.2,
+      "sunAzimuthDeg": 219.0,
+      "uSunDir": [
+        -0.623,
+        0.143,
+        -0.769
+      ],
+      "keyLightKelvin": 3560,
+      "keyLightIntensity": 2.45,
+      "ambientIntensity": 0.31,
+      "uFogDensity": 0.0118,
+      "uGodRayIntensity": 0.62,
+      "uExposure": 1.03,
+      "note": "青苔最后一缕夕阳余韵，暖金缓缓收束"
+    },
+    {
+      "timeSec": 105.0,
+      "frame": 2520,
+      "sunElevationDeg": 8.05,
+      "sunAzimuthDeg": 221.0,
+      "uSunDir": [
+        -0.65,
+        0.14,
+        -0.747
+      ],
+      "keyLightKelvin": 3520,
+      "keyLightIntensity": 2.15,
+      "ambientIntensity": 0.28,
+      "uFogDensity": 0.0145,
+      "uGodRayIntensity": 0.48,
+      "uExposure": 0.98,
+      "note": "暮色渐沉入深林墨底，片尾落款静谧收官"
+    }
+  ],
+  "shots": [
+    {
+      "shotId": "SHOT-01",
+      "actId": "ACT-01",
+      "title": "终南蓝田空山入画",
+      "startSec": 0.0,
+      "endSec": 4.5,
+      "durationSec": 4.5,
+      "startFrame": 0,
+      "endFrame": 108,
+      "lookdevPlate": "plate-04",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "大远景（高远/平远建立）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "画面左右下角虚化松针剪影作自然画框（z: 3–6m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "层叠青绿松栎山坡与薄雾谷口（z: 18–40m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "终南山脉水墨青绿远脊与微暖西天（z: 90–180m）"
+        },
+        "focalPoint": "画面中央偏下幽谷雾气汇流处",
+        "negativeSpace": {
+          "ratio": 0.48,
+          "zone": "上部 48% 青绿雾天留白，容纳片名《鹿 柴》与朱砂印"
+        }
+      },
+      "camera": {
+        "moveType": "缓慢前推（Slow Dolly-In）",
+        "easing": "easeInOutSine",
+        "fovDeg": 45.0,
+        "focusDistanceM": 38.0,
+        "focusRack": null,
+        "apertureFStop": 6.3,
+        "breathingAmplitudeM": 0.012,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 0.0,
+            "pos": [
+              0.0,
+              14.0,
+              36.0
+            ],
+            "lookAt": [
+              0.0,
+              8.0,
+              -20.0
+            ]
+          },
+          {
+            "tSec": 2.25,
+            "pos": [
+              0.0,
+              13.4,
+              33.4
+            ],
+            "lookAt": [
+              0.0,
+              7.6,
+              -22.0
+            ]
+          },
+          {
+            "tSec": 4.5,
+            "pos": [
+              0.0,
+              12.8,
+              30.8
+            ],
+            "lookAt": [
+              0.0,
+              7.2,
+              -24.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.268,
+          0.239,
+          -0.933
+        ],
+        "sunElevationDeg": 13.8,
+        "keyLightKelvin": 3980,
+        "uGodRayIntensity": 0.5,
+        "uFogDensity": 0.0155,
+        "atmosphereNote": "冷青绿谷雾为主（80%），西斜微金轻染远山脊线（20%），浮雾缓漂"
+      },
+      "subBeats": [
+        {
+          "beatId": "01-A",
+          "startSec": 0.0,
+          "endSec": 2.25,
+          "startFrame": 0,
+          "endFrame": 54,
+          "action": "暗场缓启，青绿重峦浮现，片名《鹿 柴》与「诗境」朱印淡入"
+        },
+        {
+          "beatId": "01-B",
+          "startSec": 2.25,
+          "endSec": 4.5,
+          "startFrame": 54,
+          "endFrame": 108,
+          "action": "镜头平缓越过松梢向谷口推进，旁白轻柔切入"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-01",
+        "voText": "一千多年前，陕西终南山下的蓝田辋川，",
+        "voInSec": 1.0,
+        "voOutSec": 4.2,
+        "breathPauseAfterSec": 0.3,
+        "ambience": "山谷高空微风与极远松涛（fadeIn 0.0–1.2s, -26dB）",
+        "sfx": "无",
+        "music": "古琴低音散音一声轻启（fadeIn 0.4–1.4s, -22dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 0.5,
+          "outSec": 3.8,
+          "text": "鹿 柴  Lù Zhài",
+          "style": "openingTitle",
+          "layout": "centerUpperSafe"
+        },
+        {
+          "inSec": 1.0,
+          "outSec": 4.3,
+          "text": "一千多年前，陕西终南山下的蓝田辋川（Wǎngchuān），",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.2,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-02",
+      "actId": "ACT-01",
+      "title": "缓降王维的安静小山谷",
+      "startSec": 4.5,
+      "endSec": 9.0,
+      "durationSec": 4.5,
+      "startFrame": 108,
+      "endFrame": 216,
+      "lookdevPlate": "plate-04",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "远景（缓降入林）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "右侧高大油松枝干探入（z: 4–7m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "隐秘幽深的辋川松竹小谷（z: 14–32m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "青绿雾霭笼罩的山坳屏障（z: 60–120m）"
+        },
+        "focalPoint": "中景山谷林隙间透出的温润余光带",
+        "negativeSpace": {
+          "ratio": 0.4,
+          "zone": "左上 40% 薄雾远坡留白"
+        }
+      },
+      "camera": {
+        "moveType": "缓降（Slow Pedestal）",
+        "easing": "smoothstep",
+        "fovDeg": 42.0,
+        "focusDistanceM": 24.0,
+        "focusRack": null,
+        "apertureFStop": 5.6,
+        "breathingAmplitudeM": 0.014,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 4.5,
+            "pos": [
+              0.0,
+              11.5,
+              27.0
+            ],
+            "lookAt": [
+              0.0,
+              5.5,
+              -10.0
+            ]
+          },
+          {
+            "tSec": 6.75,
+            "pos": [
+              0.4,
+              9.6,
+              25.0
+            ],
+            "lookAt": [
+              0.2,
+              4.6,
+              -12.0
+            ]
+          },
+          {
+            "tSec": 9.0,
+            "pos": [
+              0.8,
+              7.8,
+              23.0
+            ],
+            "lookAt": [
+              0.4,
+              3.8,
+              -14.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.285,
+          0.233,
+          -0.929
+        ],
+        "sunElevationDeg": 13.5,
+        "keyLightKelvin": 3960,
+        "uGodRayIntensity": 0.53,
+        "uFogDensity": 0.0145,
+        "atmosphereNote": "谷底湿气轻浮，树冠边缘泛起柔和暖琥珀轮廓光"
+      },
+      "subBeats": [
+        {
+          "beatId": "02-A",
+          "startSec": 4.5,
+          "endSec": 6.75,
+          "startFrame": 108,
+          "endFrame": 162,
+          "action": "机位沿山谷缓降，松栎林海在左右缓缓展开"
+        },
+        {
+          "beatId": "02-B",
+          "startSec": 6.75,
+          "endSec": 9.0,
+          "startFrame": 162,
+          "endFrame": 216,
+          "action": "露出林下隐约土径与竹林微影，引导视线进入鹿柴"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-02",
+        "voText": "诗人王维在深山里，有一座安静的小山谷。",
+        "voInSec": 5.0,
+        "voOutSec": 8.5,
+        "breathPauseAfterSec": 0.5,
+        "ambience": "山风穿林声渐近（steady, -24dB）",
+        "sfx": "极远一声清脆山雀轻鸣（6.4s, -28dB）",
+        "music": "古琴柔和泛音衔接（-24dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 5.0,
+          "outSec": 8.6,
+          "text": "诗人王维在深山里，有一座安静的小山谷。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.5,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-03",
+      "actId": "ACT-01",
+      "title": "唐代简朴木栅：认识「鹿柴」",
+      "startSec": 9.0,
+      "endSec": 13.5,
+      "durationSec": 4.5,
+      "startFrame": 216,
+      "endFrame": 324,
+      "lookdevPlate": "plate-03",
+      "factGrade": "B",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "中景（平漂侧移）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-05"
+          ],
+          "placement": "左下湿润落松针与林间泥土边沿（z: 2.5–4m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-07",
+            "AST-LZ-01"
+          ],
+          "placement": "无漆无钉、藤蔓绑扎的唐代原木篱笆两段（z: 8.5–12m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "冷青绿深林雾景与细竹掩映（z: 22–45m）"
+        },
+        "focalPoint": "中景右侧原木桩与底端附生青苔的自然接缝",
+        "negativeSpace": {
+          "ratio": 0.38,
+          "zone": "左侧 38% 林间幽暗雾区留白"
+        }
+      },
+      "camera": {
+        "moveType": "微幅平漂/侧移（Meditative Drift）",
+        "easing": "easeInOutSine",
+        "fovDeg": 38.0,
+        "focusDistanceM": 9.5,
+        "focusRack": {
+          "fromM": 11.0,
+          "toM": 8.8,
+          "startSec": 10.2,
+          "endSec": 12.6
+        },
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.015,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 9.0,
+            "pos": [
+              -1.8,
+              1.55,
+              11.0
+            ],
+            "lookAt": [
+              0.4,
+              1.2,
+              1.5
+            ]
+          },
+          {
+            "tSec": 11.25,
+            "pos": [
+              -0.9,
+              1.55,
+              10.4
+            ],
+            "lookAt": [
+              0.6,
+              1.2,
+              1.2
+            ]
+          },
+          {
+            "tSec": 13.5,
+            "pos": [
+              0.0,
+              1.55,
+              9.8
+            ],
+            "lookAt": [
+              0.8,
+              1.15,
+              0.8
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.301,
+          0.228,
+          -0.926
+        ],
+        "sunElevationDeg": 13.2,
+        "keyLightKelvin": 3940,
+        "uGodRayIntensity": 0.55,
+        "uFogDensity": 0.0135,
+        "atmosphereNote": "木栅处于冷调林影与微弱侧逆暖边光交界，绝不抢占主苔石未来重心"
+      },
+      "subBeats": [
+        {
+          "beatId": "03-A",
+          "startSec": 9.0,
+          "endSec": 11.25,
+          "startFrame": 216,
+          "endFrame": 270,
+          "action": "横移显露风化灰褐原木篱笆，画面右侧出现轻巧「鹿柴 Lù Zhài」注音"
+        },
+        {
+          "beatId": "03-B",
+          "startSec": 11.25,
+          "endSec": 13.5,
+          "startFrame": 270,
+          "endFrame": 324,
+          "action": "焦平面微拉至木桩藤蔓与桩脚青苔，直观呈现「篱笆围栏」意象"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-03",
+        "voText": "它叫鹿柴。柴就是古代山里用木头搭的篱笆围栏。",
+        "voInSec": 9.4,
+        "voOutSec": 13.1,
+        "breathPauseAfterSec": 0.4,
+        "ambience": "林间微风拂叶（-25dB）",
+        "sfx": "无",
+        "music": "古琴清越按音两拍（-23dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 9.4,
+          "outSec": 13.2,
+          "text": "它叫鹿柴（Lù Zhài）。「柴」就是古代山里用木头搭的篱笆围栏。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.7,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-04",
+      "actId": "ACT-01",
+      "title": "循光入径，准备听诗",
+      "startSec": 13.5,
+      "endSec": 18.0,
+      "durationSec": 4.5,
+      "startFrame": 324,
+      "endFrame": 432,
+      "lookdevPlate": "plate-03",
+      "factGrade": "C",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "中景（缓慢前推）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-05"
+          ],
+          "placement": "落叶覆盖的自然泥土山径向深处蜿蜒（z: 2–6m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-04"
+          ],
+          "placement": "松栎树干列阵，林深处一缕斜阳微光初现（z: 10–24m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "薄雾弥漫的幽深山林廊道（z: 30–60m）"
+        },
+        "focalPoint": "山径尽头穿透林隙的第一缕浅金斜光",
+        "negativeSpace": {
+          "ratio": 0.38,
+          "zone": "中上部 38% 树冠薄雾纵深留白"
+        }
+      },
+      "camera": {
+        "moveType": "缓慢前推（Slow Dolly-In）",
+        "easing": "easeInOutCubic",
+        "fovDeg": 38.0,
+        "focusDistanceM": 12.0,
+        "focusRack": null,
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.013,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 13.5,
+            "pos": [
+              0.0,
+              1.45,
+              9.5
+            ],
+            "lookAt": [
+              0.0,
+              1.5,
+              -8.0
+            ]
+          },
+          {
+            "tSec": 15.75,
+            "pos": [
+              0.0,
+              1.45,
+              7.6
+            ],
+            "lookAt": [
+              0.0,
+              1.5,
+              -10.0
+            ]
+          },
+          {
+            "tSec": 18.0,
+            "pos": [
+              0.0,
+              1.45,
+              5.7
+            ],
+            "lookAt": [
+              0.0,
+              1.5,
+              -12.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.318,
+          0.223,
+          -0.921
+        ],
+        "sunElevationDeg": 12.9,
+        "keyLightKelvin": 3920,
+        "uGodRayIntensity": 0.58,
+        "uFogDensity": 0.013,
+        "atmosphereNote": "林底薄雾柔和流动，远端斜阳浮尘初现，情绪沉淀进入全诗朗读"
+      },
+      "subBeats": [
+        {
+          "beatId": "04-A",
+          "startSec": 13.5,
+          "endSec": 15.75,
+          "startFrame": 324,
+          "endFrame": 378,
+          "action": "沿林间山径平稳前推，告别木栅步入幽深密林"
+        },
+        {
+          "beatId": "04-B",
+          "startSec": 15.75,
+          "endSec": 18.0,
+          "startFrame": 378,
+          "endFrame": 432,
+          "action": "旁白收尾留 0.8s 安静气口，古琴淡出为原诗慢读腾出声场"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-04",
+        "voText": "今天，一起跟着一束光，听听这首小诗。",
+        "voInSec": 14.0,
+        "voOutSec": 17.2,
+        "breathPauseAfterSec": 0.8,
+        "ambience": "深林静谧底噪（-26dB）",
+        "sfx": "无",
+        "music": "古琴余音渐弱（fadeOut 16.5–17.8s）"
+      },
+      "subtitles": [
+        {
+          "inSec": 14.0,
+          "outSec": 17.3,
+          "text": "今天，一起跟着一束光，听听这首小诗。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.2,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-05",
+      "actId": "ACT-02",
+      "title": "原诗起韵：鹿柴·唐·王维",
+      "startSec": 18.0,
+      "endSec": 21.5,
+      "durationSec": 3.5,
+      "startFrame": 432,
+      "endFrame": 516,
+      "lookdevPlate": "plate-04",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "远景（禅定静镜）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "左侧低垂松枝暗影作画框（z: 3–5m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "青绿雾霭中的静谧松林山谷（z: 18–35m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "层叠远山与极浅琥珀天际（z: 80–150m）"
+        },
+        "focalPoint": "画面中央偏右山谷静雾带",
+        "negativeSpace": {
+          "ratio": 0.46,
+          "zone": "上部与右侧 46% 青绿空山留白，衬托诗题"
+        }
+      },
+      "camera": {
+        "moveType": "禅定静镜（Static Contemplation）",
+        "easing": "easeInOutSine",
+        "fovDeg": 42.0,
+        "focusDistanceM": 26.0,
+        "focusRack": null,
+        "apertureFStop": 5.6,
+        "breathingAmplitudeM": 0.01,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 18.0,
+            "pos": [
+              0.0,
+              6.2,
+              22.0
+            ],
+            "lookAt": [
+              0.0,
+              4.2,
+              -16.0
+            ]
+          },
+          {
+            "tSec": 19.75,
+            "pos": [
+              0.15,
+              6.15,
+              21.8
+            ],
+            "lookAt": [
+              0.0,
+              4.18,
+              -16.2
+            ]
+          },
+          {
+            "tSec": 21.5,
+            "pos": [
+              0.3,
+              6.1,
+              21.6
+            ],
+            "lookAt": [
+              0.0,
+              4.15,
+              -16.4
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.334,
+          0.218,
+          -0.917
+        ],
+        "sunElevationDeg": 12.6,
+        "keyLightKelvin": 3900,
+        "uGodRayIntensity": 0.6,
+        "uFogDensity": 0.0125,
+        "atmosphereNote": "空山通透沉静，低雾如轻纱缓缓向右漂移"
+      },
+      "subBeats": [
+        {
+          "beatId": "05-A",
+          "startSec": 18.0,
+          "endSec": 19.75,
+          "startFrame": 432,
+          "endFrame": 474,
+          "action": "0.5s 静默定神后朗诵「鹿柴」，字幕居中清晰标注 Lù Zhài"
+        },
+        {
+          "beatId": "05-B",
+          "startSec": 19.75,
+          "endSec": 21.5,
+          "startFrame": 474,
+          "endFrame": 516,
+          "action": "朗诵「唐，王维」，留 0.7s 呼吸气口衔接正文"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-05",
+        "voText": "鹿柴。唐，王维。",
+        "voInSec": 18.5,
+        "voOutSec": 20.8,
+        "breathPauseAfterSec": 0.7,
+        "ambience": "空山微风底噪（-28dB）",
+        "sfx": "无",
+        "music": "古琴单音轻拨定调（18.2s, -24dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 18.4,
+          "outSec": 21.3,
+          "text": "鹿柴（Lù Zhài）  唐 · 王维",
+          "style": "poemTitle",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 2.3,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 3.5
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-06",
+      "actId": "ACT-02",
+      "title": "朗诵第一句：空山不见人",
+      "startSec": 21.5,
+      "endSec": 25.0,
+      "durationSec": 3.5,
+      "startFrame": 516,
+      "endFrame": 600,
+      "lookdevPlate": "plate-04",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "中远景（缓慢前推）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "左右古松深褐树干构成深远幽门（z: 4–7m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-05"
+          ],
+          "placement": "空无一人的弯曲落叶林径（z: 10–24m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "冷调石青雾影深林（z: 30–60m）"
+        },
+        "focalPoint": "幽径尽头无人迹的冷青绿雾区",
+        "negativeSpace": {
+          "ratio": 0.42,
+          "zone": "中上部 42% 树冠林雾留白"
+        }
+      },
+      "camera": {
+        "moveType": "缓慢前推（Slow Dolly-In）",
+        "easing": "smoothstep",
+        "fovDeg": 39.0,
+        "focusDistanceM": 15.0,
+        "focusRack": null,
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.012,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 21.5,
+            "pos": [
+              0.0,
+              1.8,
+              13.0
+            ],
+            "lookAt": [
+              0.0,
+              1.9,
+              -10.0
+            ]
+          },
+          {
+            "tSec": 23.25,
+            "pos": [
+              0.0,
+              1.8,
+              11.7
+            ],
+            "lookAt": [
+              0.0,
+              1.9,
+              -11.5
+            ]
+          },
+          {
+            "tSec": 25.0,
+            "pos": [
+              0.0,
+              1.8,
+              10.4
+            ],
+            "lookAt": [
+              0.0,
+              1.9,
+              -13.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.348,
+          0.211,
+          -0.913
+        ],
+        "sunElevationDeg": 12.2,
+        "keyLightKelvin": 3880,
+        "uGodRayIntensity": 0.64,
+        "uFogDensity": 0.0122,
+        "atmosphereNote": "冷青绿与湿岩灰青主导，强化空旷无人的幽静氛围"
+      },
+      "subBeats": [
+        {
+          "beatId": "06-A",
+          "startSec": 21.5,
+          "endSec": 23.25,
+          "startFrame": 516,
+          "endFrame": 558,
+          "action": "稳速推进幽暗松林，清晰慢读「空山不见人」"
+        },
+        {
+          "beatId": "06-B",
+          "startSec": 23.25,
+          "endSec": 25.0,
+          "startFrame": 558,
+          "endFrame": 600,
+          "action": "留 0.8s 呼吸余韵，一片干松针轻旋飘落"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-06",
+        "voText": "空山不见人，",
+        "voInSec": 22.0,
+        "voOutSec": 24.2,
+        "breathPauseAfterSec": 0.8,
+        "ambience": "空山静谧林息（-29dB）",
+        "sfx": "无",
+        "music": "留白无乐器，突出人声清澈"
+      },
+      "subtitles": [
+        {
+          "inSec": 21.9,
+          "outSec": 24.8,
+          "text": "空山不见人，",
+          "style": "poemLine",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 2.2,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 3.5
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-07",
+      "actId": "ACT-02",
+      "title": "朗诵第二句：但闻人语响",
+      "startSec": 25.0,
+      "endSec": 28.5,
+      "durationSec": 3.5,
+      "startFrame": 600,
+      "endFrame": 684,
+      "lookdevPlate": "plate-01",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "中景（微幅平漂）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-02"
+          ],
+          "placement": "右侧几竿细竹枝叶轻拂镜头边缘（z: 2.5–4.5m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "松竹交错的幽深山谷侧壁（z: 10–25m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "远谷雾气流动处（z: 40–70m）"
+        },
+        "focalPoint": "竹梢空隙望向远谷雾霭的听觉指向区",
+        "negativeSpace": {
+          "ratio": 0.4,
+          "zone": "左中 40% 青绿深谷雾区留白"
+        }
+      },
+      "camera": {
+        "moveType": "微幅平漂/侧移（Meditative Drift）",
+        "easing": "easeInOutSine",
+        "fovDeg": 36.0,
+        "focusDistanceM": 14.0,
+        "focusRack": {
+          "fromM": 4.2,
+          "toM": 16.0,
+          "startSec": 25.6,
+          "endSec": 27.6
+        },
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.013,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 25.0,
+            "pos": [
+              0.8,
+              1.9,
+              10.0
+            ],
+            "lookAt": [
+              -1.2,
+              2.1,
+              -8.0
+            ]
+          },
+          {
+            "tSec": 26.75,
+            "pos": [
+              0.2,
+              1.9,
+              9.7
+            ],
+            "lookAt": [
+              -1.5,
+              2.1,
+              -9.0
+            ]
+          },
+          {
+            "tSec": 28.5,
+            "pos": [
+              -0.4,
+              1.9,
+              9.4
+            ],
+            "lookAt": [
+              -1.8,
+              2.1,
+              -10.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.362,
+          0.204,
+          -0.909
+        ],
+        "sunElevationDeg": 11.8,
+        "keyLightKelvin": 3850,
+        "uGodRayIntensity": 0.72,
+        "uFogDensity": 0.0116,
+        "atmosphereNote": "竹叶边缘微泛侧逆浅金，视觉焦点由近竹转向远谷暗示声音来源"
+      },
+      "subBeats": [
+        {
+          "beatId": "07-A",
+          "startSec": 25.0,
+          "endSec": 26.75,
+          "startFrame": 600,
+          "endFrame": 642,
+          "action": "朗诵「但闻人语响」，焦点由前景竹叶轻移向远谷"
+        },
+        {
+          "beatId": "07-B",
+          "startSec": 26.75,
+          "endSec": 28.5,
+          "startFrame": 642,
+          "endFrame": 684,
+          "action": "极轻远谷模糊人声回声一闪而过（-25dB），留 0.7s 气口"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-07",
+        "voText": "但闻人语响。",
+        "voInSec": 25.5,
+        "voOutSec": 27.8,
+        "breathPauseAfterSec": 0.7,
+        "ambience": "轻柔竹叶沙沙声（-28dB）",
+        "sfx": "极远山谷模糊人声回声微掠（26.8–28.1s, -25dB, RT60 2.0s）",
+        "music": "无"
+      },
+      "subtitles": [
+        {
+          "inSec": 25.4,
+          "outSec": 28.3,
+          "text": "但闻人语响。",
+          "style": "poemLine",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 2.3,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 3.5
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-08",
+      "actId": "ACT-02",
+      "title": "朗诵第三句：返景入深林",
+      "startSec": 28.5,
+      "endSec": 32.0,
+      "durationSec": 3.5,
+      "startFrame": 684,
+      "endFrame": 768,
+      "lookdevPlate": "plate-01",
+      "factGrade": "A",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "中景（追踪光束斜切）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "左上角暗部松枝剪影衬托光束亮部（z: 3–5m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-04",
+            "AST-LZ-01"
+          ],
+          "placement": "3820K 夕阳体积光束以 11.4° 低角斜穿松栎树冠（z: 8–22m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "冷蓝靛阴影深林形成强烈冷暖对撞（z: 28–55m）"
+        },
+        "focalPoint": "画面中轴斜向落下的流金体积光柱与漂浮尘粒",
+        "negativeSpace": {
+          "ratio": 0.37,
+          "zone": "右侧 37% 幽暗冷林留白突出光束走向"
+        }
+      },
+      "camera": {
+        "moveType": "缓慢前推（Slow Dolly-In）",
+        "easing": "easeOutSine",
+        "fovDeg": 34.0,
+        "focusDistanceM": 11.0,
+        "focusRack": null,
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.014,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 28.5,
+            "pos": [
+              -1.2,
+              2.2,
+              9.2
+            ],
+            "lookAt": [
+              0.8,
+              1.8,
+              -6.0
+            ]
+          },
+          {
+            "tSec": 30.25,
+            "pos": [
+              -0.9,
+              2.0,
+              8.2
+            ],
+            "lookAt": [
+              0.9,
+              1.5,
+              -7.0
+            ]
+          },
+          {
+            "tSec": 32.0,
+            "pos": [
+              -0.6,
+              1.8,
+              7.2
+            ],
+            "lookAt": [
+              1.0,
+              1.2,
+              -8.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.375,
+          0.198,
+          -0.906
+        ],
+        "sunElevationDeg": 11.4,
+        "keyLightKelvin": 3820,
+        "uGodRayIntensity": 0.88,
+        "uFogDensity": 0.011,
+        "atmosphereNote": "冷暖对撞初现高潮，Mie 散射柔和衰减无硬边，金色微尘缓浮"
+      },
+      "subBeats": [
+        {
+          "beatId": "08-A",
+          "startSec": 28.5,
+          "endSec": 30.25,
+          "startFrame": 684,
+          "endFrame": 726,
+          "action": "一束暖金夕阳穿破树冠斜切深林，慢读「返景（fǎn jǐng）入深林」"
+        },
+        {
+          "beatId": "08-B",
+          "startSec": 30.25,
+          "endSec": 32.0,
+          "startFrame": 726,
+          "endFrame": 768,
+          "action": "镜头随光束方向微微下沉，导向林底青苔巨石"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-08",
+        "voText": "返景入深林，",
+        "voInSec": 29.0,
+        "voOutSec": 31.3,
+        "breathPauseAfterSec": 0.7,
+        "ambience": "深林静谧空气感（-28dB）",
+        "sfx": "无",
+        "music": "古琴温暖泛音随光束轻起（28.8s, -22dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 28.9,
+          "outSec": 31.8,
+          "text": "返景（fǎn jǐng）入深林，",
+          "style": "poemLine",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 2.3,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 3.5
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-09",
+      "actId": "ACT-02",
+      "title": "朗诵第四句：复照青苔上",
+      "startSec": 32.0,
+      "endSec": 36.0,
+      "durationSec": 4.0,
+      "startFrame": 768,
+      "endFrame": 864,
+      "lookdevPlate": "plate-02",
+      "factGrade": "A",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "近景微距（禅定缓推）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-03"
+          ],
+          "placement": "湿润花岗岩前沿微虚青苔绒毛与露珠（z: 0.9–1.3m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-03",
+            "AST-LZ-04"
+          ],
+          "placement": "暖金光斑正中点亮整片橄榄翠绿青苔主面（z: 1.4–2.2m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "f/2.2 柔和圆形散景中的冷青绿林影（z: 8–20m）"
+        },
+        "focalPoint": "画面黄金分割左下侧被夕阳点亮的湿润青苔绒面",
+        "negativeSpace": {
+          "ratio": 0.39,
+          "zone": "右上方 39% 虚化冷绿散景留白"
+        }
+      },
+      "camera": {
+        "moveType": "缓慢前推（Slow Dolly-In）",
+        "easing": "easeInOutSine",
+        "fovDeg": 28.0,
+        "focusDistanceM": 1.65,
+        "focusRack": {
+          "fromM": 2.1,
+          "toM": 1.55,
+          "startSec": 32.4,
+          "endSec": 34.8
+        },
+        "apertureFStop": 2.2,
+        "breathingAmplitudeM": 0.008,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 32.0,
+            "pos": [
+              0.4,
+              0.72,
+              2.35
+            ],
+            "lookAt": [
+              0.0,
+              0.42,
+              0.5
+            ]
+          },
+          {
+            "tSec": 34.0,
+            "pos": [
+              0.32,
+              0.68,
+              2.12
+            ],
+            "lookAt": [
+              0.0,
+              0.4,
+              0.45
+            ]
+          },
+          {
+            "tSec": 36.0,
+            "pos": [
+              0.24,
+              0.64,
+              1.9
+            ],
+            "lookAt": [
+              0.0,
+              0.38,
+              0.4
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.399,
+          0.187,
+          -0.898
+        ],
+        "sunElevationDeg": 10.8,
+        "keyLightKelvin": 3800,
+        "uGodRayIntensity": 0.76,
+        "uFogDensity": 0.0112,
+        "atmosphereNote": "青苔次表面散射呈现温润橄榄翠绿（#788F3C），湿石微光与暗岩反差自然"
+      },
+      "subBeats": [
+        {
+          "beatId": "09-A",
+          "startSec": 32.0,
+          "endSec": 34.2,
+          "startFrame": 768,
+          "endFrame": 821,
+          "action": "慢读「复照青苔上」，焦平面轻落于受光青苔绒毛"
+        },
+        {
+          "beatId": "09-B",
+          "startSec": 34.2,
+          "endSec": 36.0,
+          "startFrame": 821,
+          "endFrame": 864,
+          "action": "留足 1.2s 诗韵余白，静看暖金光斑在湿苔上轻呼吸"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-09",
+        "voText": "复照青苔上。",
+        "voInSec": 32.4,
+        "voOutSec": 34.8,
+        "breathPauseAfterSec": 1.2,
+        "ambience": "极静林底湿润气息（-29dB）",
+        "sfx": "无",
+        "music": "古琴悠长尾音自然收束（fadeOut 34.6–35.9s）"
+      },
+      "subtitles": [
+        {
+          "inSec": 32.3,
+          "outSec": 35.6,
+          "text": "复照青苔上。",
+          "style": "poemLine",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 2.4,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.0
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-10",
+      "actId": "ACT-03",
+      "title": "回望空谷：一眼望去看不见人",
+      "startSec": 36.0,
+      "endSec": 40.5,
+      "durationSec": 4.5,
+      "startFrame": 864,
+      "endFrame": 972,
+      "lookdevPlate": "plate-04",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "远景（微幅横漂）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "右下松枝暗影衬托深谷尺度（z: 4–6m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "广袤无人的松栎林海与青绿雾层（z: 20–45m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "静谧重峦与微暗暮空（z: 85–160m）"
+        },
+        "focalPoint": "中景左偏开阔空山雾带，无任何人物剪影",
+        "negativeSpace": {
+          "ratio": 0.45,
+          "zone": "上部 45% 淡青绿远山雾天留白"
+        }
+      },
+      "camera": {
+        "moveType": "微幅平漂/侧移（Meditative Drift）",
+        "easing": "easeInOutSine",
+        "fovDeg": 43.0,
+        "focusDistanceM": 30.0,
+        "focusRack": null,
+        "apertureFStop": 6.3,
+        "breathingAmplitudeM": 0.012,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 36.0,
+            "pos": [
+              -1.5,
+              8.2,
+              26.0
+            ],
+            "lookAt": [
+              0.0,
+              5.0,
+              -18.0
+            ]
+          },
+          {
+            "tSec": 38.25,
+            "pos": [
+              -0.3,
+              8.1,
+              25.5
+            ],
+            "lookAt": [
+              0.4,
+              4.9,
+              -18.5
+            ]
+          },
+          {
+            "tSec": 40.5,
+            "pos": [
+              0.9,
+              8.0,
+              25.0
+            ],
+            "lookAt": [
+              0.8,
+              4.8,
+              -19.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.41,
+          0.185,
+          -0.893
+        ],
+        "sunElevationDeg": 10.7,
+        "keyLightKelvin": 3800,
+        "uGodRayIntensity": 0.7,
+        "uFogDensity": 0.0116,
+        "atmosphereNote": "冷青绿与石青阴影占比约 75%，直观呈现「空山」之静"
+      },
+      "subBeats": [
+        {
+          "beatId": "10-A",
+          "startSec": 36.0,
+          "endSec": 38.25,
+          "startFrame": 864,
+          "endFrame": 918,
+          "action": "横移扫过无人的幽谷林海，旁白引出前两句画面"
+        },
+        {
+          "beatId": "10-B",
+          "startSec": 38.25,
+          "endSec": 40.5,
+          "startFrame": 918,
+          "endFrame": 972,
+          "action": "云雾轻漫谷底，为下一镜远谷人声铺垫听觉好奇"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-10",
+        "voText": "空荡荡的山谷里，一眼望去看不见人影，",
+        "voInSec": 36.6,
+        "voOutSec": 40.1,
+        "breathPauseAfterSec": 0.4,
+        "ambience": "开阔山谷轻风（fadeIn 36.0–37.0s, -25dB）",
+        "sfx": "无",
+        "music": "古琴轻柔低音铺底（-25dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 36.6,
+          "outSec": 40.2,
+          "text": "空荡荡的山谷里，一眼望去看不见人影，",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.5,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-11",
+      "actId": "ACT-03",
+      "title": "林梢微动：远处飘来轻轻人语",
+      "startSec": 40.5,
+      "endSec": 45.0,
+      "durationSec": 4.5,
+      "startFrame": 972,
+      "endFrame": 1080,
+      "lookdevPlate": "plate-01",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "中景（缓移入竹林）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-02"
+          ],
+          "placement": "前景左侧细长竹叶随风极轻摇曳（z: 2.2–4m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "松竹掩映的山谷拐角，遮挡视线（z: 10–24m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "雾气朦胧的深谷对岸（z: 35–65m）"
+        },
+        "focalPoint": "竹叶间隙望向对岸幽谷的神秘留白处",
+        "negativeSpace": {
+          "ratio": 0.39,
+          "zone": "右上方 39% 雾霭林隙留白"
+        }
+      },
+      "camera": {
+        "moveType": "缓慢前推（Slow Dolly-In）",
+        "easing": "smoothstep",
+        "fovDeg": 37.0,
+        "focusDistanceM": 13.0,
+        "focusRack": {
+          "fromM": 3.8,
+          "toM": 15.0,
+          "startSec": 41.4,
+          "endSec": 44.0
+        },
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.013,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 40.5,
+            "pos": [
+              1.0,
+              1.7,
+              11.2
+            ],
+            "lookAt": [
+              -0.8,
+              1.9,
+              -8.0
+            ]
+          },
+          {
+            "tSec": 42.75,
+            "pos": [
+              0.6,
+              1.7,
+              9.8
+            ],
+            "lookAt": [
+              -1.0,
+              1.95,
+              -9.5
+            ]
+          },
+          {
+            "tSec": 45.0,
+            "pos": [
+              0.2,
+              1.7,
+              8.4
+            ],
+            "lookAt": [
+              -1.2,
+              2.0,
+              -11.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.425,
+          0.182,
+          -0.887
+        ],
+        "sunElevationDeg": 10.5,
+        "keyLightKelvin": 3795,
+        "uGodRayIntensity": 0.66,
+        "uFogDensity": 0.0119,
+        "atmosphereNote": "林荫幽凉，竹叶边缘微泛斜阳冷暖过渡"
+      },
+      "subBeats": [
+        {
+          "beatId": "11-A",
+          "startSec": 40.5,
+          "endSec": 42.75,
+          "startFrame": 972,
+          "endFrame": 1026,
+          "action": "穿过竹梢缓推，旁白提醒孩子竖起耳朵听远谷"
+        },
+        {
+          "beatId": "11-B",
+          "startSec": 42.75,
+          "endSec": 45.0,
+          "startFrame": 1026,
+          "endFrame": 1080,
+          "action": "焦平面推向对岸雾林，音乐渐退为下一镜纯声景腾出空间"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-11",
+        "voText": "远处却飘来几声轻轻的说话声。",
+        "voInSec": 41.0,
+        "voOutSec": 44.3,
+        "breathPauseAfterSec": 0.7,
+        "ambience": "林间微风与竹叶轻响（-26dB）",
+        "sfx": "无",
+        "music": "古琴淡出（fadeOut 43.2–44.8s）"
+      },
+      "subtitles": [
+        {
+          "inSec": 41.0,
+          "outSec": 44.4,
+          "text": "远处却飘来几声轻轻的说话声。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.3,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-12",
+      "actId": "ACT-03",
+      "title": "纯声景留白：远谷人语消散于空山",
+      "startSec": 45.0,
+      "endSec": 49.5,
+      "durationSec": 4.5,
+      "startFrame": 1080,
+      "endFrame": 1188,
+      "lookdevPlate": "plate-01",
+      "factGrade": "C",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "中远景（禅定静镜）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-02"
+          ],
+          "placement": "边缘几片静止竹叶构成宁静画框（z: 2.8–4m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "空阔幽深松竹谷道（z: 12–28m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "冷青绿谷雾缓缓流过山坳（z: 45–80m）"
+        },
+        "focalPoint": "中景雾气缓缓流动的空阔林隙",
+        "negativeSpace": {
+          "ratio": 0.44,
+          "zone": "中央偏左 44% 雾气空镜留白，让听觉主导"
+        }
+      },
+      "camera": {
+        "moveType": "禅定静镜（Static Contemplation）",
+        "easing": "easeInOutSine",
+        "fovDeg": 36.0,
+        "focusDistanceM": 16.0,
+        "focusRack": null,
+        "apertureFStop": 4.5,
+        "breathingAmplitudeM": 0.009,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 45.0,
+            "pos": [
+              0.2,
+              1.7,
+              8.4
+            ],
+            "lookAt": [
+              -1.2,
+              2.0,
+              -11.0
+            ]
+          },
+          {
+            "tSec": 47.25,
+            "pos": [
+              0.1,
+              1.7,
+              8.2
+            ],
+            "lookAt": [
+              -1.25,
+              2.0,
+              -11.2
+            ]
+          },
+          {
+            "tSec": 49.5,
+            "pos": [
+              0.0,
+              1.7,
+              8.0
+            ],
+            "lookAt": [
+              -1.3,
+              2.0,
+              -11.4
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.431,
+          0.181,
+          -0.884
+        ],
+        "sunElevationDeg": 10.4,
+        "keyLightKelvin": 3790,
+        "uGodRayIntensity": 0.64,
+        "uFogDensity": 0.012,
+        "atmosphereNote": "冷青绿雾气以 0.18m/s 缓漂，画面几乎静止以放大听觉空间反差"
+      },
+      "subBeats": [
+        {
+          "beatId": "12-A",
+          "startSec": 45.0,
+          "endSec": 47.4,
+          "startFrame": 1080,
+          "endFrame": 1138,
+          "action": "无旁白，远谷传来两三声模糊清轻的说话回声（-20dB→-34dB，RT60 2.4s）"
+        },
+        {
+          "beatId": "12-B",
+          "startSec": 47.4,
+          "endSec": 49.5,
+          "startFrame": 1138,
+          "endFrame": 1188,
+          "action": "人声彻底消散，留 2.1s 极静林风底噪，让孩子亲身感受「更安静了」"
+        }
+      ],
+      "audioDesign": {
+        "voId": null,
+        "voText": "",
+        "voInSec": null,
+        "voOutSec": null,
+        "breathPauseAfterSec": 4.5,
+        "ambience": "极静山谷空气与微不可闻松风（-30dB）",
+        "sfx": "远谷模糊人声回声（fadeIn 45.3–45.7s, peak -20dB, fadeOut 46.5–47.6s, RT60 2.4s）",
+        "music": "纯声景无乐器"
+      },
+      "subtitles": [],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 0.0,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.5
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-13",
+      "actId": "ACT-03",
+      "title": "点破妙处：这就是「以声衬静」",
+      "startSec": 49.5,
+      "endSec": 54.0,
+      "durationSec": 4.5,
+      "startFrame": 1188,
+      "endFrame": 1296,
+      "lookdevPlate": "plate-04",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "中远景（缓升出林）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "底部松针树梢暗影（z: 4–7m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-04"
+          ],
+          "placement": "重归极静的青绿幽谷，林梢远处渐染夕阳暖意（z: 16–35m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "西偏南低空泛起 3750K 暮色琥珀（z: 70–130m）"
+        },
+        "focalPoint": "画面中上松林树冠渐亮的金边",
+        "negativeSpace": {
+          "ratio": 0.41,
+          "zone": "上部 41% 青绿暮雾留白"
+        }
+      },
+      "camera": {
+        "moveType": "缓升（Slow Pedestal）",
+        "easing": "easeInOutSine",
+        "fovDeg": 40.0,
+        "focusDistanceM": 20.0,
+        "focusRack": null,
+        "apertureFStop": 5.0,
+        "breathingAmplitudeM": 0.013,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 49.5,
+            "pos": [
+              0.0,
+              2.2,
+              12.0
+            ],
+            "lookAt": [
+              -0.5,
+              3.0,
+              -14.0
+            ]
+          },
+          {
+            "tSec": 51.75,
+            "pos": [
+              0.0,
+              3.2,
+              11.4
+            ],
+            "lookAt": [
+              -0.5,
+              3.8,
+              -14.5
+            ]
+          },
+          {
+            "tSec": 54.0,
+            "pos": [
+              0.0,
+              4.2,
+              10.8
+            ],
+            "lookAt": [
+              -0.5,
+              4.6,
+              -15.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.47,
+          0.172,
+          -0.866
+        ],
+        "sunElevationDeg": 9.9,
+        "keyLightKelvin": 3750,
+        "uGodRayIntensity": 0.82,
+        "uFogDensity": 0.0105,
+        "atmosphereNote": "冷寂中浮现暖金转折，自然过渡到后两句夕阳返景"
+      },
+      "subBeats": [
+        {
+          "beatId": "13-A",
+          "startSec": 49.5,
+          "endSec": 51.75,
+          "startFrame": 1188,
+          "endFrame": 1242,
+          "action": "旁白轻声点出「人声散去后，山谷反而更安静了」"
+        },
+        {
+          "beatId": "13-B",
+          "startSec": 51.75,
+          "endSec": 54.0,
+          "startFrame": 1242,
+          "endFrame": 1296,
+          "action": "镜头缓升仰望林梢，点出「以声衬静」并迎来夕阳暖光"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-12",
+        "voText": "人声散去后，山谷反而更安静了。这就是以声衬静。",
+        "voInSec": 50.0,
+        "voOutSec": 53.6,
+        "breathPauseAfterSec": 0.4,
+        "ambience": "宁静深林微风（-27dB）",
+        "sfx": "无",
+        "music": "古琴温润中音轻入（fadeIn 50.2–51.5s, -23dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 50.0,
+          "outSec": 53.7,
+          "text": "人声散去后，山谷反而更安静了。这就是「以声衬静」。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.6,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-14",
+      "actId": "ACT-03",
+      "title": "解字「返景」：景就是日光",
+      "startSec": 54.0,
+      "endSec": 58.5,
+      "durationSec": 4.5,
+      "startFrame": 1296,
+      "endFrame": 1404,
+      "lookdevPlate": "plate-01",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "中景（微仰林梢）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "近景松针枝叶逆光呈暗青绿剪影（z: 3–5m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-04"
+          ],
+          "placement": "高大松栎树冠缝隙间迸出 3740K 傍晚斜阳（z: 10–24m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-04"
+          ],
+          "placement": "柔和散射的暖金暮空与淡雾（z: 35–60m）"
+        },
+        "focalPoint": "画面左上三分点处穿透树冠的金色日光缺口",
+        "negativeSpace": {
+          "ratio": 0.38,
+          "zone": "右侧 38% 暗青绿树影留白衬托金色日光"
+        }
+      },
+      "camera": {
+        "moveType": "微幅平漂/侧移（Meditative Drift）",
+        "easing": "easeInOutSine",
+        "fovDeg": 36.0,
+        "focusDistanceM": 12.0,
+        "focusRack": null,
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.014,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 54.0,
+            "pos": [
+              0.8,
+              2.4,
+              9.6
+            ],
+            "lookAt": [
+              -1.2,
+              5.2,
+              -8.0
+            ]
+          },
+          {
+            "tSec": 56.25,
+            "pos": [
+              0.3,
+              2.3,
+              9.2
+            ],
+            "lookAt": [
+              -1.4,
+              4.9,
+              -8.5
+            ]
+          },
+          {
+            "tSec": 58.5,
+            "pos": [
+              -0.2,
+              2.2,
+              8.8
+            ],
+            "lookAt": [
+              -1.6,
+              4.6,
+              -9.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.488,
+          0.167,
+          -0.856
+        ],
+        "sunElevationDeg": 9.6,
+        "keyLightKelvin": 3730,
+        "uGodRayIntensity": 0.92,
+        "uFogDensity": 0.01,
+        "atmosphereNote": "傍晚低角日光穿缝而出，松针边缘泛起暖金透射轮廓"
+      },
+      "subBeats": [
+        {
+          "beatId": "14-A",
+          "startSec": 54.0,
+          "endSec": 56.25,
+          "startFrame": 1296,
+          "endFrame": 1350,
+          "action": "微仰树冠缝隙，清晰讲解「返景（fǎn jǐng）」里的「景」就是日光"
+        },
+        {
+          "beatId": "14-B",
+          "startSec": 56.25,
+          "endSec": 58.5,
+          "startFrame": 1350,
+          "endFrame": 1404,
+          "action": "光束由树梢向下延伸，自然引出下一镜深林光柱全景"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-13",
+        "voText": "后两句里，返景的景，就是日光。",
+        "voInSec": 54.5,
+        "voOutSec": 57.9,
+        "breathPauseAfterSec": 0.6,
+        "ambience": "松梢轻风（-27dB）",
+        "sfx": "无",
+        "music": "古琴明亮泛音轻拂（-22dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 54.5,
+          "outSec": 58.0,
+          "text": "后两句里，「返景（fǎn jǐng）」的「景」，就是日光。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.4,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-15",
+      "actId": "ACT-03",
+      "title": "夕阳余光斜钻深林（光束高潮）",
+      "startSec": 58.5,
+      "endSec": 63.0,
+      "durationSec": 4.5,
+      "startFrame": 1404,
+      "endFrame": 1512,
+      "lookdevPlate": "plate-01",
+      "factGrade": "A",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "中景（随光缓降前推）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "左侧暗部古松树干作纵深前景遮挡（z: 3.5–5.5m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-04",
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "三道柔和丁达尔体积光束以 9.3° 斜切入幽暗密林，金尘缓浮（z: 8–22m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "冷靛蓝背阴林影衬托暖琥珀光柱（z: 28–55m）"
+        },
+        "focalPoint": "中景斜贯画面的主光束与林间浮尘粒子群",
+        "negativeSpace": {
+          "ratio": 0.37,
+          "zone": "右上方 37% 冷调暗林留白形成强冷暖对照"
+        }
+      },
+      "camera": {
+        "moveType": "缓慢前推（Slow Dolly-In）",
+        "easing": "easeInOutCubic",
+        "fovDeg": 34.0,
+        "focusDistanceM": 10.5,
+        "focusRack": null,
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.014,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 58.5,
+            "pos": [
+              -1.4,
+              2.5,
+              9.8
+            ],
+            "lookAt": [
+              0.8,
+              1.8,
+              -6.0
+            ]
+          },
+          {
+            "tSec": 60.75,
+            "pos": [
+              -0.9,
+              2.1,
+              8.4
+            ],
+            "lookAt": [
+              1.0,
+              1.4,
+              -7.0
+            ]
+          },
+          {
+            "tSec": 63.0,
+            "pos": [
+              -0.4,
+              1.7,
+              7.0
+            ],
+            "lookAt": [
+              1.2,
+              1.0,
+              -8.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.508,
+          0.162,
+          -0.846
+        ],
+        "sunElevationDeg": 9.3,
+        "keyLightKelvin": 3700,
+        "uGodRayIntensity": 0.98,
+        "uFogDensity": 0.0095,
+        "atmosphereNote": "全片体积光束峰值，smoothstep 软边衰减、shaftMaxOpacity <= 0.18，ACESFilmic 柔和滚降"
+      },
+      "subBeats": [
+        {
+          "beatId": "15-A",
+          "startSec": 58.5,
+          "endSec": 60.75,
+          "startFrame": 1404,
+          "endFrame": 1458,
+          "action": "追踪夕阳余光斜斜切入茂密深林，金色微尘在光束里清晰漂浮"
+        },
+        {
+          "beatId": "15-B",
+          "startSec": 60.75,
+          "endSec": 63.0,
+          "startFrame": 1458,
+          "endFrame": 1512,
+          "action": "镜头随光柱缓降，指向林底湿润山径"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-14",
+        "voText": "太阳快落山了，一束余光斜斜钻进深林，",
+        "voInSec": 59.0,
+        "voOutSec": 62.5,
+        "breathPauseAfterSec": 0.5,
+        "ambience": "静谧林间空气底噪（-27dB）",
+        "sfx": "无",
+        "music": "古琴温暖和声流动推进（-21dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 59.0,
+          "outSec": 62.6,
+          "text": "太阳快落山了，一束余光斜斜钻进深林，",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.5,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-16",
+      "actId": "ACT-03",
+      "title": "光束拂过山径上的小小鹿蹄印",
+      "startSec": 63.0,
+      "endSec": 67.0,
+      "durationSec": 4.0,
+      "startFrame": 1512,
+      "endFrame": 1608,
+      "lookdevPlate": "plate-03",
+      "factGrade": "C",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "近景（低机位平推）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-05"
+          ],
+          "placement": "湿润泥土山径与几根落松针（z: 1.2–2.2m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-05",
+            "AST-LZ-04"
+          ],
+          "placement": "两枚清晰小巧的鹿蹄印凹槽，边缘被 9.3° 侧逆暖光擦亮（z: 2.2–3.5m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-03",
+            "AST-LZ-01"
+          ],
+          "placement": "虚化背景中隐约可见前方青苔巨石轮廓（z: 6–14m）"
+        },
+        "focalPoint": "画面中下偏左受光的两枚湿润小鹿蹄印",
+        "negativeSpace": {
+          "ratio": 0.36,
+          "zone": "右上方 36% 虚化暗土与青苔散景留白"
+        }
+      },
+      "camera": {
+        "moveType": "缓慢前推（Slow Dolly-In）",
+        "easing": "smoothstep",
+        "fovDeg": 32.0,
+        "focusDistanceM": 2.4,
+        "focusRack": {
+          "fromM": 2.1,
+          "toM": 3.2,
+          "startSec": 64.2,
+          "endSec": 66.5
+        },
+        "apertureFStop": 2.8,
+        "breathingAmplitudeM": 0.01,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 63.0,
+            "pos": [
+              -0.3,
+              0.85,
+              3.6
+            ],
+            "lookAt": [
+              0.1,
+              0.15,
+              0.8
+            ]
+          },
+          {
+            "tSec": 65.0,
+            "pos": [
+              -0.15,
+              0.8,
+              3.1
+            ],
+            "lookAt": [
+              0.15,
+              0.18,
+              0.4
+            ]
+          },
+          {
+            "tSec": 67.0,
+            "pos": [
+              0.0,
+              0.75,
+              2.6
+            ],
+            "lookAt": [
+              0.2,
+              0.22,
+              0.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.525,
+          0.158,
+          -0.836
+        ],
+        "sunElevationDeg": 9.1,
+        "keyLightKelvin": 3680,
+        "uGodRayIntensity": 0.9,
+        "uFogDensity": 0.009,
+        "atmosphereNote": "低角度侧逆光拉出泥土蹄印立体高光与微湿反光，童趣与真实感兼具"
+      },
+      "subBeats": [
+        {
+          "beatId": "16-A",
+          "startSec": 63.0,
+          "endSec": 65.0,
+          "startFrame": 1512,
+          "endFrame": 1560,
+          "action": "暖金光带轻掠泥土山径，清晰照亮两枚小小鹿蹄印"
+        },
+        {
+          "beatId": "16-B",
+          "startSec": 65.0,
+          "endSec": 67.0,
+          "startFrame": 1560,
+          "endFrame": 1608,
+          "action": "焦平面顺光带前移，自然过渡至前方青苔巨石"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-15",
+        "voText": "悄悄拂过山径上小小的鹿蹄印，",
+        "voInSec": 63.5,
+        "voOutSec": 66.5,
+        "breathPauseAfterSec": 0.5,
+        "ambience": "湿润林底静谧声场（-28dB）",
+        "sfx": "无",
+        "music": "古琴轻巧灵动两拍按音（-22dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 63.5,
+          "outSec": 66.6,
+          "text": "悄悄拂过山径上小小的鹿蹄印，",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.0,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 3.8
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-17",
+      "actId": "ACT-03",
+      "title": "点亮湿润青苔（微距暖金高潮）",
+      "startSec": 67.0,
+      "endSec": 71.5,
+      "durationSec": 4.5,
+      "startFrame": 1608,
+      "endFrame": 1716,
+      "lookdevPlate": "plate-02",
+      "factGrade": "A",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "微距特写（缓慢侧推）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-03"
+          ],
+          "placement": "左下潮湿花岗岩棱角与晶莹微露（z: 0.8–1.2m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-03",
+            "AST-LZ-04"
+          ],
+          "placement": "大片荫湿绿青苔巨石，被暖金夕阳斑块由左至右缓缓点亮（z: 1.3–2.1m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "f/2.2 奶油般柔和冷青绿散景（z: 7–18m）"
+        },
+        "focalPoint": "画面中央偏左受光瞬间亮起橄榄翠金的青苔绒簇",
+        "negativeSpace": {
+          "ratio": 0.38,
+          "zone": "右上方 38% 柔和虚化林影留白"
+        }
+      },
+      "camera": {
+        "moveType": "微幅平漂/侧移（Meditative Drift）",
+        "easing": "easeOutSine",
+        "fovDeg": 27.0,
+        "focusDistanceM": 1.55,
+        "focusRack": {
+          "fromM": 1.9,
+          "toM": 1.45,
+          "startSec": 67.5,
+          "endSec": 70.2
+        },
+        "apertureFStop": 2.2,
+        "breathingAmplitudeM": 0.008,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 67.0,
+            "pos": [
+              -0.35,
+              0.66,
+              2.15
+            ],
+            "lookAt": [
+              0.0,
+              0.38,
+              0.45
+            ]
+          },
+          {
+            "tSec": 69.25,
+            "pos": [
+              -0.15,
+              0.64,
+              2.02
+            ],
+            "lookAt": [
+              0.05,
+              0.37,
+              0.42
+            ]
+          },
+          {
+            "tSec": 71.5,
+            "pos": [
+              0.05,
+              0.62,
+              1.9
+            ],
+            "lookAt": [
+              0.1,
+              0.36,
+              0.4
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.545,
+          0.153,
+          -0.824
+        ],
+        "sunElevationDeg": 8.8,
+        "keyLightKelvin": 3660,
+        "uGodRayIntensity": 0.86,
+        "uFogDensity": 0.0085,
+        "atmosphereNote": "青苔受光面保持 #788F3C 橄榄翠绿（禁荧光绿），湿石 roughness 0.24–0.36"
+      },
+      "subBeats": [
+        {
+          "beatId": "17-A",
+          "startSec": 67.0,
+          "endSec": 69.25,
+          "startFrame": 1608,
+          "endFrame": 1662,
+          "action": "暖金光斑滑上湿润绿青苔，绒毛次表面散射温柔亮起"
+        },
+        {
+          "beatId": "17-B",
+          "startSec": 69.25,
+          "endSec": 71.5,
+          "startFrame": 1662,
+          "endFrame": 1716,
+          "action": "旁白落地「把青苔点亮了」，留 0.5s 静赏进入纯画面呼吸镜"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-16",
+        "voText": "刚好又照在湿润的绿青苔上，把青苔点亮了。",
+        "voInSec": 67.5,
+        "voOutSec": 71.0,
+        "breathPauseAfterSec": 0.5,
+        "ambience": "极静林底湿润声景（-29dB）",
+        "sfx": "无",
+        "music": "古琴清亮高音泛音如光落石（69.5s, -21dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 67.5,
+          "outSec": 71.1,
+          "text": "刚好又照在湿润的绿青苔上，把青苔点亮了。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.5,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-18",
+      "actId": "ACT-03",
+      "title": "纯画面呼吸：静看暖金在苔绒间轻移",
+      "startSec": 71.5,
+      "endSec": 76.0,
+      "durationSec": 4.5,
+      "startFrame": 1716,
+      "endFrame": 1824,
+      "lookdevPlate": "plate-02",
+      "factGrade": "C",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "微距特写（禅定静镜）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-03"
+          ],
+          "placement": "几丝受光青苔绒毛与细小水汽微光（z: 0.9–1.2m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-03",
+            "AST-LZ-04"
+          ],
+          "placement": "暖金光斑在湿润青苔与灰青岩纹上缓缓漂移（z: 1.3–2.0m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "虚化深林与几点暖金圆形光斑散景（z: 8–18m）"
+        },
+        "focalPoint": "青苔石面冷暖明暗交界线",
+        "negativeSpace": {
+          "ratio": 0.4,
+          "zone": "左上方 40% 冷调散景留白，营造视觉呼吸"
+        }
+      },
+      "camera": {
+        "moveType": "禅定静镜（Static Contemplation）",
+        "easing": "easeInOutSine",
+        "fovDeg": 26.5,
+        "focusDistanceM": 1.48,
+        "focusRack": null,
+        "apertureFStop": 2.2,
+        "breathingAmplitudeM": 0.007,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 71.5,
+            "pos": [
+              0.05,
+              0.62,
+              1.9
+            ],
+            "lookAt": [
+              0.1,
+              0.36,
+              0.4
+            ]
+          },
+          {
+            "tSec": 73.75,
+            "pos": [
+              0.12,
+              0.61,
+              1.85
+            ],
+            "lookAt": [
+              0.12,
+              0.36,
+              0.38
+            ]
+          },
+          {
+            "tSec": 76.0,
+            "pos": [
+              0.18,
+              0.6,
+              1.8
+            ],
+            "lookAt": [
+              0.14,
+              0.36,
+              0.36
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.562,
+          0.15,
+          -0.813
+        ],
+        "sunElevationDeg": 8.6,
+        "keyLightKelvin": 3640,
+        "uGodRayIntensity": 0.82,
+        "uFogDensity": 0.0092,
+        "atmosphereNote": "无旁白纯画面呼吸，两三粒金尘慢掠焦平面前"
+      },
+      "subBeats": [
+        {
+          "beatId": "18-A",
+          "startSec": 71.5,
+          "endSec": 73.75,
+          "startFrame": 1716,
+          "endFrame": 1770,
+          "action": "完全静默赏光，光斑在青苔绒面缓缓横移 12cm"
+        },
+        {
+          "beatId": "18-B",
+          "startSec": 73.75,
+          "endSec": 76.0,
+          "startFrame": 1770,
+          "endFrame": 1824,
+          "action": "古琴余韵轻柔收尾，情绪平稳过渡至第四幕王维小故事"
+        }
+      ],
+      "audioDesign": {
+        "voId": null,
+        "voText": "",
+        "voInSec": null,
+        "voOutSec": null,
+        "breathPauseAfterSec": 4.5,
+        "ambience": "极轻山林暮风（-28dB）",
+        "sfx": "无",
+        "music": "古琴抒情慢板两小节自然流淌（-21dB）"
+      },
+      "subtitles": [],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 0.0,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.5
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-19",
+      "actId": "ACT-04",
+      "title": "诗人与大画家的山林暮色",
+      "startSec": 76.0,
+      "endSec": 80.5,
+      "durationSec": 4.5,
+      "startFrame": 1824,
+      "endFrame": 1932,
+      "lookdevPlate": "plate-03",
+      "factGrade": "A",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "中景（缓移过木栅）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "左侧虚化竹梢与松枝构成画轴边缘（z: 2.5–4.5m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-07",
+            "AST-LZ-05"
+          ],
+          "placement": "暮色侧逆光里的简朴原木篱笆与蜿蜒小径（z: 9–14m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-04"
+          ],
+          "placement": "如青绿山水画卷般柔和的暖金林影（z: 24–50m）"
+        },
+        "focalPoint": "木栅后被 3620K 夕阳轻染的幽静林径入口",
+        "negativeSpace": {
+          "ratio": 0.39,
+          "zone": "右上方 39% 柔和雾林留白"
+        }
+      },
+      "camera": {
+        "moveType": "微幅平漂/侧移（Meditative Drift）",
+        "easing": "easeInOutSine",
+        "fovDeg": 37.0,
+        "focusDistanceM": 10.0,
+        "focusRack": null,
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.013,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 76.0,
+            "pos": [
+              -1.2,
+              1.55,
+              10.6
+            ],
+            "lookAt": [
+              0.4,
+              1.3,
+              0.5
+            ]
+          },
+          {
+            "tSec": 78.25,
+            "pos": [
+              -0.5,
+              1.55,
+              10.1
+            ],
+            "lookAt": [
+              0.5,
+              1.3,
+              0.2
+            ]
+          },
+          {
+            "tSec": 80.5,
+            "pos": [
+              0.2,
+              1.55,
+              9.6
+            ],
+            "lookAt": [
+              0.6,
+              1.3,
+              -0.1
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.575,
+          0.149,
+          -0.805
+        ],
+        "sunElevationDeg": 8.55,
+        "keyLightKelvin": 3630,
+        "uGodRayIntensity": 0.79,
+        "uFogDensity": 0.0098,
+        "atmosphereNote": "光线愈发温润柔和，整体如唐代青绿山水长卷"
+      },
+      "subBeats": [
+        {
+          "beatId": "19-A",
+          "startSec": 76.0,
+          "endSec": 78.25,
+          "startFrame": 1824,
+          "endFrame": 1878,
+          "action": "轻柔横移掠过唐代木栅，引出王维兼具诗人与画家的身份"
+        },
+        {
+          "beatId": "19-B",
+          "startSec": 78.25,
+          "endSec": 80.5,
+          "startFrame": 1878,
+          "endFrame": 1932,
+          "action": "光色转暖，画面自然引导观众走进傍晚静坐的林间视角"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-17",
+        "voText": "王维既是诗人，也是唐代有名的大画家。",
+        "voInSec": 76.5,
+        "voOutSec": 79.9,
+        "breathPauseAfterSec": 0.6,
+        "ambience": "傍晚温和林风（-27dB）",
+        "sfx": "无",
+        "music": "古琴温厚主题旋律缓入（fadeIn 76.2–77.5s, -22dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 76.5,
+          "outSec": 80.0,
+          "text": "王维既是诗人，也是唐代有名的大画家。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 3.4,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.2
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-20",
+      "actId": "ACT-04",
+      "title": "林间静坐视角：什么也不急着说",
+      "startSec": 80.5,
+      "endSec": 85.5,
+      "durationSec": 5.0,
+      "startFrame": 1932,
+      "endFrame": 2052,
+      "lookdevPlate": "plate-01",
+      "factGrade": "C",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "中景（低坐姿第一人称空镜）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-03",
+            "AST-LZ-05"
+          ],
+          "placement": "左下平滑林间青石边沿，以诗意空镜留白映射王维静坐处（z: 1.5–3m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-04"
+          ],
+          "placement": "几株高大松栎间低角斜阳安静洒落（z: 8–20m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02"
+          ],
+          "placement": "静谧深林与淡淡晚雾（z: 28–55m）"
+        },
+        "focalPoint": "坐姿平视高度望出去的林间暖金光影带",
+        "negativeSpace": {
+          "ratio": 0.41,
+          "zone": "右侧 41% 安静暗绿林影留白"
+        }
+      },
+      "camera": {
+        "moveType": "禅定静镜（Static Contemplation）",
+        "easing": "easeInOutSine",
+        "fovDeg": 35.0,
+        "focusDistanceM": 11.0,
+        "focusRack": null,
+        "apertureFStop": 4.0,
+        "breathingAmplitudeM": 0.011,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 80.5,
+            "pos": [
+              -0.2,
+              1.05,
+              8.2
+            ],
+            "lookAt": [
+              0.4,
+              1.25,
+              -8.0
+            ]
+          },
+          {
+            "tSec": 83.0,
+            "pos": [
+              -0.1,
+              1.05,
+              7.9
+            ],
+            "lookAt": [
+              0.45,
+              1.25,
+              -8.2
+            ]
+          },
+          {
+            "tSec": 85.5,
+            "pos": [
+              0.0,
+              1.05,
+              7.6
+            ],
+            "lookAt": [
+              0.5,
+              1.25,
+              -8.4
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.585,
+          0.147,
+          -0.797
+        ],
+        "sunElevationDeg": 8.48,
+        "keyLightKelvin": 3615,
+        "uGodRayIntensity": 0.77,
+        "uFogDensity": 0.0102,
+        "atmosphereNote": "极缓微风拂动树影，光柱在树干间安静伫立"
+      },
+      "subBeats": [
+        {
+          "beatId": "20-A",
+          "startSec": 80.5,
+          "endSec": 83.0,
+          "startFrame": 1932,
+          "endFrame": 1992,
+          "action": "低机位坐姿望向深林，旁白讲述王维傍晚独自林间静坐的习惯"
+        },
+        {
+          "beatId": "20-B",
+          "startSec": 83.0,
+          "endSec": 85.5,
+          "startFrame": 1992,
+          "endFrame": 2052,
+          "action": "落叶在远景光束中轻缓滑落，呼应「什么也不急着说」"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-18",
+        "voText": "傍晚时，他爱独自走到林间坐一会儿，什么也不急着说，",
+        "voInSec": 81.0,
+        "voOutSec": 85.1,
+        "breathPauseAfterSec": 0.4,
+        "ambience": "宁静傍晚林息（-28dB）",
+        "sfx": "无",
+        "music": "古琴柔和吟猱（-22dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 81.0,
+          "outSec": 85.2,
+          "text": "傍晚时，他爱独自走到林间坐一会儿，什么也不急着说，",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 4.1,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.6
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-21",
+      "actId": "ACT-04",
+      "title": "画家之眼：静看光影慢慢移动",
+      "startSec": 85.5,
+      "endSec": 90.5,
+      "durationSec": 5.0,
+      "startFrame": 2052,
+      "endFrame": 2172,
+      "lookdevPlate": "plate-02",
+      "factGrade": "B",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "中近景（微幅平漂）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-03"
+          ],
+          "placement": "青苔巨石一侧受光与背阴的细腻过渡（z: 1.8–2.8m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-03",
+            "AST-LZ-04",
+            "AST-LZ-01"
+          ],
+          "placement": "斑驳松针投影与暖金光斑在湿石上同步缓慢移动（z: 3–8m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "柔和冷青绿深林散景（z: 14–30m）"
+        },
+        "focalPoint": "松影与暖金光斑在苔石表面缓缓爬移的边界",
+        "negativeSpace": {
+          "ratio": 0.4,
+          "zone": "上部 40% 虚化冷绿背景留白"
+        }
+      },
+      "camera": {
+        "moveType": "微幅平漂/侧移（Meditative Drift）",
+        "easing": "smoothstep",
+        "fovDeg": 30.0,
+        "focusDistanceM": 2.6,
+        "focusRack": null,
+        "apertureFStop": 2.8,
+        "breathingAmplitudeM": 0.009,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 85.5,
+            "pos": [
+              -0.4,
+              0.95,
+              3.3
+            ],
+            "lookAt": [
+              0.0,
+              0.55,
+              0.4
+            ]
+          },
+          {
+            "tSec": 88.0,
+            "pos": [
+              -0.1,
+              0.92,
+              3.15
+            ],
+            "lookAt": [
+              0.1,
+              0.52,
+              0.35
+            ]
+          },
+          {
+            "tSec": 90.5,
+            "pos": [
+              0.2,
+              0.9,
+              3.0
+            ],
+            "lookAt": [
+              0.2,
+              0.5,
+              0.3
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.598,
+          0.146,
+          -0.788
+        ],
+        "sunElevationDeg": 8.4,
+        "keyLightKelvin": 3600,
+        "uGodRayIntensity": 0.74,
+        "uFogDensity": 0.0106,
+        "atmosphereNote": "光线角度连续西沉，清晰呈现光斑随时间推移的自然移动"
+      },
+      "subBeats": [
+        {
+          "beatId": "21-A",
+          "startSec": 85.5,
+          "endSec": 88.0,
+          "startFrame": 2052,
+          "endFrame": 2112,
+          "action": "旁白轻声说出「只静静看着光影慢慢移动」"
+        },
+        {
+          "beatId": "21-B",
+          "startSec": 88.0,
+          "endSec": 90.5,
+          "startFrame": 2112,
+          "endFrame": 2172,
+          "action": "留 1.5s 画面呼吸，细看松影与金色光斑温柔推移"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-19",
+        "voText": "只静静看着光影慢慢移动。",
+        "voInSec": 86.2,
+        "voOutSec": 89.0,
+        "breathPauseAfterSec": 1.5,
+        "ambience": "山林暮色静谧气息（-28dB）",
+        "sfx": "无",
+        "music": "古琴舒缓长音承托（-22dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 86.2,
+          "outSec": 89.5,
+          "text": "只静静看着光影慢慢移动。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 2.8,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.5
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-22",
+      "actId": "ACT-04",
+      "title": "诗中有画：二十字留下的傍晚（三拍长镜）",
+      "startSec": 90.5,
+      "endSec": 97.5,
+      "durationSec": 7.0,
+      "startFrame": 2172,
+      "endFrame": 2340,
+      "lookdevPlate": "plate-04",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "远景（缓升回望全景）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "下方松梢缓缓沉出画幅下沿（z: 5–9m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01",
+            "AST-LZ-02",
+            "AST-LZ-04"
+          ],
+          "placement": "整座辋川鹿柴幽谷沐浴在最后一缕 3580K 暮色斜阳中（z: 20–48m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "青绿重峦渐入温柔靛蓝暮色（z: 80–160m）"
+        },
+        "focalPoint": "山谷中央仍泛暖金的深林树海与薄雾",
+        "negativeSpace": {
+          "ratio": 0.46,
+          "zone": "上部 46% 暮色青绿远空留白"
+        }
+      },
+      "camera": {
+        "moveType": "缓升（Slow Pedestal）",
+        "easing": "easeInOutSine",
+        "fovDeg": 44.0,
+        "focusDistanceM": 32.0,
+        "focusRack": null,
+        "apertureFStop": 6.3,
+        "breathingAmplitudeM": 0.012,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 90.5,
+            "pos": [
+              0.0,
+              6.5,
+              22.0
+            ],
+            "lookAt": [
+              0.0,
+              4.5,
+              -16.0
+            ]
+          },
+          {
+            "tSec": 94.0,
+            "pos": [
+              0.0,
+              8.8,
+              25.0
+            ],
+            "lookAt": [
+              0.0,
+              5.2,
+              -18.0
+            ]
+          },
+          {
+            "tSec": 97.5,
+            "pos": [
+              0.0,
+              11.0,
+              28.0
+            ],
+            "lookAt": [
+              0.0,
+              6.0,
+              -20.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.612,
+          0.144,
+          -0.778
+        ],
+        "sunElevationDeg": 8.3,
+        "keyLightKelvin": 3580,
+        "uGodRayIntensity": 0.68,
+        "uFogDensity": 0.0114,
+        "atmosphereNote": "冷青绿与暮金温柔交融，如完整展开的盛唐山水画轴"
+      },
+      "subBeats": [
+        {
+          "beatId": "22-A",
+          "startSec": 90.5,
+          "endSec": 92.8,
+          "startFrame": 2172,
+          "endFrame": 2227,
+          "action": "机位缓升离林，旁白起句「于是他用二十个字，」"
+        },
+        {
+          "beatId": "22-B",
+          "startSec": 92.8,
+          "endSec": 95.2,
+          "startFrame": 2227,
+          "endFrame": 2285,
+          "action": "幽谷全景渐开，旁白温暖收束「把这幅诗中有画的傍晚留给了我们。」"
+        },
+        {
+          "beatId": "22-C",
+          "startSec": 95.2,
+          "endSec": 97.5,
+          "startFrame": 2285,
+          "endFrame": 2340,
+          "action": "1.6s 纯画面回望空山暮雾，无缝衔接最后青苔余韵"
+        }
+      ],
+      "audioDesign": {
+        "voId": "VO-20",
+        "voText": "于是他用二十个字，把这幅诗中有画的傍晚留给了我们。",
+        "voInSec": 91.0,
+        "voOutSec": 95.9,
+        "breathPauseAfterSec": 1.6,
+        "ambience": "高远山谷暮风轻抚（-26dB）",
+        "sfx": "无",
+        "music": "古琴温润主题完整收束（-21dB）"
+      },
+      "subtitles": [
+        {
+          "inSec": 91.0,
+          "outSec": 96.2,
+          "text": "于是他用二十个字，把这幅「诗中有画」的傍晚留给了我们。",
+          "style": "narration",
+          "layout": "bottomSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 4.9,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 6.5
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-23",
+      "actId": "ACT-04",
+      "title": "纯净余韵：青苔上最后一缕夕阳",
+      "startSec": 97.5,
+      "endSec": 101.5,
+      "durationSec": 4.0,
+      "startFrame": 2340,
+      "endFrame": 2436,
+      "lookdevPlate": "plate-02",
+      "factGrade": "A",
+      "riskLevel": "high",
+      "composition": {
+        "shotSize": "微距特写（禅定静镜）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-03"
+          ],
+          "placement": "潮湿青苔石前沿微露轻闪（z: 0.9–1.2m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-03",
+            "AST-LZ-04"
+          ],
+          "placement": "最后一缕 3560K 暖金光斑在青苔巨石上温柔收窄（z: 1.3–2.0m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "暮色渐深的靛蓝青绿虚化林影（z: 8–18m）"
+        },
+        "focalPoint": "即将隐入暮色的那一小块温润金绿青苔",
+        "negativeSpace": {
+          "ratio": 0.42,
+          "zone": "右上方 42% 暮色深林散景留白"
+        }
+      },
+      "camera": {
+        "moveType": "禅定静镜（Static Contemplation）",
+        "easing": "easeOutSine",
+        "fovDeg": 27.0,
+        "focusDistanceM": 1.5,
+        "focusRack": null,
+        "apertureFStop": 2.2,
+        "breathingAmplitudeM": 0.006,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 97.5,
+            "pos": [
+              0.15,
+              0.6,
+              1.85
+            ],
+            "lookAt": [
+              0.05,
+              0.36,
+              0.4
+            ]
+          },
+          {
+            "tSec": 99.5,
+            "pos": [
+              0.18,
+              0.59,
+              1.88
+            ],
+            "lookAt": [
+              0.05,
+              0.36,
+              0.4
+            ]
+          },
+          {
+            "tSec": 101.5,
+            "pos": [
+              0.21,
+              0.58,
+              1.91
+            ],
+            "lookAt": [
+              0.05,
+              0.36,
+              0.4
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.63,
+          0.142,
+          -0.763
+        ],
+        "sunElevationDeg": 8.15,
+        "keyLightKelvin": 3550,
+        "uGodRayIntensity": 0.58,
+        "uFogDensity": 0.0124,
+        "atmosphereNote": "夕阳余光缓缓收束，留出极纯净的视觉与心理余韵"
+      },
+      "subBeats": [
+        {
+          "beatId": "23-A",
+          "startSec": 97.5,
+          "endSec": 99.5,
+          "startFrame": 2340,
+          "endFrame": 2388,
+          "action": "无旁白，静看最后一缕夕阳停驻在湿润青苔绒毛上"
+        },
+        {
+          "beatId": "23-B",
+          "startSec": 99.5,
+          "endSec": 101.5,
+          "startFrame": 2388,
+          "endFrame": 2436,
+          "action": "暖金光斑渐柔渐淡，古琴尾音如烟轻散"
+        }
+      ],
+      "audioDesign": {
+        "voId": null,
+        "voText": "",
+        "voInSec": null,
+        "voOutSec": null,
+        "breathPauseAfterSec": 4.0,
+        "ambience": "极轻暮林微风（-29dB）",
+        "sfx": "无",
+        "music": "古琴最后一声泛音悠长淡出（fadeOut 99.0–101.4s）"
+      },
+      "subtitles": [],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 0.0,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 4.0
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    },
+    {
+      "shotId": "SHOT-24",
+      "actId": "ACT-04",
+      "title": "暮色沉林与片尾落款",
+      "startSec": 101.5,
+      "endSec": 105.0,
+      "durationSec": 3.5,
+      "startFrame": 2436,
+      "endFrame": 2520,
+      "lookdevPlate": "plate-04",
+      "factGrade": "A",
+      "riskLevel": "low",
+      "composition": {
+        "shotSize": "远景暗场落款（禅定静镜）",
+        "foreground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "深林暗青剪影缓缓合拢（z: 5–10m）"
+        },
+        "midground": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "暮雾渐浓的幽谷静林（z: 25–55m）"
+        },
+        "background": {
+          "assets": [
+            "AST-LZ-01"
+          ],
+          "placement": "沉入 #05080A 深林墨底（禁纯黑 #000000）（z: 90–180m）"
+        },
+        "focalPoint": "画面中央偏上素雅片尾落款与「诗境」朱砂印",
+        "negativeSpace": {
+          "ratio": 0.65,
+          "zone": "全域 65% 深林墨底与青绿余雾留白"
+        }
+      },
+      "camera": {
+        "moveType": "禅定静镜（Static Contemplation）",
+        "easing": "easeOutSine",
+        "fovDeg": 44.0,
+        "focusDistanceM": 36.0,
+        "focusRack": null,
+        "apertureFStop": 6.3,
+        "breathingAmplitudeM": 0.005,
+        "rollDeg": 0.0,
+        "waypoints": [
+          {
+            "tSec": 101.5,
+            "pos": [
+              0.0,
+              11.0,
+              28.0
+            ],
+            "lookAt": [
+              0.0,
+              6.0,
+              -20.0
+            ]
+          },
+          {
+            "tSec": 103.25,
+            "pos": [
+              0.0,
+              11.1,
+              28.3
+            ],
+            "lookAt": [
+              0.0,
+              6.0,
+              -20.0
+            ]
+          },
+          {
+            "tSec": 105.0,
+            "pos": [
+              0.0,
+              11.2,
+              28.6
+            ],
+            "lookAt": [
+              0.0,
+              6.0,
+              -20.0
+            ]
+          }
+        ]
+      },
+      "lightingAndAtmosphere": {
+        "uSunDir": [
+          -0.65,
+          0.14,
+          -0.747
+        ],
+        "sunElevationDeg": 8.05,
+        "keyLightKelvin": 3520,
+        "uGodRayIntensity": 0.48,
+        "uFogDensity": 0.0145,
+        "atmosphereNote": "暮色温和沉入深林墨底 #05080A，全片静谧收官"
+      },
+      "subBeats": [
+        {
+          "beatId": "24-A",
+          "startSec": 101.5,
+          "endSec": 103.25,
+          "startFrame": 2436,
+          "endFrame": 2478,
+          "action": "画面柔和压暗至深林墨底，片尾落款「诗境 · 鹿柴（Lù Zhài）｜唐 · 王维」淡入"
+        },
+        {
+          "beatId": "24-B",
+          "startSec": 103.25,
+          "endSec": 105.0,
+          "startFrame": 2478,
+          "endFrame": 2520,
+          "action": "落款静停后随山风底噪淡出至 2520 帧整"
+        }
+      ],
+      "audioDesign": {
+        "voId": null,
+        "voText": "",
+        "voInSec": null,
+        "voOutSec": null,
+        "breathPauseAfterSec": 3.5,
+        "ambience": "极远山风自然淡出至静音（fadeOut 103.0–105.0s）",
+        "sfx": "无",
+        "music": "无"
+      },
+      "subtitles": [
+        {
+          "inSec": 101.8,
+          "outSec": 104.8,
+          "text": "诗境 · 鹿柴（Lù Zhài）｜唐 · 王维",
+          "style": "closingCard",
+          "layout": "centerSafe"
+        }
+      ],
+      "audioDrivenTiming": {
+        "estimatedVoDurationSec": 0.0,
+        "actualAudioDurationSec": null,
+        "minVisualHoldSec": 3.5
+      },
+      "styleId": "STYLE-01-tang-forest-celadon",
+      "styleCode": "STYLE-01"
+    }
+  ],
+  "highRiskTestShots": [
+    {
+      "priority": "P0",
+      "shotIds": [
+        "SHOT-08",
+        "SHOT-15"
+      ],
+      "riskTitle": "低仰角体积光束（返景）软边衰减与浮尘层次",
+      "whyRisky": "uGodRayIntensity 高达 0.90–0.98，若 Mie 散射边缘衰减不当易出现几何片硬边或高光死白，破坏青绿幽林电影感。",
+      "verifyFirst": "检查 smoothstep 径向衰减、shaftMaxOpacity <= 0.18、与 uSunDir 角度严格一致，以及 ACESFilmic 高光滚降。",
+      "planB": "将 uGodRayIntensity 回调至 0.78，增加前景松枝剪影遮挡与微粒浮尘密度，保持冷暖对比层次。"
+    },
+    {
+      "priority": "P0",
+      "shotIds": [
+        "SHOT-09",
+        "SHOT-17",
+        "SHOT-18",
+        "SHOT-23"
+      ],
+      "riskTitle": "青苔微距次表面散射（SSS）与湿润高光真实度",
+      "whyRisky": "f/2.2 浅景深微距下，青苔绒毛极易显得像塑料假草或出现荧光绿过饱和，失去湿润花岗岩的自然肌理。",
+      "verifyFirst": "核对青苔受光面保持 #788F3C 橄榄翠绿、湿石 roughness 0.24–0.36 与干岩 0.80–0.90 的反差，以及焦平面呼吸平滑度。",
+      "planB": "略收光圈至 f/2.8 减少边缘焦外伪影，叠加微细露珠法线贴图并以 3650K 侧逆软光压低饱和度。"
+    },
+    {
+      "priority": "P1",
+      "shotIds": [
+        "SHOT-03",
+        "SHOT-19"
+      ],
+      "riskTitle": "唐代简朴木栅（AST-LZ-07）古朴质感与穿模规避",
+      "whyRisky": "木栅若做得过于规整会像现代景区护栏；侧移镜头贴近木栅时若路径点未留安全边距易发生穿模。",
+      "verifyFirst": "确认原木风化裂纹、树皮与藤蔓绑定细节，以及镜头与木栅最小距离 >= 1.2m。",
+      "planB": "后撤机位 0.6m 改用中长焦 36° 压缩空间，以前景虚化松枝遮挡局部接缝。"
+    },
+    {
+      "priority": "P1",
+      "shotIds": [
+        "SHOT-12"
+      ],
+      "riskTitle": "「以声衬静」纯声景留白镜的远谷人声空间感",
+      "whyRisky": "人声回声若太响会打断禅意、若太轻则小学生听不清「但闻人语响」的对比体验。",
+      "verifyFirst": "测试远谷模糊人声在 -24dB 至 -18dB 的长尾混响（RT60 2.4s）与随后 1.5s 极静林风底噪的听感反差。",
+      "planB": "配合画面竹叶极微摆动与字幕轻微提示（无旁白干扰），确保人声位置感清晰而克制。"
+    },
+    {
+      "priority": "P2",
+      "shotIds": [
+        "SHOT-16"
+      ],
+      "riskTitle": "林间土径与鹿蹄印泥土（AST-LZ-05）近景受光辨识度",
+      "whyRisky": "俯角低光下泥土蹄印若法线/置换深度不足会融进落叶暗部，导致画面与旁白「小小的鹿蹄印」脱节。",
+      "verifyFirst": "利用 9.3° 低角度侧逆光拉出蹄印凹槽边缘暖金高光与微湿积水反光。",
+      "planB": "微调光束落点偏左 0.25m 直接擦亮两枚主蹄印边缘，并在周围点缀一两片落松针作为尺度参照。"
+    }
+  ]
+}

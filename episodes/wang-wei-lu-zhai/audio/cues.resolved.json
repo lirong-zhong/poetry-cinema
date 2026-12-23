@@ -1,0 +1,831 @@
+{
+  "schemaVersion": 1,
+  "fps": 24,
+  "roundingPolicy": "floor_to_frame",
+  "resolvedCount": 43,
+  "errors": [],
+  "cues": [
+    {
+      "id": "vo-entry-VO-01",
+      "say": "一千多",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 0.6,
+        "endSec": 1.15,
+        "wordIndices": [
+          0,
+          1,
+          2
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 0.6,
+      "frame": 14,
+      "fps": 24,
+      "action": "VO entry for VO-01 (SHOT-01, ACT-01)"
+    },
+    {
+      "id": "vo-entry-VO-02",
+      "say": "诗人",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 5.058,
+        "endSec": 5.433,
+        "wordIndices": [
+          16,
+          17
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 5.058,
+      "frame": 121,
+      "fps": 24,
+      "action": "VO entry for VO-02 (SHOT-02, ACT-01)"
+    },
+    {
+      "id": "vo-entry-VO-03",
+      "say": "它",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 8.92,
+        "endSec": 9.085,
+        "wordIndices": [
+          33
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 8.92,
+      "frame": 214,
+      "fps": 24,
+      "action": "VO entry for VO-03 (SHOT-03, ACT-01)"
+    },
+    {
+      "id": "vo-entry-VO-04",
+      "say": "今天",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 13.849,
+        "endSec": 14.309,
+        "wordIndices": [
+          53,
+          54
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 13.849,
+      "frame": 332,
+      "fps": 24,
+      "action": "VO entry for VO-04 (SHOT-04, ACT-01)"
+    },
+    {
+      "id": "vo-entry-VO-05",
+      "say": "鹿",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 17.769,
+        "endSec": 18.149,
+        "wordIndices": [
+          68
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 17.769,
+      "frame": 426,
+      "fps": 24,
+      "action": "VO entry for VO-05 (SHOT-05, ACT-02)"
+    },
+    {
+      "id": "vo-entry-VO-06",
+      "say": "空",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 22.049,
+        "endSec": 22.399,
+        "wordIndices": [
+          73
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 22.049,
+      "frame": 529,
+      "fps": 24,
+      "action": "VO entry for VO-06 (SHOT-06, ACT-02)"
+    },
+    {
+      "id": "vo-entry-VO-07",
+      "say": "但",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 24.744,
+        "endSec": 25.134,
+        "wordIndices": [
+          78
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 24.744,
+      "frame": 593,
+      "fps": 24,
+      "action": "VO entry for VO-07 (SHOT-07, ACT-02)"
+    },
+    {
+      "id": "vo-entry-VO-08",
+      "say": "返",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 27.572,
+        "endSec": 28.032,
+        "wordIndices": [
+          83
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 27.572,
+      "frame": 661,
+      "fps": 24,
+      "action": "VO entry for VO-08 (SHOT-08, ACT-02)"
+    },
+    {
+      "id": "vo-entry-VO-09",
+      "say": "复",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 30.633,
+        "endSec": 30.923,
+        "wordIndices": [
+          88
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 30.633,
+      "frame": 735,
+      "fps": 24,
+      "action": "VO entry for VO-09 (SHOT-09, ACT-02)"
+    },
+    {
+      "id": "vo-entry-VO-10",
+      "say": "空荡荡",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 33.568,
+        "endSec": 34.153,
+        "wordIndices": [
+          93,
+          94,
+          95
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 33.568,
+      "frame": 805,
+      "fps": 24,
+      "action": "VO entry for VO-10 (SHOT-10, ACT-03)"
+    },
+    {
+      "id": "vo-entry-VO-11",
+      "say": "远处",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 37.444,
+        "endSec": 37.754,
+        "wordIndices": [
+          109,
+          110
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 37.444,
+      "frame": 898,
+      "fps": 24,
+      "action": "VO entry for VO-11 (SHOT-11, ACT-03)"
+    },
+    {
+      "id": "vo-entry-VO-12",
+      "say": "人声",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 41.903,
+        "endSec": 42.328,
+        "wordIndices": [
+          122,
+          123
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 41.903,
+      "frame": 1005,
+      "fps": 24,
+      "action": "VO entry for VO-12 (SHOT-13, ACT-03)"
+    },
+    {
+      "id": "vo-entry-VO-13",
+      "say": "后",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 47.1028,
+        "endSec": 47.3178,
+        "wordIndices": [
+          142
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 47.1028,
+      "frame": 1130,
+      "fps": 24,
+      "action": "VO entry for VO-13 (SHOT-14, ACT-03)"
+    },
+    {
+      "id": "vo-entry-VO-14",
+      "say": "太阳",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 51.008,
+        "endSec": 51.448,
+        "wordIndices": [
+          154,
+          155
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 51.008,
+      "frame": 1224,
+      "fps": 24,
+      "action": "VO entry for VO-14 (SHOT-15, ACT-03)"
+    },
+    {
+      "id": "vo-entry-VO-15",
+      "say": "悄悄",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 54.949,
+        "endSec": 55.299,
+        "wordIndices": [
+          170,
+          171
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 54.949,
+      "frame": 1318,
+      "fps": 24,
+      "action": "VO entry for VO-15 (SHOT-16, ACT-03)"
+    },
+    {
+      "id": "vo-entry-VO-16",
+      "say": "刚好",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 58.097,
+        "endSec": 58.417,
+        "wordIndices": [
+          183,
+          184
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 58.097,
+      "frame": 1394,
+      "fps": 24,
+      "action": "VO entry for VO-16 (SHOT-17, ACT-03)"
+    },
+    {
+      "id": "vo-entry-VO-17",
+      "say": "王维",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 64.03,
+        "endSec": 64.37,
+        "wordIndices": [
+          201,
+          202
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 64.03,
+      "frame": 1536,
+      "fps": 24,
+      "action": "VO entry for VO-17 (SHOT-19, ACT-04)"
+    },
+    {
+      "id": "vo-entry-VO-18",
+      "say": "傍晚",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 67.989,
+        "endSec": 68.139,
+        "wordIndices": [
+          217,
+          218
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 67.989,
+      "frame": 1631,
+      "fps": 24,
+      "action": "VO entry for VO-18 (SHOT-20, ACT-04)"
+    },
+    {
+      "id": "vo-entry-VO-19",
+      "say": "只",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 72.632,
+        "endSec": 72.887,
+        "wordIndices": [
+          239
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 72.632,
+      "frame": 1743,
+      "fps": 24,
+      "action": "VO entry for VO-19 (SHOT-21, ACT-04)"
+    },
+    {
+      "id": "vo-entry-VO-20",
+      "say": "于是",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 75.686,
+        "endSec": 75.836,
+        "wordIndices": [
+          250,
+          251
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 75.686,
+      "frame": 1816,
+      "fps": 24,
+      "action": "VO entry for VO-20 (SHOT-22, ACT-04)"
+    },
+    {
+      "id": "kw-wangchuan",
+      "say": "辋川",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 4.06,
+        "endSec": 4.58,
+        "wordIndices": [
+          14,
+          15
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 4.06,
+      "frame": 97,
+      "fps": 24,
+      "action": "Title/geography anchor: 辋川 Wǎngchuān (SHOT-01)"
+    },
+    {
+      "id": "kw-wangwei-intro",
+      "say": "王维",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 5.433,
+        "endSec": 5.853,
+        "wordIndices": [
+          18,
+          19
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 5.433,
+      "frame": 130,
+      "fps": 24,
+      "action": "Poet introduction: 王维 (SHOT-02)"
+    },
+    {
+      "id": "kw-luzhai-intro",
+      "say": "鹿柴",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 9.505,
+        "endSec": 9.935,
+        "wordIndices": [
+          35,
+          36
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 9.505,
+      "frame": 228,
+      "fps": 24,
+      "action": "PhoneticGuard anchor: 鹿柴 Lù Zhài (SHOT-03)"
+    },
+    {
+      "id": "kw-beam-intro",
+      "say": "一束光",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 14.919,
+        "endSec": 15.409,
+        "wordIndices": [
+          59,
+          60,
+          61
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 14.919,
+      "frame": 358,
+      "fps": 24,
+      "action": "Visual motif intro: 一束光 (SHOT-04)"
+    },
+    {
+      "id": "poem-title-luzhai",
+      "say": "鹿柴",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 17.769,
+        "endSec": 18.279,
+        "wordIndices": [
+          68,
+          69
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 17.769,
+      "frame": 426,
+      "fps": 24,
+      "action": "Poem title: 鹿柴 Lù Zhài (SHOT-05)"
+    },
+    {
+      "id": "poem-poet-wangwei",
+      "say": "王维",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 20.3733,
+        "endSec": 21.0333,
+        "wordIndices": [
+          71,
+          72
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 20.3733,
+      "frame": 488,
+      "fps": 24,
+      "action": "Poem author: 王维 (SHOT-05)"
+    },
+    {
+      "id": "poem-L1-kongshan",
+      "say": "空山",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 22.049,
+        "endSec": 22.879,
+        "wordIndices": [
+          73,
+          74
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 22.049,
+      "frame": 529,
+      "fps": 24,
+      "action": "Poem Line 1 start: 空山 (SHOT-06)"
+    },
+    {
+      "id": "poem-L1-bujianren",
+      "say": "不见人",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 22.969,
+        "endSec": 23.959,
+        "wordIndices": [
+          75,
+          76,
+          77
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 22.969,
+      "frame": 551,
+      "fps": 24,
+      "action": "Poem Line 1 end: 不见人 (SHOT-06)"
+    },
+    {
+      "id": "poem-L2-danwen",
+      "say": "但闻",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 24.744,
+        "endSec": 25.514,
+        "wordIndices": [
+          78,
+          79
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 24.744,
+      "frame": 593,
+      "fps": 24,
+      "action": "Poem Line 2 start: 但闻 (SHOT-07)"
+    },
+    {
+      "id": "poem-L2-renyuxiang",
+      "say": "人语响",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 25.514,
+        "endSec": 26.474,
+        "wordIndices": [
+          80,
+          81,
+          82
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 25.514,
+      "frame": 612,
+      "fps": 24,
+      "action": "Poem Line 2 echo trigger: 人语响 (SHOT-07)"
+    },
+    {
+      "id": "poem-L3-fanjing",
+      "say": "返景",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 27.572,
+        "endSec": 28.542,
+        "wordIndices": [
+          83,
+          84
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 27.572,
+      "frame": 661,
+      "fps": 24,
+      "action": "Poem Line 3 DEC-006 anchor: 返景 fǎn jǐng (SHOT-08)"
+    },
+    {
+      "id": "poem-L3-rushenlin",
+      "say": "入深林",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 28.542,
+        "endSec": 29.562,
+        "wordIndices": [
+          85,
+          86,
+          87
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 28.542,
+      "frame": 685,
+      "fps": 24,
+      "action": "Poem Line 3 god-ray beam: 入深林 (SHOT-08)"
+    },
+    {
+      "id": "poem-L4-fuzhao",
+      "say": "复照",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 30.633,
+        "endSec": 31.333,
+        "wordIndices": [
+          88,
+          89
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 30.633,
+      "frame": 735,
+      "fps": 24,
+      "action": "Poem Line 4 anchor: 复照 fù zhào (SHOT-09)"
+    },
+    {
+      "id": "poem-L4-qingtai",
+      "say": "青苔上",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 31.333,
+        "endSec": 32.568,
+        "wordIndices": [
+          90,
+          91,
+          92
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 31.333,
+      "frame": 751,
+      "fps": 24,
+      "action": "Poem Line 4 moss glow: 青苔上 (SHOT-09)"
+    },
+    {
+      "id": "kw-yishengchenjing",
+      "say": "以声衬静",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 45.618,
+        "endSec": 46.548,
+        "wordIndices": [
+          138,
+          139,
+          140,
+          141
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 45.618,
+      "frame": 1094,
+      "fps": 24,
+      "action": "Poetic concept callout: 以声衬静 (SHOT-13)"
+    },
+    {
+      "id": "kw-fanjing-riguang",
+      "say": "日光",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 49.9878,
+        "endSec": 50.4778,
+        "wordIndices": [
+          152,
+          153
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 49.9878,
+      "frame": 1199,
+      "fps": 24,
+      "action": "DEC-006 explanation: 返景的景就是日光 (SHOT-14)"
+    },
+    {
+      "id": "kw-yuguang-shenlin",
+      "say": "深林",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 54.018,
+        "endSec": 54.438,
+        "wordIndices": [
+          168,
+          169
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 54.018,
+      "frame": 1296,
+      "fps": 24,
+      "action": "Sunbeam entering forest: 深林 (SHOT-15)"
+    },
+    {
+      "id": "kw-lutiyin",
+      "say": "鹿蹄印",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 57.099,
+        "endSec": 57.589,
+        "wordIndices": [
+          180,
+          181,
+          182
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 57.099,
+      "frame": 1370,
+      "fps": 24,
+      "action": "Deer hoofprint macro cue: 鹿蹄印 (SHOT-16)"
+    },
+    {
+      "id": "kw-qingtai-dianliang",
+      "say": "青苔",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 59.877,
+        "endSec": 60.327,
+        "wordIndices": [
+          192,
+          193
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 59.877,
+      "frame": 1437,
+      "fps": 24,
+      "action": "Moss illumination cue: 青苔 (SHOT-17)"
+    },
+    {
+      "id": "kw-dahuajia",
+      "say": "大画家",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 66.67,
+        "endSec": 67.3391,
+        "wordIndices": [
+          214,
+          215,
+          216
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 66.67,
+      "frame": 1600,
+      "fps": 24,
+      "action": "Poet-painter story cue: 大画家 (SHOT-19)"
+    },
+    {
+      "id": "kw-guangying",
+      "say": "光影",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 73.687,
+        "endSec": 74.107,
+        "wordIndices": [
+          244,
+          245
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 73.687,
+      "frame": 1768,
+      "fps": 24,
+      "action": "Shifting light-shadow cue: 光影 (SHOT-21)"
+    },
+    {
+      "id": "kw-shizhongyouhua",
+      "say": "诗中有画",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 77.946,
+        "endSec": 78.816,
+        "wordIndices": [
+          261,
+          262,
+          263,
+          264
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 77.946,
+      "frame": 1870,
+      "fps": 24,
+      "action": "Closing theme cue: 诗中有画 (SHOT-22)"
+    },
+    {
+      "id": "vo-entry-VO-21",
+      "say": "下次",
+      "occ": 1,
+      "edge": "start",
+      "matchedSpan": {
+        "startSec": 81.529,
+        "endSec": 82.129,
+        "wordIndices": [
+          273,
+          274
+        ]
+      },
+      "offsetSec": 0.0,
+      "resolvedSec": 81.529,
+      "frame": 1956,
+      "fps": 24,
+      "action": "Closing narration VO-21 entry (SHOT-24, ACT-04)"
+    }
+  ]
+}

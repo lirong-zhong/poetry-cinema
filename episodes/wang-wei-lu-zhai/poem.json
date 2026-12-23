@@ -1,0 +1,77 @@
+{
+  "id": "wang-wei-lu-zhai",
+  "title": {
+    "simplified": "鹿柴",
+    "traditional": "鹿柴",
+    "pinyin": "Lù Zhài",
+    "english": "Deer Enclosure"
+  },
+  "author": {
+    "name": "王维",
+    "courtesyName": "摩诘",
+    "dynasty": "唐",
+    "lifespan": "约701年—761年"
+  },
+  "collection": {
+    "name": "《辋川集》",
+    "order": 5,
+    "totalInSeries": 20,
+    "note": "王维与裴迪唱和组诗《辋川集》第五首"
+  },
+  "form": "五言绝句",
+  "rhyme": {
+    "scheme": "仄韵（上声二十二养）",
+    "rhymeChars": [
+      "响",
+      "上"
+    ]
+  },
+  "lines": [
+    {
+      "index": 1,
+      "simplified": "空山不见人，",
+      "traditional": "空山不見人，",
+      "pinyin": "Kōng shān bú jiàn rén,",
+      "english": "Empty hills, no one in sight,"
+    },
+    {
+      "index": 2,
+      "simplified": "但闻人语响。",
+      "traditional": "但聞人語響。",
+      "pinyin": "dàn wén rén yǔ xiǎng.",
+      "english": "only the echo of distant voices."
+    },
+    {
+      "index": 3,
+      "simplified": "返景入深林，",
+      "traditional": "返景入深林，",
+      "pinyin": "Fǎn yǐng rù shēn lín,",
+      "english": "Returning rays slip deep into the woods,"
+    },
+    {
+      "index": 4,
+      "simplified": "复照青苔上。",
+      "traditional": "復照青苔上。",
+      "pinyin": "fù zhào qīng tái shàng.",
+      "english": "and shine again upon the green moss."
+    }
+  ],
+  "phoneticGuard": [
+    {
+      "term": "鹿柴",
+      "correctPinyin": "Lù Zhài",
+      "commonMistake": "Lù Chái",
+      "explanation": "“柴”在此处通“寨”，指以木栅栏围成的山间鹿苑，读 zhài。"
+    },
+    {
+      "term": "返景",
+      "correctPinyin": "fǎn jǐng",
+      "commonMistake": "fǎn jǐng",
+      "explanation": "“景”古同“影”，此处指傍晚落日反照的余晖（夕阳返照之光），读 yǐng。"
+    }
+  ],
+  "source": {
+    "archive": "chinese-poetry / 全唐诗卷一百二十八",
+    "verified": true
+  }
+}

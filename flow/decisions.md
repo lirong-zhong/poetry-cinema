@@ -74,3 +74,22 @@
      - 可复用 CLI `scripts/doubao_tts.py` 每次成功调用后自动采集服务端 `usage.text_words` 并原子写入 `flow/doubao-tts-usage.json`；默认 20,000 字符试用额度，累计达 **85%（17,000 字符）** 时在 stdout/stderr 触发 `QUOTA_ALERT_85` 预警。
 - **验收样带**：`episodes/wang-wei-lu-zhai/audio/auditions/doubao-audition-3.mp3` 及完整 105s 母带 `vo-master-105s.mp3` / `preview-mix-105s.mp3`。
 - **审批人**：kobe zhong
+
+## DEC-010｜纯净底片管线与高对比度逐字变色卡拉OK字幕规范（2026-12-23）
+- **决策**：
+  1. **3D 底片与字幕解耦**：`viewer/v3.html` / `engine/director-v3.js` 新增 `?clean=1`（兼容 `?nosub=1`）参数，输出无底部字幕的纯净 3D 底片（保留片头竖排书法诗题印章、诗题卡、片尾落款及上下电影黑边），字幕统一由后期 FFmpeg + ASS 独立压制，调样式无需重渲 3D。
+  2. **大幅字号与高对比防重叠**：
+     - 字体采用 `Noto Serif CJK SC` Bold（叙事旁白 `46px`，古诗正文朗诵 `56px` @ 1280×720），单行不超过 18–20 字，手机端与桌面端均可轻松看清。
+     - 底部叠加强平滑暗墨渐变托底 PNG（`scrim-bottom-720p.png`，`y=540..720` 从 0% 渐变至 ~70% 深墨 `#0A0E12`）+ 深墨描边（`Outline=2.8`）+ 柔和投影（`Shadow=1.8`），确保亮色远山天空与深色青苔树林下均零重叠、零糊字。
+  3. **人声逐字变色高亮**：
+     - 由可复用脚本 `scripts/build_karaoke_subtitles.py` 读取 `words.json` 精准字级时间戳与 `storyboard-5col.json` 标点，生成全片 ASS 卡拉OK字幕（`subtitles-karaoke.ass`），采用平滑扫色标签 `{\kf<cs>}`。
+     - 配色遵循青绿唐风高对比方案：未读字为温润象牙白（`#EAE6DC`），人声读到实时渐变为暖唐金（`#FFD166`）。
+- **审批人**：kobe zhong
+
+## DEC-012｜v5「概念图先行 · 35mm 实拍质感」全库视觉制作标准（2026-12-23）
+- **决策**：
+  1. **概念图先行（Concept-First）像素真值管线**：每首古诗先由视觉团队按 35mm 胶片实拍自然光语法产出意境概念图（16:9）并经肉眼去塑料感抽检，再直接作为像素真值驱动下游 720p 图生视频（I2V，首帧锁定）与 2.5D 光学缓推，彻底告别纯程序化积木感与 CG 塑料光泽。
+  2. **严格反 CG 提示词规范**：禁用 `volumetric god-rays` / `hyper-detailed` / `lush glowing` / `8k render` / `unreal engine` / `vibrant` 等合成味词汇；统一采用 **Kodak Vision3 500T 35mm 实地纪录片 / 东方艺术电影（侯孝贤《刺客聂隐娘》式克制自然光）** 语法，保留不对称自然构图、潮湿深色树皮、散落枯松针、斑驳野生青苔与灰白地衣。
+  3. **防视觉疲劳剪辑与统一光学后期**：全片每 3.5–8.5 秒切换完全不同的秦岭/终南山实景机位与景别，配 `0.40s` 电影叠化转场（`xfade`）、统一 35mm 胶片后期（`saturation=0.92, contrast=1.03, noise=alls=3, vignette=PI/7`）及片尾 `2.0s` 随古琴余韵渐黑收尾，再叠加 `DEC-010` 纯净底片高对比逐字变色卡拉OK字幕与双声线定稿母带。
+  4. **双版本交付规范**：统一输出高码率归档母版（`1280×720 @ 24fps`, H.264 CRF 17, AAC 192k, `+faststart`）与 `<50 MB` 手机预览版（CRF 21, AAC 160k, `+faststart`），并附全片逐镜抽帧质检接触表。
+- **审批人**：kobe zhong

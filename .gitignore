@@ -13,3 +13,11 @@ episodes/*/renders/**/*.png
 episodes/*/audio/*.wav
 episodes/*/audio/**/*.wav
 episodes/*/audio/clips/
+
+# Heavy >50MB archive masters & raw intermediate render clips/frames
+episodes/*/output/*-archive-*.mp4
+episodes/*/renders/*/frames/
+episodes/*/renders/*/clips/
+episodes/*/renders/*/assets/*.mp4
+episodes/*/renders/*/midpoints/
+episodes/*/renders/*/verify/

@@ -1,0 +1,43 @@
+[Script Info]
+Title: 诗境 · 鹿柴 (Karaoke Subtitles - DEC-010)
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1280
+PlayResY: 720
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narration,Noto Serif CJK SC,46,&H0066D1FF,&H00DCE6EA,&H00130F0B,&H96060A0D,-1,0,0,0,100,100,1.5,0,1,2.8,1.8,2,72,72,52,1
+Style: Poem,Noto Serif CJK SC,56,&H0066D1FF,&H00F0ECE2,&H00130F0B,&H96060A0D,-1,0,0,0,100,100,6,0,1,3.0,2.0,2,72,72,50,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:04.81,Narration,VO-01,0,0,0,,{\fad(90,120)}{\k12}{\kf16}一{\kf23}千{\kf16}多{\kf16}年{\kf49}前{\k0}，{\k24}{\kf28}陕{\kf21}西{\kf19}终{\kf15}南{\kf23}山{\kf27}下{\kf25}的{\kf23}蓝{\kf21}田{\kf19}辋{\kf33}川{\k0}，
+Dialogue: 0,0:00:04.94,0:00:08.64,Narration,VO-02,0,0,0,,{\fad(90,120)}{\k12}{\kf22}诗{\kf16}人{\kf18}王{\kf24}维{\kf18}在{\kf21}深{\kf21}山{\kf29}里{\k0}，{\k21}{\kf16}有{\kf8}一{\kf16}座{\k4}{\kf16}安{\kf18}静{\kf6}的{\kf16}小{\kf20}山{\kf28}谷{\k0}。
+Dialogue: 0,0:00:08.80,0:00:10.18,Narration,VO-03,0,0,0,,{\fad(90,120)}{\k12}{\kf17}它{\kf36}叫{\k5}{\kf20}鹿{\kf23}柴{\k0}。
+Dialogue: 0,0:00:10.58,0:00:13.54,Narration,VO-03,0,0,0,,{\fad(90,120)}{\k12}「{\kf10}柴{\k0}」{\kf15}就{\kf16}是{\kf17}古{\kf18}代{\kf24}山{\kf9}里{\kf9}用{\kf16}木{\kf16}头{\kf20}搭{\kf15}的{\kf15}篱{\kf18}笆{\kf16}围{\kf26}栏{\k0}。
+Dialogue: 0,0:00:13.73,0:00:16.98,Narration,VO-04,0,0,0,,{\fad(90,120)}{\k12}{\kf16}今{\kf30}天{\k0}，{\k9}{\kf8}一{\kf15}起{\kf15}跟{\kf14}着{\kf6}一{\kf17}束{\kf26}光{\k0}，{\k32}{\kf18}听{\kf9}听{\kf12}这{\kf13}首{\kf18}小{\kf31}诗{\k0}。
+Dialogue: 0,0:00:17.65,0:00:21.27,Poem,VO-05,0,0,0,,{\fad(90,120)}{\k12}{\kf38}鹿{\kf13}柴{\k0}　{\k134}{\kf2}唐{\k0} · {\k73}{\kf17}王{\k25}{\kf24}维
+Dialogue: 0,0:00:21.93,0:00:24.20,Poem,VO-06,0,0,0,,{\fad(90,120)}{\k12}{\kf35}空{\kf48}山{\k9}{\kf22}不{\kf38}见{\kf39}人{\k0}，
+Dialogue: 0,0:00:24.62,0:00:26.71,Poem,VO-07,0,0,0,,{\fad(90,120)}{\k12}{\kf39}但{\kf38}闻{\kf44}人{\kf14}语{\kf38}响{\k0}。
+Dialogue: 0,0:00:27.45,0:00:29.80,Poem,VO-08,0,0,0,,{\fad(90,120)}{\k12}{\kf46}返{\kf51}景{\kf29}入{\kf44}深{\kf29}林{\k0}，
+Dialogue: 0,0:00:30.51,0:00:32.81,Poem,VO-09,0,0,0,,{\fad(90,120)}{\k12}{\kf29}复{\kf41}照{\kf45}青{\kf37}苔{\kf41}上{\k0}。
+Dialogue: 0,0:00:33.45,0:00:37.01,Narration,VO-10,0,0,0,,{\fad(90,120)}{\k12}{\kf23}空{\kf20}荡{\kf15}荡{\kf10}的{\kf25}山{\kf16}谷{\kf31}里{\k0}，{\k21}{\kf15}一{\kf14}眼{\kf18}望{\kf28}去{\k4}{\kf18}看{\kf10}不{\kf14}见{\kf22}人{\kf17}影{\k0}，
+Dialogue: 0,0:00:37.32,0:00:39.96,Narration,VO-11,0,0,0,,{\fad(90,120)}{\k12}{\kf11}远{\kf20}处{\kf14}却{\kf27}飘{\kf28}来{\k3}{\kf18}几{\kf18}声{\kf22}轻{\kf20}轻{\kf10}的{\kf18}说{\kf19}话{\kf27}声{\k0}。
+Dialogue: 0,0:00:41.94,0:00:44.91,Narration,VO-12,0,0,0,,{\fad(90,120)}{\kf16}人{\kf23}声{\kf19}散{\kf17}去{\kf37}后{\k0}，{\k8}{\kf30}山{\kf14}谷{\kf20}反{\kf14}而{\kf20}更{\kf21}安{\kf23}静{\kf22}了{\k0}。
+Dialogue: 0,0:00:44.95,0:00:46.79,Narration,VO-12,0,0,0,,{\fad(90,120)}{\k12}{\kf7}这{\kf8}就{\kf36}是{\k4}「{\kf19}以{\kf26}声{\kf24}衬{\kf24}静{\k0}」。
+Dialogue: 0,0:00:46.98,0:00:50.72,Narration,VO-13,0,0,0,,{\fad(90,120)}{\k12}{\kf21}后{\kf19}两{\kf19}句{\kf33}里{\k0}，{\k17}「{\kf32}返{\kf22}景{\k0}」{\kf13}的{\k0}「{\kf45}景{\k0}」，{\k6}{\kf17}就{\kf39}是{\k5}{\kf16}日{\kf33}光{\k0}。
+Dialogue: 0,0:00:50.89,0:00:54.68,Narration,VO-14,0,0,0,,{\fad(90,120)}{\k12}{\kf27}太{\kf17}阳{\kf17}快{\kf11}落{\kf23}山{\kf30}了{\k0}，{\k17}{\kf14}一{\kf19}束{\kf16}余{\kf25}光{\kf30}斜{\kf21}斜{\kf20}钻{\kf14}进{\kf20}深{\kf22}林{\k0}，
+Dialogue: 0,0:00:54.83,0:00:57.83,Narration,VO-15,0,0,0,,{\fad(90,120)}{\k12}{\kf22}悄{\kf13}悄{\kf25}拂{\kf12}过{\kf28}山{\kf19}径{\kf27}上{\k10}{\kf26}小{\kf20}小{\kf13}的{\kf15}鹿{\kf29}蹄{\kf5}印{\k0}，
+Dialogue: 0,0:00:57.98,0:01:02.02,Narration,VO-16,0,0,0,,{\fad(90,120)}{\k12}{\kf15}刚{\kf17}好{\kf12}又{\kf23}照{\kf31}在{\kf31}湿{\kf19}润{\kf17}的{\kf13}绿{\kf22}青{\kf23}苔{\kf32}上{\k0}，{\k31}{\kf13}把{\kf20}青{\kf16}苔{\kf18}点{\kf24}亮{\kf19}了{\k0}。
+Dialogue: 0,0:01:04.00,0:01:07.54,Narration,VO-17,0,0,0,,{\fad(90,120)}{\k3}{\kf14}王{\kf20}维{\kf19}既{\kf14}是{\kf29}诗{\kf29}人{\k0}，{\k8}{\kf19}也{\kf25}是{\kf24}唐{\kf18}代{\kf15}有{\kf20}名{\kf10}的{\kf16}大{\kf20}画{\kf31}家{\k0}。
+Dialogue: 0,0:01:07.87,0:01:10.86,Narration,VO-18,0,0,0,,{\fad(90,120)}{\k12}{\kf6}傍{\kf9}晚{\kf40}时{\k0}，{\k30}{\kf18}他{\kf10}爱{\kf17}独{\kf12}自{\kf16}走{\kf14}到{\kf18}林{\kf19}间{\kf23}坐{\kf5}一{\kf23}会{\kf3}儿{\k0}，
+Dialogue: 0,0:01:10.92,0:01:12.39,Narration,VO-18,0,0,0,,{\fad(90,120)}{\k12}{\kf29}什{\kf11}么{\kf10}也{\kf14}不{\kf18}急{\kf10}着{\kf27}说{\k0}，
+Dialogue: 0,0:01:12.51,0:01:15.26,Narration,VO-19,0,0,0,,{\fad(90,120)}{\k12}{\kf26}只{\kf24}静{\kf18}静{\kf26}看{\kf11}着{\kf24}光{\kf18}影{\k25}{\kf14}慢{\kf14}慢{\kf16}移{\kf22}动{\k0}。
+Dialogue: 0,0:01:15.57,0:01:17.22,Narration,VO-20,0,0,0,,{\fad(90,120)}{\k12}{\kf3}于{\kf12}是{\kf20}他{\kf14}用{\kf19}二{\kf20}十{\kf10}个{\kf31}字{\k0}，
+Dialogue: 0,0:01:17.26,0:01:20.39,Narration,VO-20,0,0,0,,{\fad(90,120)}{\k12}{\kf16}把{\kf17}这{\kf24}幅{\k0}「{\kf24}诗{\kf21}中{\kf18}有{\kf24}画{\k0}」{\kf14}的{\kf23}傍{\kf31}晚{\k8}{\kf16}留{\kf13}给{\kf11}了{\kf11}我{\kf21}们{\k0}。
+Dialogue: 0,0:01:21.57,0:01:24.16,Narration,VO-21,0,0,0,,{\fad(90,120)}{\kf24}下{\kf32}次{\k14}{\kf16}路{\kf14}过{\kf11}一{\kf21}片{\kf20}安{\kf18}静{\kf14}的{\kf22}树{\kf33}林{\k0}，
+Dialogue: 0,0:01:24.20,0:01:26.84,Narration,VO-21,0,0,0,,{\fad(90,120)}{\k12}{\kf12}不{\kf21}妨{\kf10}也{\kf21}停{\kf16}下{\kf28}来{\k0}，{\k24}{\kf21}看{\kf21}看{\kf28}光{\kf26}影{\k0}。
+Dialogue: 0,0:01:26.89,0:01:30.00,Narration,VO-21,0,0,0,,{\fad(90,120)}{\k12}{\kf16}这{\kf12}里{\kf25}是{\k0}《{\kf25}诗{\kf26}境{\k0}》，{\k49}{\kf12}我{\kf15}们{\kf25}下{\kf4}一{\kf15}首{\kf19}诗{\kf14}再{\kf18}见{\k0}。

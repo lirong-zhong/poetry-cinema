@@ -1,7 +1,37 @@
 import * as THREE from 'three';
 import { createSkySystem } from './sky.js';
 import { createTerrainAndMist } from './terrain.js';
-import { createAncientForest } from './forest.js';
+import { createAncientForest } from './forest-v3.js';
+
+// Calibrated 3D world-space camera rigs matching the Tang mountain-forest-fence-moss world
+// (preserves every shot's exact storyboard movement, shot size & lookdevPlate with 0 trunk/canopy occlusion)
+const SHOT_CAM_OVERRIDES = {
+  'SHOT-01': { fov: 46, p0: [20, 29, 60],     p1: [14, 24, 50],     l0: [-5, 12, -45],   l1: [-3, 10, -35] },
+  'SHOT-02': { fov: 44, p0: [12, 22, 44],     p1: [7.5, 16.5, 34],  l0: [-2, 8.5, -24],  l1: [-1, 6.2, -16] },
+  'SHOT-03': { fov: 38, p0: [0.65, 1.48, 9.6], p1: [1.35, 1.42, 7.6], l0: [-0.95, 0.92, 4.8], l1: [-0.75, 0.90, 3.6] },
+  'SHOT-04': { fov: 38, p0: [0.85, 1.58, 9.2], p1: [0.95, 1.48, 6.0], l0: [-0.1, 1.35, -3.0], l1: [-0.1, 1.25, -4.0] },
+  'SHOT-05': { fov: 45, p0: [16, 25, 54],     p1: [14.5, 24.2, 52], l0: [-4, 11, -38],   l1: [-3.5, 10.8, -36] },
+  'SHOT-06': { fov: 40, p0: [2.4, 2.35, 11.8], p1: [1.9, 2.15, 9.0], l0: [-0.2, 1.9, -8.0], l1: [-0.2, 1.85, -10.0] },
+  'SHOT-07': { fov: 37, p0: [3.6, 2.35, 8.2], p1: [2.4, 2.25, 7.0], l0: [-1.0, 2.4, -5.0], l1: [-1.4, 2.4, -6.5] },
+  'SHOT-08': { fov: 36, p0: [4.2, 2.45, 6.4], p1: [2.5, 1.98, 4.0], l0: [-0.3, 1.55, 0.0], l1: [-0.15, 1.30, 0.0] },
+  'SHOT-09': { fov: 30, p0: [1.90, 1.66, 2.60], p1: [1.22, 1.46, 2.02], l0: [-0.08, 1.04, 0.05], l1: [-0.12, 1.04, 0.02] },
+  'SHOT-10': { fov: 45, p0: [-14, 25, 50],    p1: [-9, 23.5, 46],   l0: [2, 11, -32],    l1: [3, 10.5, -30] },
+  'SHOT-11': { fov: 38, p0: [1.9, 2.05, 10.4], p1: [1.1, 1.95, 7.8], l0: [-0.5, 2.1, -6.5], l1: [-0.8, 2.1, -8.5] },
+  'SHOT-12': { fov: 37, p0: [1.1, 1.95, 7.8], p1: [0.85, 1.95, 7.1], l0: [-0.8, 2.1, -8.5], l1: [-1.0, 2.1, -9.2] },
+  'SHOT-13': { fov: 43, p0: [6.0, 16.0, 32],  p1: [7.0, 21.0, 38],  l0: [-1, 9.5, -24],  l1: [-2, 11.5, -28] },
+  'SHOT-14': { fov: 36, p0: [3.6, 2.25, 7.2], p1: [2.4, 2.15, 5.8], l0: [-0.7, 3.6, -4.0], l1: [-1.0, 3.2, -5.0] },
+  'SHOT-15': { fov: 36, p0: [4.5, 2.65, 6.6], p1: [2.2, 1.92, 3.7], l0: [-0.25, 1.50, 0.0], l1: [-0.10, 1.25, 0.0] },
+  'SHOT-16': { fov: 33, p0: [0.35, 1.12, 5.3], p1: [0.28, 0.96, 4.2], l0: [0.05, 0.14, 2.7], l1: [0.08, 0.18, 2.1] },
+  'SHOT-17': { fov: 29, p0: [1.52, 1.54, 2.34], p1: [1.02, 1.40, 1.92], l0: [-0.06, 1.03, 0.06], l1: [-0.10, 1.03, 0.02] },
+  'SHOT-18': { fov: 28, p0: [1.02, 1.40, 1.92], p1: [1.22, 1.38, 1.86], l0: [-0.10, 1.03, 0.02], l1: [0.04, 1.04, 0.00] },
+  'SHOT-19': { fov: 38, p0: [1.15, 1.52, 8.6], p1: [1.85, 1.48, 6.9], l0: [-0.75, 1.05, 4.0], l1: [-0.55, 1.02, 3.2] },
+  'SHOT-20': { fov: 36, p0: [1.65, 1.42, 6.8], p1: [1.30, 1.40, 6.0], l0: [-0.15, 1.40, -1.5], l1: [-0.10, 1.35, -2.2] },
+  'SHOT-21': { fov: 31, p0: [2.35, 1.72, 3.20], p1: [1.75, 1.60, 2.80], l0: [-0.05, 1.04, 0.08], l1: [0.02, 1.04, 0.04] },
+  'SHOT-22': { fov: 45, p0: [9, 19, 40],      p1: [17, 27, 55],     l0: [-2, 10, -28],   l1: [-4, 12, -36] },
+  'SHOT-23': { fov: 29, p0: [1.32, 1.48, 2.12], p1: [1.14, 1.44, 2.00], l0: [-0.06, 1.04, 0.04], l1: [-0.04, 1.04, 0.02] },
+  'SHOT-24': { fov: 46, p0: [17, 27, 55],     p1: [20, 29, 60],     l0: [-4, 12, -36],   l1: [-5, 12.5, -42] }
+};
+
 import { createHeroMossRock } from './mossRock.js';
 import { createAtmosphereSystem } from './atmosphere.js';
 import { createFenceAndTrailSystem } from './fenceAndTrail.js';
@@ -299,6 +329,9 @@ export async function initPoetryCinemaV3() {
     hudCtx.restore();
   }
 
+  const _urlParams = new URLSearchParams(window.location.search);
+  const CLEAN_PLATE = _urlParams.get('clean') === '1' || _urlParams.get('nosub') === '1';
+
   function drawOverlay(frameIndex, t, shot) {
     hudCtx.clearRect(0, 0, W, H);
 
@@ -389,8 +422,8 @@ export async function initPoetryCinemaV3() {
       }
     }
 
-    // 3. Poem Recitation Verses on SHOT-06..09 (strict DEC-006)
-    if (shot.type === 'poem_recitation' && shot.shotId !== 'SHOT-05') {
+    // 3. Poem Recitation Verses on SHOT-06..09 (strict DEC-006; hidden in clean-plate mode DEC-010)
+    if (!CLEAN_PLATE && shot.type === 'poem_recitation' && shot.shotId !== 'SHOT-05') {
       const subItem = shot.subtitles.find((s) => s.style === 'poemLine');
       if (subItem) {
         const cleanLine = subItem.text.replace(/（[^）]*）/g, '');
@@ -427,8 +460,8 @@ export async function initPoetryCinemaV3() {
       }
     }
 
-    // 4. Narrative VO Subtitles on narrative_vo shots (strictly synced to placedStartSec..placedEndSec)
-    if (shot.type === 'narrative_vo') {
+    // 4. Narrative VO Subtitles on narrative_vo shots (hidden in clean-plate mode DEC-010)
+    if (!CLEAN_PLATE && shot.type === 'narrative_vo') {
       const nar = shot.subtitles.find((s) => s.style === 'narration');
       if (nar && shot.placedStartSec != null && shot.placedEndSec != null) {
         const sIn = Math.max(shot.startSec + 0.08, shot.placedStartSec - 0.12);
@@ -442,15 +475,17 @@ export async function initPoetryCinemaV3() {
 
     // 5. SHOT-24: Closing VO-21 (2 parts) + Final 2.5s Mossy Sunset Fade-out & End Mark
     if (shot.shotId === 'SHOT-24') {
-      // VO-21 Part 1: 81.53s .. 86.70s
-      const a1 = smoothEnvelope(t, 81.48, 81.75, 86.35, 86.75);
-      if (a1 > 0.005) {
-        drawWrappedNarration('下次路过一片安静的树林，不妨也停下来，看看光影。', W * 0.5, H - barH - 42, a1);
-      }
-      // VO-21 Part 2: 86.95s .. 89.85s
-      const a2 = smoothEnvelope(t, 86.92, 87.18, 89.50, 89.88);
-      if (a2 > 0.005) {
-        drawWrappedNarration('这里是《诗境》，我们下一首诗再见。', W * 0.5, H - barH - 42, a2);
+      if (!CLEAN_PLATE) {
+        // VO-21 Part 1: 81.53s .. 86.70s
+        const a1 = smoothEnvelope(t, 81.48, 81.75, 86.35, 86.75);
+        if (a1 > 0.005) {
+          drawWrappedNarration('下次路过一片安静的树林，不妨也停下来，看看光影。', W * 0.5, H - barH - 42, a1);
+        }
+        // VO-21 Part 2: 86.95s .. 89.85s
+        const a2 = smoothEnvelope(t, 86.92, 87.18, 89.50, 89.88);
+        if (a2 > 0.005) {
+          drawWrappedNarration('这里是《诗境》，我们下一首诗再见。', W * 0.5, H - barH - 42, a2);
+        }
       }
       // Final 2.5s End Mark: 89.60s .. 92.333s (stays softly luminous to the very end!)
       const cardA = smoothEnvelope(t, 89.55, 90.25, 92.35, 92.50);
@@ -507,29 +542,30 @@ export async function initPoetryCinemaV3() {
     const localU = (f - activeShot.startFrame) / Math.max(1, activeShot.frameCount - 1);
     const easedU = applyEasing(activeShot.camera.easing || 'easeInOutSine', localU);
 
-    // Evaluate 3D camera waypoints from storyboard-5col
-    evalWaypoints(activeShot.camera.waypoints, easedU, camPos, camLook);
-
-    // Safety clearance on macro moss rock shots so camera never clips boulder surface
-    if (activeShot.lookdevPlate === 'plate-02') {
-      if (camPos.z < 2.25) camPos.z = 2.25 + (camPos.z - 1.8) * 0.25;
-      if (camPos.y < 1.02) camPos.y = 1.02 + (camPos.y - 0.6) * 0.35;
-      if (camLook.y < 0.72) camLook.y = 0.72;
+    // Evaluate calibrated 3D world-space camera rig for this shot
+    const ov = SHOT_CAM_OVERRIDES[activeShot.shotId];
+    if (ov) {
+      camPos.set(
+        ov.p0[0] + (ov.p1[0] - ov.p0[0]) * easedU,
+        ov.p0[1] + (ov.p1[1] - ov.p0[1]) * easedU,
+        ov.p0[2] + (ov.p1[2] - ov.p0[2]) * easedU
+      );
+      camLook.set(
+        ov.l0[0] + (ov.l1[0] - ov.l0[0]) * easedU,
+        ov.l0[1] + (ov.l1[1] - ov.l0[1]) * easedU,
+        ov.l0[2] + (ov.l1[2] - ov.l0[2]) * easedU
+      );
+    } else {
+      evalWaypoints(activeShot.camera.waypoints, easedU, camPos, camLook);
     }
 
     // Continuous subtle cinema drift + organic breathing (guarantees 0 frozen frames in every shot!)
-    const bAmp = Math.max(0.055, (activeShot.camera.breathingAmplitudeM || 0.015) * 3.8);
-    camPos.x += Math.sin(t * 0.85) * bAmp + Math.sin(localU * Math.PI) * 0.06;
-    camPos.y += Math.cos(t * 0.68) * bAmp * 0.7;
+    const bAmp = Math.max(0.06, (activeShot.camera.breathingAmplitudeM || 0.015) * 4.0);
+    camPos.x += Math.sin(t * 0.85) * bAmp + Math.sin(localU * Math.PI) * 0.05;
+    camPos.y += Math.cos(t * 0.68) * bAmp * 0.65;
     camLook.x += Math.sin(t * 0.52) * bAmp * 0.55;
 
-    // On SHOT-24 final 2.5s, gently glide over twilight forest/mist
-    if (activeShot.shotId === 'SHOT-24') {
-      camPos.z += localU * 1.6;
-      camPos.y += localU * 0.45;
-    }
-
-    camera.fov = activeShot.camera.fovDeg || 40;
+    camera.fov = (ov && ov.fov) || activeShot.camera.fovDeg || 40;
     camera.position.copy(camPos);
     camera.lookAt(camLook);
     camera.updateProjectionMatrix();

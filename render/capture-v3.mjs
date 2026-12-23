@@ -5,7 +5,9 @@ import { chromium } from 'playwright-core';
 
 const ROOT = '/workspace/poetry-cinema-demo';
 const EPISODE = path.join(ROOT, 'episodes/wang-wei-lu-zhai');
-const OUT_BASE = path.join(EPISODE, 'renders/v3-92s');
+const _cliArgs = process.argv.slice(2);
+const _outArg = _cliArgs.find((a) => a.startsWith('--out='));
+const OUT_BASE = _outArg ? path.resolve(_outArg.split('=')[1]) : path.join(EPISODE, 'renders/v3-92s');
 const FONT_PATH = '/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc';
 
 const MIME = {
@@ -73,17 +75,20 @@ async function launchWorker(url, width, height) {
   return { browser, page };
 }
 
-const args = process.argv.slice(2);
+const args = _cliArgs;
 const mode = args.includes('--full') ? 'full' : 'contact';
+const cleanMode = args.includes('--clean') || args.includes('--nosub');
 const workersArg = args.find((a) => a.startsWith('--workers='));
 const numWorkers = workersArg ? parseInt(workersArg.split('=')[1], 10) : 6;
+const startArg = args.find((a) => a.startsWith('--start='));
+const endArg = args.find((a) => a.startsWith('--end='));
 
 const timing = JSON.parse(fs.readFileSync(path.join(EPISODE, 'audio/timing-delta-report.json'), 'utf8'));
 const W = 1280, H = 720, FPS = timing.fps || 24, TOTAL_FRAMES = timing.actualAudioTotalFrames || 2216;
 
 fs.mkdirSync(OUT_BASE, { recursive: true });
 const { server, port } = await startStaticServer();
-const url = `http://127.0.0.1:${port}/viewer/v3.html`;
+const url = `http://127.0.0.1:${port}/viewer/v3.html${cleanMode ? '?clean=1' : ''}`;
 
 try {
   if (mode === 'contact') {
@@ -106,25 +111,28 @@ try {
   } else {
     const framesDir = path.join(OUT_BASE, 'frames');
     fs.mkdirSync(framesDir, { recursive: true });
-    console.log(`Rendering ${TOTAL_FRAMES} frames (${W}x${H} @ ${FPS}fps) across ${numWorkers} parallel Chromium workers...`);
+    const rangeStart = startArg ? Math.max(0, parseInt(startArg.split('=')[1], 10)) : 0;
+    const rangeEnd = endArg ? Math.min(TOTAL_FRAMES, parseInt(endArg.split('=')[1], 10)) : TOTAL_FRAMES;
+    const rangeCount = Math.max(0, rangeEnd - rangeStart);
+    console.log(`Rendering ${rangeCount} frames [${rangeStart}..${rangeEnd - 1}] (${W}x${H} @ ${FPS}fps, clean=${cleanMode}) across ${numWorkers} parallel Chromium workers...`);
     const t0 = performance.now();
     const workers = await Promise.all(Array.from({ length: numWorkers }, () => launchWorker(url, W, H)));
 
     let done = 0;
-    const chunkSize = Math.ceil(TOTAL_FRAMES / numWorkers);
+    const chunkSize = Math.ceil(rangeCount / numWorkers);
     await Promise.all(
       workers.map(async (w, wi) => {
-        const start = wi * chunkSize;
-        const end = Math.min(TOTAL_FRAMES, start + chunkSize);
+        const start = rangeStart + wi * chunkSize;
+        const end = Math.min(rangeEnd, start + chunkSize);
         for (let f = start; f < end; f++) {
           const fname = path.join(framesDir, `frame_${String(f).padStart(4, '0')}.jpg`);
           await w.page.evaluate((idx) => window.__renderFrame(idx), f);
           await w.page.screenshot({ path: fname, type: 'jpeg', quality: 95 });
           done++;
-          if (done % 120 === 0 || done === TOTAL_FRAMES) {
+          if (done % 60 === 0 || done === rangeCount) {
             const elapsed = (performance.now() - t0) / 1000;
             const rate = done / elapsed;
-            console.log(`Progress: ${done}/${TOTAL_FRAMES} frames (${elapsed.toFixed(1)}s elapsed, ${rate.toFixed(2)} fps)`);
+            console.log(`Progress: ${done}/${rangeCount} frames (${elapsed.toFixed(1)}s elapsed, ${rate.toFixed(2)} fps)`);
           }
         }
         await w.browser.close();
